@@ -6,7 +6,7 @@ EXAMPLES::
     sage: from flatsurf import HyperbolicPlane
     sage: H = HyperbolicPlane()
 
-    sage: P = H.polygon([
+    sage: P = H.half_space_intersection([
     ....:   H.vertical(1).left_half_space(),
     ....:   H.vertical(-1).right_half_space(),
     ....:   H.half_circle(0, 2).left_half_space(),
@@ -18,6 +18,15 @@ EXAMPLES::
 
     sage: from flatsurf.geometry.categories import HyperbolicPolygons
     sage: P in HyperbolicPolygons(QQ)
+    True
+
+Compact polygons given by their vertices, possibly non-convex, are also in
+this category::
+
+    sage: Q = H.polygon(vertices=[(0, -1/2), (1/2, 1/2), (0, 0), (-1/2, 1/2)])
+    sage: Q.category()
+    Category of facade simple hyperbolic polygons over Rational Field
+    sage: Q in HyperbolicPolygons(QQ)
     True
 
 """

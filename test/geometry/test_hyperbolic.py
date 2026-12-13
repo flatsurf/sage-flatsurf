@@ -63,7 +63,7 @@ def test_intersection_point():
         lambda half_space: inside in half_space and outside not in half_space,
     )
 
-    intersection = H.polygon(half_spaces)
+    intersection = H.half_space_intersection(half_spaces)
 
     # By construction, inside must be in the polygon and outside must not be.
     assert (
@@ -74,7 +74,7 @@ def test_intersection_point():
     ), f"{outside} in {intersection} which was found to be the intersection of {half_spaces}"
 
     # Check that polygon is idempotent.
-    assert H.polygon(intersection.half_spaces()) == intersection
+    assert H.half_space_intersection(intersection.half_spaces()) == intersection
 
     # Check that the vertices of the intersection are correct.
     for i, e in enumerate(half_spaces):
