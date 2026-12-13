@@ -1,0 +1,1655 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flatsurf.geometry.hyperbolic_plane_morphism &#8212; sage-flatsurf 0.8.0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter_execute.css?v=1d0c7212" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../_static/documentation_options.js?v=d6acfc83"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../_static/thebelab-helper.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/flatsurf/geometry/hyperbolic_plane_morphism';</script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.svg" class="logo__image only-light" alt="sage-flatsurf 0.8.0 documentation - Home"/>
+    <script>document.write(`<img src="../../../_static/logo.svg" class="logo__image only-dark" alt="sage-flatsurf 0.8.0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://flatsurf.github.io" title="flatsurf" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="https://flatsurf.github.io/assets/logo.svg" class="icon-link-image" alt="flatsurf"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/flatsurf/sage-flatsurf" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://sagemath.zulipchat.com/#narrow/channel/271193-flatsurf" title="Zulip" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-regular fa-comments fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Zulip</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../install.html">Installing sage-flatsurf</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../developer.html">The Developer’s Guide for sage-flatsurf</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/tour.html">A Tour of the flatsurf Suite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/graphics_configuration.html">Graphics Configuration</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/rel_deformations.html">Relative Period Deformations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/saddle_connections.html">Working with Saddle Connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/apisa_wright.html">Exploring Orbit Closures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/siegel_veech.html">Siegel-Veech Constants</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/straight_line_flow.html">Straight-Line Flow</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/warwick-2017.html">Notes from the Warwick EPSRC Symposium on “Computation in geometric topology”</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/boshernitzan_conjecture.html">Boshernitzan’s Conjectures</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../cache.html">The flatsurf.cache Module</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../features.html">The flatsurf.features Module</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/chamanara.html"><code class="docutils literal notranslate"><span class="pre">chamanara</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/circle.html"><code class="docutils literal notranslate"><span class="pre">circle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/cohomology.html"><code class="docutils literal notranslate"><span class="pre">cohomology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/euclidean.html"><code class="docutils literal notranslate"><span class="pre">euclidean</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mappings.html"><code class="docutils literal notranslate"><span class="pre">mappings</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mega_wollmilchsau.html"><code class="docutils literal notranslate"><span class="pre">mega_wollmilchsau</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/minimal_cover.html"><code class="docutils literal notranslate"><span class="pre">minimal_cover</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/origami.html"><code class="docutils literal notranslate"><span class="pre">origami</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/tangent_bundle.html"><code class="docutils literal notranslate"><span class="pre">tangent_bundle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/thurston_veech.html"><code class="docutils literal notranslate"><span class="pre">thurston_veech</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/veech_group.html"><code class="docutils literal notranslate"><span class="pre">veech_group</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/pyflatsurf.html">The flatsurf.geometry.pyflatsurf Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/conversion.html"><code class="docutils literal notranslate"><span class="pre">conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../graphical.html">The flatsurf.graphical Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface_point.html"><code class="docutils literal notranslate"><span class="pre">surface_point</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for flatsurf.geometry.hyperbolic_plane_morphism</h1><div class="highlight"><pre>
+<span></span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">Isomorphisms between hyperbolic planes of different quadratic forms.</span>
+
+<span class="sd">A :class:`~flatsurf.geometry.hyperbolic.HyperbolicPlane` with the quadratic</span>
+<span class="sd">form `Q = \mathrm{diag}(1, b, -c)` is the Klein model of the cone of `Q`: the</span>
+<span class="sd">disk `x^2 + b y^2 &lt; c`. A 3×3 matrix `A` with `A^T Q_2 A = \lambda Q_1`,</span>
+<span class="sd">`\lambda &gt; 0`, sends the cone of `Q_1` onto the cone of `Q_2`, and the Klein</span>
+<span class="sd">point `(x, y, 1)` to `A (x, y, 1)`; it is an isometry from the plane of `Q_1`</span>
+<span class="sd">to the plane of `Q_2`. It keeps the orientation when `\det A &gt; 0` and the last</span>
+<span class="sd">coordinate of `A (0, 0, 1)` is positive.</span>
+
+<span class="sd">EXAMPLES:</span>
+
+<span class="sd">The planes of the forms `x^2 + 8y^2 - 12z^2` and `x^2 + 2y^2 - 3z^2` differ by</span>
+<span class="sd">a rescaling of the axes::</span>
+
+<span class="sd">    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">    sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">    sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">    sage: f = H8.isomorphism(H3)</span>
+<span class="sd">    sage: f</span>
+<span class="sd">    Hyperbolic plane morphism:</span>
+<span class="sd">      From: Hyperbolic Plane over Rational Field with form x^2 + 8*y^2 - 12*z^2</span>
+<span class="sd">      To:   Hyperbolic Plane over Rational Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">      Defn: [1 0 0]</span>
+<span class="sd">            [0 2 0]</span>
+<span class="sd">            [0 0 2]</span>
+<span class="sd">    sage: f(H8.point(1/4, 1/8, model=&quot;klein&quot;))</span>
+<span class="sd">    (1/8, 1/8)</span>
+
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="c1">######################################################################</span>
+<span class="c1">#  This file is part of sage-flatsurf.</span>
+<span class="c1">#</span>
+<span class="c1">#        Copyright (C) 2026 Vincent Delecroix</span>
+<span class="c1">#                      2023-2023 Julian Rüth</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is free software: you can redistribute it and/or modify</span>
+<span class="c1">#  it under the terms of the GNU General Public License as published by</span>
+<span class="c1">#  the Free Software Foundation, either version 2 of the License, or</span>
+<span class="c1">#  (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is distributed in the hope that it will be useful,</span>
+<span class="c1">#  but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1">#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1">#  GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1">#  You should have received a copy of the GNU General Public License</span>
+<span class="c1">#  along with sage-flatsurf. If not, see &lt;https://www.gnu.org/licenses/&gt;.</span>
+<span class="c1">######################################################################</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.morphism</span><span class="w"> </span><span class="kn">import</span> <span class="n">Morphism</span>
+
+
+<div class="viewcode-block" id="HyperbolicPlaneIsomorphism">
+<a class="viewcode-back" href="../../../geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">HyperbolicPlaneIsomorphism</span><span class="p">(</span><span class="n">Morphism</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    An orientation preserving isometry from a hyperbolic plane to a</span>
+<span class="sd">    hyperbolic plane over the same base ring, of another quadratic form.</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``parent`` -- the homset ``Hom(H_1, H_2)`` of two</span>
+<span class="sd">      :class:`~flatsurf.geometry.hyperbolic.HyperbolicPlane` over the same</span>
+<span class="sd">      base ring `F`, of the forms `Q_1` and `Q_2`</span>
+
+<span class="sd">    - ``matrix`` -- a 3×3 matrix `A` over `F` with `A^T Q_2 A = \lambda Q_1`</span>
+<span class="sd">      and `\lambda &gt; 0`, of positive determinant, the last coordinate of `A</span>
+<span class="sd">      (0, 0, 1)` positive; it is defined up to a positive scalar</span>
+
+<span class="sd">    - ``check`` -- a boolean (default: ``True``); whether to check the</span>
+<span class="sd">      conditions on ``matrix``</span>
+
+<span class="sd">    EXAMPLES:</span>
+
+<span class="sd">    An isomorphism from the plane of `x^2 + 2y^2 - 3z^2` to the plane of `x^2</span>
+<span class="sd">    + y^2 - z^2` over the rationals, which sends the isotropic vector `(1, 1,</span>
+<span class="sd">    1)` to the isotropic vector `(1, 0, 1)`::</span>
+
+<span class="sd">        sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">        sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">        sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">        sage: A3 = matrix([[25/4, 23/2, -69/4], [0, 6, -6], [-23/4, -25/2, 75/4]])</span>
+<span class="sd">        sage: f = H3.isomorphism(H, matrix=A3)</span>
+<span class="sd">        sage: A3.transpose() * H.quadratic_form() * A3 == 6 * H3.quadratic_form()</span>
+<span class="sd">        True</span>
+
+<span class="sd">    It sends a kite to a polygon with the same sides, angles and area::</span>
+
+<span class="sd">        sage: P = H3.polygon(vertices=[(0, 0), (1/2, -1/2), (3/4, 0), (1/2, 1/2)])</span>
+<span class="sd">        sage: Q = f(P)</span>
+<span class="sd">        sage: [v.coordinates(model=&quot;klein&quot;) for v in Q.vertices()]</span>
+<span class="sd">        [(-23/25, -8/25), (-53/59, -24/59), (-67/77, -32/77), (-67/77, -24/77)]</span>
+<span class="sd">        sage: Q.parent() is H</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: Q._cosh2_sides() == P._cosh2_sides()</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: Q._cosh2_sides()</span>
+<span class="sd">        (4/3, 49/39, 49/39, 4/3)</span>
+<span class="sd">        sage: Q.angles(numerical=True)  # abs tol 1e-12</span>
+<span class="sd">        (0.3040867239846964, 0.14102355421224375, 0.38101825537203543, 0.14102355421224375)</span>
+<span class="sd">        sage: Q.area(numerical=True)  # abs tol 1e-12</span>
+<span class="sd">        0.032847912218780584</span>
+
+<span class="sd">    It conjugates the side pairing of the kite, from its edge 0 to its edge</span>
+<span class="sd">    3, into the group of `x^2 + y^2 - z^2`::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">        sage: G3 = HyperbolicIsometryGroup(QQ, form=[1, 2, -3])</span>
+<span class="sd">        sage: g = G3([[-1/3, -4/3, 0], [2/3, -1/3, 0], [0, 0, 1]])</span>
+<span class="sd">        sage: f(g)</span>
+<span class="sd">        [ -179/8   -71/6 -607/24]</span>
+<span class="sd">        [   -7/2      -3    -9/2]</span>
+<span class="sd">        [  181/8    73/6  617/24]</span>
+<span class="sd">        sage: f(g).trace()</span>
+<span class="sd">        1/3</span>
+<span class="sd">        sage: f(g).parent()</span>
+<span class="sd">        Group of isometries of the hyperbolic plane over Rational Field</span>
+
+<span class="sd">    It sends the surface glued from the kite to a surface of the plane of `x^2</span>
+<span class="sd">    + y^2 - z^2`::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">        sage: S = MutableOrientedHyperbolicSurface(H3)</span>
+<span class="sd">        sage: S.add_polygon(P)</span>
+<span class="sd">        0</span>
+<span class="sd">        sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">        sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">        sage: S.set_immutable()</span>
+<span class="sd">        sage: T = f(S)</span>
+<span class="sd">        sage: T.hyperbolic_plane() is H</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: T.is_mutable()</span>
+<span class="sd">        False</span>
+<span class="sd">        sage: T.edge_transformation(0, 0) == f(g)</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: sorted(T.angles(numerical=True))  # abs tol 1e-12</span>
+<span class="sd">        [0.2820471084244875, 0.3040867239846964, 0.38101825537203543]</span>
+
+<span class="sd">    TESTS::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import HyperbolicPlaneIsomorphism</span>
+<span class="sd">        sage: isinstance(f, HyperbolicPlaneIsomorphism)</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: TestSuite(T).run()</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="p">,</span> <span class="n">matrix</span><span class="p">,</span> <span class="n">check</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+        <span class="n">Morphism</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="p">)</span>
+
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">matrix</span> <span class="k">as</span> <span class="n">Matrix</span>
+
+        <span class="n">H1</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span>
+        <span class="n">H2</span> <span class="o">=</span> <span class="n">parent</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span>
+        <span class="n">F</span> <span class="o">=</span> <span class="n">H1</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+
+        <span class="k">if</span> <span class="n">H2</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">F</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;the planes must have the same base ring but </span><span class="si">{</span><span class="n">F</span><span class="si">}</span><span class="s2"> is not </span><span class="si">{</span><span class="n">H2</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="p">)</span>
+
+        <span class="n">A</span> <span class="o">=</span> <span class="n">Matrix</span><span class="p">(</span><span class="n">F</span><span class="p">,</span> <span class="n">matrix</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="n">check</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_check</span><span class="p">(</span><span class="n">H1</span><span class="p">,</span> <span class="n">H2</span><span class="p">,</span> <span class="n">A</span><span class="p">)</span>
+
+        <span class="n">A</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span> <span class="o">=</span> <span class="n">A</span>
+
+    <span class="nd">@staticmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">_check</span><span class="p">(</span><span class="n">H1</span><span class="p">,</span> <span class="n">H2</span><span class="p">,</span> <span class="n">A</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Raise a ``ValueError`` if ``A`` is not the matrix of an orientation</span>
+<span class="sd">        preserving isometry from ``H1`` to ``H2``.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_plane_morphism import HyperbolicPlaneIsomorphism</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: HyperbolicPlaneIsomorphism._check(H8, H3, diagonal_matrix([1, 2, 2]))</span>
+
+<span class="sd">        TESTS:</span>
+
+<span class="sd">        Each condition on the matrix is checked::</span>
+
+<span class="sd">            sage: HyperbolicPlaneIsomorphism._check(H8, H3, identity_matrix(3))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: matrix must send the form of the codomain to a positive multiple of the form of the domain</span>
+<span class="sd">            sage: HyperbolicPlaneIsomorphism._check(H8, H3, -diagonal_matrix([1, 2, 2]))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: matrix must send the point (0, 0, 1) to a positive last coordinate</span>
+<span class="sd">            sage: HyperbolicPlaneIsomorphism._check(H8, H3, diagonal_matrix([1, -2, 2]))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: matrix must have a positive determinant</span>
+<span class="sd">            sage: HyperbolicPlaneIsomorphism._check(H8, H3, identity_matrix(2))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: matrix must be 3×3</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="n">A</span><span class="o">.</span><span class="n">dimensions</span><span class="p">()</span> <span class="o">!=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;matrix must be 3×3&quot;</span><span class="p">)</span>
+
+        <span class="n">Q1</span> <span class="o">=</span> <span class="n">H1</span><span class="o">.</span><span class="n">quadratic_form</span><span class="p">()</span>
+        <span class="n">D</span> <span class="o">=</span> <span class="n">A</span><span class="o">.</span><span class="n">transpose</span><span class="p">()</span> <span class="o">*</span> <span class="n">H2</span><span class="o">.</span><span class="n">quadratic_form</span><span class="p">()</span> <span class="o">*</span> <span class="n">A</span>
+        <span class="c1"># D has the signature of Q1 when it is a nonzero multiple of Q1, so the</span>
+        <span class="c1"># multiple D[0, 0] cannot be negative.</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">D</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">D</span> <span class="o">!=</span> <span class="n">D</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">Q1</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="s2">&quot;matrix must send the form of the codomain to a positive multiple of the form of the domain&quot;</span>
+            <span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">A</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="s2">&quot;matrix must send the point (0, 0, 1) to a positive last coordinate&quot;</span>
+            <span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">A</span><span class="o">.</span><span class="n">det</span><span class="p">()</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;matrix must have a positive determinant&quot;</span><span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicPlaneIsomorphism.matrix">
+<a class="viewcode-back" href="../../../geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.matrix">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">matrix</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the matrix of this isomorphism, defined up to a positive scalar.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H8.isomorphism(H3).matrix()</span>
+<span class="sd">            [1 0 0]</span>
+<span class="sd">            [0 2 0]</span>
+<span class="sd">            [0 0 2]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_repr_type</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the type of this morphism as printed.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H3.isomorphism(H3)._repr_type()</span>
+<span class="sd">            &#39;Hyperbolic plane&#39;</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="s2">&quot;Hyperbolic plane&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_repr_defn</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the definition of this morphism as printed, its matrix.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H3.isomorphism(H3)._repr_defn()</span>
+<span class="sd">            &#39;[1 0 0]\n[0 1 0]\n[0 0 1]&#39;</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">repr</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span><span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicPlaneIsomorphism.is_identity">
+<a class="viewcode-back" href="../../../geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.is_identity">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_identity</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return whether this isomorphism is the identity of its domain.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H3.isomorphism(H3).is_identity()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: H3.isomorphism(H3, matrix=diagonal_matrix([2, 2, 2])).is_identity()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H8.isomorphism(H3).is_identity()</span>
+<span class="sd">            False</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span> <span class="ow">is</span> <span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="ow">and</span> <span class="n">A</span><span class="o">.</span><span class="n">is_scalar</span><span class="p">(</span><span class="n">A</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">])</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_normalized_matrix</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the matrix of this isomorphism divided by the absolute value of</span>
+<span class="sd">        its first nonzero entry.</span>
+
+<span class="sd">        Two matrices that differ by a positive scalar have the same</span>
+<span class="sd">        normalization.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H3.isomorphism(H3, matrix=diagonal_matrix([3, 3, 3]))._normalized_matrix()</span>
+<span class="sd">            [1 0 0]</span>
+<span class="sd">            [0 1 0]</span>
+<span class="sd">            [0 0 1]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span>
+        <span class="n">pivot</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">entry</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">A</span><span class="o">.</span><span class="n">list</span><span class="p">()</span> <span class="k">if</span> <span class="n">entry</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">pivot</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">pivot</span> <span class="o">=</span> <span class="o">-</span><span class="n">pivot</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="n">A</span> <span class="o">/</span> <span class="n">pivot</span>
+        <span class="n">A</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">A</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_richcmp_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">,</span> <span class="n">op</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Compare this isomorphism to ``other``, an isomorphism with the same</span>
+<span class="sd">        domain and codomain; they are equal when their matrices differ by a</span>
+<span class="sd">        positive scalar.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">            sage: A3 = matrix([[25/4, 23/2, -69/4], [0, 6, -6], [-23/4, -25/2, 75/4]])</span>
+<span class="sd">            sage: H3.isomorphism(H, matrix=A3) == H3.isomorphism(H, matrix=2*A3)</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: H3.isomorphism(H3) != H3.isomorphism(H3, matrix=diagonal_matrix([2, 2, 2]))</span>
+<span class="sd">            False</span>
+<span class="sd">            sage: H3.isomorphism(H, matrix=A3) == H.isomorphism(H)</span>
+<span class="sd">            False</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.structure.richcmp</span><span class="w"> </span><span class="kn">import</span> <span class="n">op_EQ</span><span class="p">,</span> <span class="n">op_NE</span>
+
+        <span class="k">if</span> <span class="n">op</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="n">op_EQ</span><span class="p">,</span> <span class="n">op_NE</span><span class="p">):</span>
+            <span class="k">return</span> <span class="bp">NotImplemented</span>
+
+        <span class="n">equal</span> <span class="o">=</span> <span class="p">(</span>
+            <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">HyperbolicPlaneIsomorphism</span><span class="p">)</span>
+            <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span> <span class="ow">is</span> <span class="n">other</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span>
+            <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span> <span class="ow">is</span> <span class="n">other</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span>
+            <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">_normalized_matrix</span><span class="p">()</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">_normalized_matrix</span><span class="p">()</span>
+        <span class="p">)</span>
+        <span class="k">return</span> <span class="n">equal</span> <span class="o">==</span> <span class="p">(</span><span class="n">op</span> <span class="o">==</span> <span class="n">op_EQ</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return a hash value for this isomorphism, compatible with ``==``.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: hash(H3.isomorphism(H3)) == hash(H3.isomorphism(H3, matrix=diagonal_matrix([2, 2, 2])))</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">hash</span><span class="p">((</span><span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_normalized_matrix</span><span class="p">()))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__invert__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the inverse of this isomorphism, of matrix `A^{-1}`.</span>
+
+<span class="sd">        EXAMPLES:</span>
+
+<span class="sd">        Over `\QQ(\sqrt{3})`, an isomorphism to the plane of `x^2 + y^2 - z^2`</span>
+<span class="sd">        and its inverse::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: K.&lt;a&gt; = NumberField(x^2 - 3, embedding=AA(3).sqrt())</span>
+<span class="sd">            sage: H3K = HyperbolicPlane(K, form=[1, 2, -3])</span>
+<span class="sd">            sage: HK = HyperbolicPlane(K)</span>
+<span class="sd">            sage: f = H3K.isomorphism(HK, matrix=matrix(K, [[7/12*a, 0, -5/4], [0, 1, 0], [-5/12*a, 0, 7/4]]))</span>
+<span class="sd">            sage: P = H3K.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)])</span>
+<span class="sd">            sage: Q = f(P)</span>
+<span class="sd">            sage: [v.coordinates(model=&quot;klein&quot;) for v in Q.vertices()]</span>
+<span class="sd">            [(-5/7, 0), (48/563*a - 385/563, 0), (-5/7, 2/7)]</span>
+<span class="sd">            sage: Q.angles(numerical=True)  # abs tol 1e-12</span>
+<span class="sd">            (0.25, 0.14875643774533862, 0.09122814004003268)</span>
+<span class="sd">            sage: P.angles(numerical=True)  # abs tol 1e-12</span>
+<span class="sd">            (0.25, 0.14875643774533862, 0.09122814004003268)</span>
+<span class="sd">            sage: (~f)(Q) == P</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: ~f</span>
+<span class="sd">            Hyperbolic plane morphism:</span>
+<span class="sd">              From: Hyperbolic Plane over Number Field in a with defining polynomial x^2 - 3 with a = 1.732050807568878?</span>
+<span class="sd">              To:   Hyperbolic Plane over Number Field in a with defining polynomial x^2 - 3 with a = 1.732050807568878? with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">              Defn: [7/6*a     0 5/6*a]</span>
+<span class="sd">                    [    0     1     0]</span>
+<span class="sd">                    [  5/6     0   7/6]</span>
+
+<span class="sd">        A polygon of the plane of `x^2 + 2y^2 - 3z^2` over `\QQ` is moved to</span>
+<span class="sd">        the plane over `\QQ(\sqrt{3})` first::</span>
+
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f(H3.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)])) == Q</span>
+<span class="sd">            True</span>
+
+<span class="sd">        The composition with the inverse is the identity::</span>
+
+<span class="sd">            sage: (~f) * f == H3K.isomorphism(H3K)</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: f * (~f) == HK.isomorphism(HK)</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.homset</span><span class="w"> </span><span class="kn">import</span> <span class="n">Hom</span>
+
+        <span class="n">A</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span><span class="o">.</span><span class="n">inverse</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">HyperbolicPlaneIsomorphism</span><span class="p">(</span>
+            <span class="n">Hom</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()),</span> <span class="n">A</span><span class="p">,</span> <span class="n">check</span><span class="o">=</span><span class="kc">False</span>
+        <span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicPlaneIsomorphism.section">
+<a class="viewcode-back" href="../../../geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.section">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">section</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the inverse of this isomorphism.</span>
+
+<span class="sd">        This is the same as ``~self``; surface morphisms spell their inverse</span>
+<span class="sd">        ``section()``, so that code written for both works.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+<span class="sd">            sage: f.section() == ~f</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: f.section().matrix()</span>
+<span class="sd">            [  1   0   0]</span>
+<span class="sd">            [  0 1/2   0]</span>
+<span class="sd">            [  0   0 1/2]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="o">~</span><span class="bp">self</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_composition_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">right</span><span class="p">,</span> <span class="n">homset</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the composition of this isomorphism with ``right``, ``right``</span>
+<span class="sd">        applied first.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">            sage: A3 = matrix([[25/4, 23/2, -69/4], [0, 6, -6], [-23/4, -25/2, 75/4]])</span>
+<span class="sd">            sage: g = H3.isomorphism(H, matrix=A3) * H8.isomorphism(H3)</span>
+<span class="sd">            sage: g.matrix()</span>
+<span class="sd">            [ 25/4    23 -69/2]</span>
+<span class="sd">            [    0    12   -12]</span>
+<span class="sd">            [-23/4   -25  75/2]</span>
+<span class="sd">            sage: g.domain() is H8 and g.codomain() is H</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">HyperbolicPlaneIsomorphism</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">HyperbolicPlaneIsomorphism</span><span class="p">(</span>
+                <span class="n">homset</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span> <span class="o">*</span> <span class="n">right</span><span class="o">.</span><span class="n">_matrix</span><span class="p">,</span> <span class="n">check</span><span class="o">=</span><span class="kc">False</span>
+            <span class="p">)</span>
+
+        <span class="k">return</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">_composition_</span><span class="p">(</span><span class="n">right</span><span class="p">,</span> <span class="n">homset</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_call_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the image of the point or convex set ``x`` of the domain.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+<span class="sd">            sage: f._call_(H8.point(1/4, 1/8, model=&quot;klein&quot;))</span>
+<span class="sd">            (1/8, 1/8)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="n">x</span><span class="o">.</span><span class="n">_apply_isometry_klein</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span><span class="p">,</span> <span class="n">codomain</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">())</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the image of ``x`` under this isomorphism.</span>
+
+<span class="sd">        INPUT:</span>
+
+<span class="sd">        - ``x`` -- a point or a convex set of the domain, a</span>
+<span class="sd">          :class:`~flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon`, an</span>
+<span class="sd">          isometry of the group of the domain, a</span>
+<span class="sd">          :class:`~flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup`</span>
+<span class="sd">          of that group, or a hyperbolic surface whose polygons live in the</span>
+<span class="sd">          domain; an object of a plane with the form of the domain over a</span>
+<span class="sd">          subring of the base ring is moved to the domain first</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+
+<span class="sd">        Points and convex sets::</span>
+
+<span class="sd">            sage: p = H8.point(1/4, 1/8, model=&quot;klein&quot;)</span>
+<span class="sd">            sage: f(p)</span>
+<span class="sd">            (1/8, 1/8)</span>
+<span class="sd">            sage: f(p).parent() is H3</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: q = H8.point(0, 0, model=&quot;klein&quot;)</span>
+<span class="sd">            sage: f(p.segment(q)) == f(p).segment(f(q))</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: f(H8.geodesic(p, q)) == H3.geodesic(f(p), f(q))</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: f(H8.geodesic(p, q).left_half_space()) == H3.geodesic(f(p), f(q)).left_half_space()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: f(H8.empty_set()) == H3.empty_set()</span>
+<span class="sd">            True</span>
+
+<span class="sd">        Polygons::</span>
+
+<span class="sd">            sage: f(H8.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">            Hyperbolic polygon with vertices [(0, 0), (1/4, 0), (0, 1/2)]</span>
+
+<span class="sd">        Subgroups of isometries; a subgroup over `\QQ` is moved to the group</span>
+<span class="sd">        over `\QQ(\sqrt{3})` first::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup, _form_reflection</span>
+<span class="sd">            sage: G3 = HyperbolicIsometryGroup(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: Q = G3.quadratic_form()</span>
+<span class="sd">            sage: r = G3.some_elements()[2]</span>
+<span class="sd">            sage: n = Q.inverse() * vector(QQ, (1/2, 0, 1)).cross_product(vector(QQ, (0, 1/2, 1)))</span>
+<span class="sd">            sage: s = G3(_form_reflection(vector(QQ, (0, 1, 0)), Q) * _form_reflection(n, Q))</span>
+<span class="sd">            sage: K.&lt;a&gt; = NumberField(x^2 - 3, embedding=AA(3).sqrt())</span>
+<span class="sd">            sage: g = H3.standard_form_isometry(K)</span>
+<span class="sd">            sage: g.matrix()</span>
+<span class="sd">            [ 7/12*a       0    -5/4]</span>
+<span class="sd">            [      0       1       0]</span>
+<span class="sd">            [-5/12*a       0     7/4]</span>
+<span class="sd">            sage: G = g(G3.subgroup([r, s]))</span>
+<span class="sd">            sage: G</span>
+<span class="sd">            Subgroup with 2 generators of Group of isometries of the hyperbolic plane over Number Field in a with defining polynomial x^2 - 3 with a = 1.732050807568878?</span>
+<span class="sd">            sage: G.gens()</span>
+<span class="sd">            ([-31/18  7/9*a -35/18]</span>
+<span class="sd">             [-7/9*a   -1/3 -5/9*a]</span>
+<span class="sd">             [ 35/18 -5/9*a  43/18],</span>
+<span class="sd">             [ 35/51*a - 409/204    -14/17*a + 5/17  37/51*a - 455/204]</span>
+<span class="sd">             [    14/17*a - 5/17              -5/17     10/17*a - 7/17]</span>
+<span class="sd">             [-37/51*a + 455/204     10/17*a - 7/17 -35/51*a + 553/204])</span>
+<span class="sd">            sage: [h.trace() for h in G.gens()]</span>
+<span class="sd">            [1/3, 7/17]</span>
+
+<span class="sd">        TESTS::</span>
+
+<span class="sd">            sage: f(42)</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            NotImplementedError: cannot map Integer through a hyperbolic plane isomorphism</span>
+<span class="sd">            sage: f(H3.point(0, 0, model=&quot;klein&quot;))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: (0, 0) does not lie in the domain of this isomorphism</span>
+<span class="sd">            sage: f(G3.subgroup([r]))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: Subgroup with 1 generator of Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2 does not lie in the domain of this isomorphism</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicConeSurfaces</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicConvexSet</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+            <span class="n">HyperbolicIsometry</span><span class="p">,</span>
+            <span class="n">HyperbolicIsometrySubgroup</span><span class="p">,</span>
+        <span class="p">)</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_polygon</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPolygon</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.surface</span><span class="w"> </span><span class="kn">import</span> <span class="n">Surface_base</span>
+
+        <span class="n">H1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span>
+        <span class="n">F</span> <span class="o">=</span> <span class="n">H1</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="p">(</span><span class="n">HyperbolicConvexSet</span><span class="p">,</span> <span class="n">HyperbolicPolygon</span><span class="p">)):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_require_domain</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">.</span><span class="n">parent</span><span class="p">())</span>
+            <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">HyperbolicPolygon</span><span class="p">):</span>
+                <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_image_polygon</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">F</span><span class="p">))</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_call_</span><span class="p">(</span><span class="n">H1</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">HyperbolicIsometry</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_require_domain</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">())</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_image_isometry</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">HyperbolicIsometrySubgroup</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_require_domain</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">())</span>
+            <span class="k">if</span> <span class="n">x</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">F</span><span class="p">:</span>
+                <span class="n">x</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">F</span><span class="p">)</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_isometry_groups</span><span class="p">()[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">subgroup</span><span class="p">(</span>
+                <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">_image_isometry</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">x</span><span class="o">.</span><span class="n">gens</span><span class="p">()]</span>
+            <span class="p">)</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">Surface_base</span><span class="p">)</span> <span class="ow">and</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">HyperbolicConeSurfaces</span><span class="p">()</span><span class="o">.</span><span class="n">Oriented</span><span class="p">():</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_require_domain</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">x</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">())</span>
+            <span class="k">if</span> <span class="n">x</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">F</span><span class="p">:</span>
+                <span class="n">x</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">F</span><span class="p">)</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_image_surface</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+
+        <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">&quot;cannot map </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2"> through a hyperbolic plane isomorphism&quot;</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_require_domain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">plane</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Raise a ``ValueError`` if the object ``x`` of the hyperbolic ``plane``</span>
+<span class="sd">        does not coerce into the domain of this isomorphism.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H3.isomorphism(H3)</span>
+<span class="sd">            sage: f._require_domain(&quot;x&quot;, HyperbolicPlane(QQ))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: x does not lie in the domain of this isomorphism</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span><span class="o">.</span><span class="n">has_coerce_map_from</span><span class="p">(</span><span class="n">plane</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s2"> does not lie in the domain of this isomorphism&quot;</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_image_polygon</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">P</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the image of the polygon ``P`` of the domain: the polygon of</span>
+<span class="sd">        the codomain whose vertices are the images of its vertices, in the</span>
+<span class="sd">        same order.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+<span class="sd">            sage: f._image_polygon(H8.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">            Hyperbolic polygon with vertices [(0, 0), (1/4, 0), (0, 1/2)]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_polygon</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPolygon</span>
+
+        <span class="n">A</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span>
+        <span class="n">images</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">P</span><span class="o">.</span><span class="n">_v</span><span class="p">:</span>
+            <span class="n">X</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">y</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+            <span class="n">Y</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">y</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+            <span class="n">Z</span> <span class="o">=</span> <span class="n">A</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">y</span> <span class="o">+</span> <span class="n">A</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+            <span class="n">images</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">X</span> <span class="o">/</span> <span class="n">Z</span><span class="p">,</span> <span class="n">Y</span> <span class="o">/</span> <span class="n">Z</span><span class="p">))</span>
+
+        <span class="c1"># The map is projective with Z &gt; 0 on the disk and det A &gt; 0, so it</span>
+        <span class="c1"># keeps the orientation, the convexity and the simplicity of P.</span>
+        <span class="k">return</span> <span class="n">HyperbolicPolygon</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">(),</span> <span class="n">images</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_image_isometry</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">g</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the image `A g A^{-1}` of the isometry ``g`` of the plane of</span>
+<span class="sd">        the domain, in the group of the codomain.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+<span class="sd">            sage: g = HyperbolicIsometryGroup(QQ, form=[1, 8, -12]).some_elements()[2]</span>
+<span class="sd">            sage: f._image_isometry(g)</span>
+<span class="sd">            [-7/9  8/9    0]</span>
+<span class="sd">            [-4/9 -7/9    0]</span>
+<span class="sd">            [   0    0    1]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">G1</span><span class="p">,</span> <span class="n">G2</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_isometry_groups</span><span class="p">()</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_matrix</span>
+        <span class="k">return</span> <span class="n">G2</span><span class="p">(</span><span class="n">A</span> <span class="o">*</span> <span class="n">G1</span><span class="p">(</span><span class="n">g</span><span class="p">)</span><span class="o">.</span><span class="n">matrix</span><span class="p">()</span> <span class="o">*</span> <span class="n">A</span><span class="o">.</span><span class="n">inverse</span><span class="p">())</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_isometry_groups</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the groups of isometries of the domain and of the codomain.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H3.isomorphism(H3)._isometry_groups()</span>
+<span class="sd">            (Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2,</span>
+<span class="sd">             Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicIsometryGroup</span>
+
+        <span class="n">F</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+        <span class="k">return</span> <span class="p">(</span>
+            <span class="n">HyperbolicIsometryGroup</span><span class="p">(</span><span class="n">F</span><span class="p">,</span> <span class="n">form</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">domain</span><span class="p">()</span><span class="o">.</span><span class="n">_form</span><span class="p">),</span>
+            <span class="n">HyperbolicIsometryGroup</span><span class="p">(</span><span class="n">F</span><span class="p">,</span> <span class="n">form</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span><span class="o">.</span><span class="n">_form</span><span class="p">),</span>
+        <span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicPlaneIsomorphism.isometry_group_morphism">
+<a class="viewcode-back" href="../../../geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.isometry_group_morphism">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">isometry_group_morphism</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the morphism of groups `g \mapsto A g A^{-1}` from the</span>
+<span class="sd">        isometries of the domain to the isometries of the codomain.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: f = H8.isomorphism(H3)</span>
+<span class="sd">            sage: phi = f.isometry_group_morphism()</span>
+<span class="sd">            sage: phi.domain()</span>
+<span class="sd">            Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 8*y^2 - 12*z^2</span>
+<span class="sd">            sage: phi.codomain()</span>
+<span class="sd">            Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">            sage: g = phi.domain().an_element()</span>
+<span class="sd">            sage: phi(g) == f(g)</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: phi(g).trace() == g.trace()</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.homset</span><span class="w"> </span><span class="kn">import</span> <span class="n">Hom</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.morphism</span><span class="w"> </span><span class="kn">import</span> <span class="n">SetMorphism</span>
+
+        <span class="n">G1</span><span class="p">,</span> <span class="n">G2</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_isometry_groups</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">SetMorphism</span><span class="p">(</span><span class="n">Hom</span><span class="p">(</span><span class="n">G1</span><span class="p">,</span> <span class="n">G2</span><span class="p">),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_image_isometry</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_image_surface</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">S</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the image of the hyperbolic surface ``S`` whose polygons live</span>
+<span class="sd">        in the domain: the surface of the codomain with the same labels, the</span>
+<span class="sd">        images of the polygons and the same gluings, immutable when ``S`` is.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">            sage: H8 = HyperbolicPlane(QQ, form=[1, 8, -12])</span>
+<span class="sd">            sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: S = MutableOrientedHyperbolicSurface(H8)</span>
+<span class="sd">            sage: S.add_polygon(H8.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">            0</span>
+<span class="sd">            sage: T = H8.isomorphism(H3)._image_surface(S)</span>
+<span class="sd">            sage: T.polygon(0)</span>
+<span class="sd">            Hyperbolic polygon with vertices [(0, 0), (1/4, 0), (0, 1/2)]</span>
+<span class="sd">            sage: T.is_mutable()</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_surface</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+            <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">,</span>
+        <span class="p">)</span>
+
+        <span class="n">T</span> <span class="o">=</span> <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">codomain</span><span class="p">())</span>
+        <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">S</span><span class="o">.</span><span class="n">labels</span><span class="p">():</span>
+            <span class="n">T</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_image_polygon</span><span class="p">(</span><span class="n">S</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)),</span> <span class="n">label</span><span class="o">=</span><span class="n">label</span><span class="p">)</span>
+
+        <span class="n">glued</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+        <span class="k">for</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">S</span><span class="o">.</span><span class="n">gluings</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">glued</span><span class="p">:</span>
+                <span class="k">continue</span>
+            <span class="n">T</span><span class="o">.</span><span class="n">glue</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>
+            <span class="n">glued</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+            <span class="n">glued</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">S</span><span class="o">.</span><span class="n">is_mutable</span><span class="p">():</span>
+            <span class="n">T</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+
+        <span class="k">return</span> <span class="n">T</span></div>
+
+
+
+<span class="n">_ALGORITHMS</span> <span class="o">=</span> <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;extension&quot;</span><span class="p">,</span> <span class="s2">&quot;conic&quot;</span><span class="p">,</span> <span class="s2">&quot;qfsolve&quot;</span><span class="p">,</span> <span class="s2">&quot;norm_equation&quot;</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return the matrix `A` of an isomorphism from the plane of the diagonal</span>
+<span class="sd">    form ``Q`` to the plane of `J = \mathrm{diag}(1, 1, -1)`, built from the</span>
+<span class="sd">    isotropic vector ``n`` of ``Q``.</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``Q`` -- the diagonal matrix `\mathrm{diag}(1, b, -c)` over a field `K`</span>
+
+<span class="sd">    - ``n`` -- a nonzero vector of `K^3` with `n^T Q n = 0`</span>
+
+<span class="sd">    OUTPUT:</span>
+
+<span class="sd">    A 3×3 matrix `A` over `K` with `A^T J A = Q/d` for some `d &gt; 0`, a</span>
+<span class="sd">    positive determinant and `A[2, 2] &gt; 0`.</span>
+
+<span class="sd">    ALGORITHM:</span>
+
+<span class="sd">    For `v` the first basis vector with `\langle n, v \rangle \neq 0`, the</span>
+<span class="sd">    vector `m = v - \langle v, v \rangle / (2 \langle n, v \rangle) n` is</span>
+<span class="sd">    isotropic, and `n, m` span a plane of signature `(1, 1)`. A nonzero</span>
+<span class="sd">    vector `e` orthogonal to both is then positive, of square `d &gt; 0`. With</span>
+<span class="sd">    `\beta = d / (2 \langle n, m \rangle)`, the vectors `n + \beta m, e, n -</span>
+<span class="sd">    \beta m` are orthogonal of squares `d, d, -d`, so that the matrix `P` of</span>
+<span class="sd">    these columns has `P^T Q P = d J` and `A = P^{-1}` has `A^T J A = Q/d`.</span>
+<span class="sd">    Replacing `A` by `-A` puts `A (0, 0, 1)` in the upper sheet of the cone</span>
+<span class="sd">    of `J`, and composing with the reflection `\mathrm{diag}(1, -1, 1)` makes</span>
+<span class="sd">    the determinant positive.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _isotropic_matrix</span>
+<span class="sd">        sage: Q = diagonal_matrix(QQ, [1, 2, -3])</span>
+<span class="sd">        sage: A = _isotropic_matrix(Q, vector(QQ, [1, 1, 1]))</span>
+<span class="sd">        sage: A</span>
+<span class="sd">        [  7/4   5/2 -15/4]</span>
+<span class="sd">        [    0     3    -3]</span>
+<span class="sd">        [ -5/4  -7/2  21/4]</span>
+<span class="sd">        sage: A.transpose() * diagonal_matrix(QQ, [1, 1, -1]) * A == 3/2 * Q</span>
+<span class="sd">        True</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">diagonal_matrix</span><span class="p">,</span> <span class="n">identity_matrix</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">matrix</span> <span class="k">as</span> <span class="n">Matrix</span>
+
+    <span class="n">K</span> <span class="o">=</span> <span class="n">Q</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">product</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">u</span> <span class="o">*</span> <span class="n">Q</span> <span class="o">*</span> <span class="n">v</span>
+
+    <span class="n">v</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">e</span> <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="n">identity_matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">columns</span><span class="p">()</span> <span class="k">if</span> <span class="n">product</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="n">v</span> <span class="o">-</span> <span class="n">product</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">product</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">v</span><span class="p">))</span> <span class="o">*</span> <span class="n">n</span>
+    <span class="n">e</span> <span class="o">=</span> <span class="n">Matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="n">Q</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="n">Q</span> <span class="o">*</span> <span class="n">m</span><span class="p">])</span><span class="o">.</span><span class="n">right_kernel</span><span class="p">()</span><span class="o">.</span><span class="n">basis</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">beta</span> <span class="o">=</span> <span class="n">product</span><span class="p">(</span><span class="n">e</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">product</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">m</span><span class="p">))</span>
+
+    <span class="n">A</span> <span class="o">=</span> <span class="n">Matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="n">n</span> <span class="o">+</span> <span class="n">beta</span> <span class="o">*</span> <span class="n">m</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">n</span> <span class="o">-</span> <span class="n">beta</span> <span class="o">*</span> <span class="n">m</span><span class="p">])</span><span class="o">.</span><span class="n">transpose</span><span class="p">()</span><span class="o">.</span><span class="n">inverse</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">A</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="o">-</span><span class="n">A</span>
+    <span class="k">if</span> <span class="n">A</span><span class="o">.</span><span class="n">det</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">A</span> <span class="o">=</span> <span class="n">diagonal_matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span> <span class="o">*</span> <span class="n">A</span>
+    <span class="k">return</span> <span class="n">A</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_square_root_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return the matrix of an isomorphism from the plane of the diagonal form</span>
+<span class="sd">    ``Q`` `= \mathrm{diag}(1, b, -c)` to the plane of `\mathrm{diag}(1, 1,</span>
+<span class="sd">    -1)` given by the square roots of `b`, `c` or `c/b` in the ring of ``Q``,</span>
+<span class="sd">    or ``None`` when none of them applies.</span>
+
+<span class="sd">    The matrix is `\mathrm{diag}(1, \sqrt{b}, \sqrt{c})` when both roots</span>
+<span class="sd">    exist; otherwise it comes from the isotropic vector `(\sqrt{c}, 0, 1)`</span>
+<span class="sd">    or `(0, \sqrt{c/b}, 1)`, see :func:`_isotropic_matrix`.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _square_root_matrix</span>
+<span class="sd">        sage: _square_root_matrix(diagonal_matrix(QQ, [1, 4, -9]))</span>
+<span class="sd">        [1 0 0]</span>
+<span class="sd">        [0 2 0]</span>
+<span class="sd">        [0 0 3]</span>
+<span class="sd">        sage: _square_root_matrix(diagonal_matrix(QQ, [1, 2, -4]))</span>
+<span class="sd">        [ 9/8    0 -7/4]</span>
+<span class="sd">        [   0    1    0]</span>
+<span class="sd">        [-7/8    0  9/4]</span>
+<span class="sd">        sage: _square_root_matrix(diagonal_matrix(QQ, [1, 2, -8]))</span>
+<span class="sd">        [    0  33/8 -31/4]</span>
+<span class="sd">        [   -1     0     0]</span>
+<span class="sd">        [    0 -31/8  33/4]</span>
+<span class="sd">        sage: _square_root_matrix(diagonal_matrix(QQ, [1, 2, -3])) is None</span>
+<span class="sd">        True</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">diagonal_matrix</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.modules.free_module_element</span><span class="w"> </span><span class="kn">import</span> <span class="n">vector</span>
+
+    <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="n">_positive_sqrt</span>
+
+    <span class="n">K</span> <span class="o">=</span> <span class="n">Q</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">Q</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="o">-</span><span class="n">Q</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+    <span class="n">root_b</span> <span class="o">=</span> <span class="n">_positive_sqrt</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+    <span class="n">root_c</span> <span class="o">=</span> <span class="n">_positive_sqrt</span><span class="p">(</span><span class="n">c</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">root_b</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">root_c</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">diagonal_matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">root_b</span><span class="p">,</span> <span class="n">root_c</span><span class="p">])</span>
+
+    <span class="k">if</span> <span class="n">root_c</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="n">root_c</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]))</span>
+
+    <span class="n">root</span> <span class="o">=</span> <span class="n">_positive_sqrt</span><span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="n">b</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">root</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">root</span><span class="p">,</span> <span class="mi">1</span><span class="p">]))</span>
+
+    <span class="k">return</span> <span class="kc">None</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_is_number_field</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return whether ``K`` is the rational field or a number field.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _is_number_field</span>
+<span class="sd">        sage: _is_number_field(QQ)</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: _is_number_field(AA)</span>
+<span class="sd">        False</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.number_fields</span><span class="w"> </span><span class="kn">import</span> <span class="n">NumberFields</span>
+
+    <span class="k">return</span> <span class="n">K</span> <span class="ow">in</span> <span class="n">NumberFields</span><span class="p">()</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_isotropic_vector</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">algorithm</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return a nonzero isotropic vector of the diagonal form ``Q``</span>
+<span class="sd">    `= \mathrm{diag}(1, b, -c)` over its ring `K`, found by ``algorithm``, or</span>
+<span class="sd">    ``None`` when the form is anisotropic over `K`.</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``Q`` -- a diagonal matrix over the rational field or a number field</span>
+
+<span class="sd">    - ``algorithm`` -- ``&quot;conic&quot;``, ``&quot;qfsolve&quot;`` or ``&quot;norm_equation&quot;``</span>
+
+<span class="sd">    The algorithms are:</span>
+
+<span class="sd">    - ``&quot;qfsolve&quot;`` -- PARI&#39;s ``qfsolve`` on ``Q``, over the rationals; it</span>
+<span class="sd">      returns a vector, or a prime at which the form is anisotropic</span>
+
+<span class="sd">    - ``&quot;conic&quot;`` -- a rational point `(x : y : z)` of the conic `x^2 + b y^2</span>
+<span class="sd">      - c z^2 = 0`, the vector `(x, y, z)`</span>
+
+<span class="sd">    - ``&quot;norm_equation&quot;`` -- an element `x + y j` of `K(j)`, `j^2 = -b`, of</span>
+<span class="sd">      relative norm `x^2 + b y^2 = c`, the vector `(x, y, 1)`</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _isotropic_vector</span>
+<span class="sd">        sage: Q = diagonal_matrix(QQ, [1, 2, -3])</span>
+<span class="sd">        sage: _isotropic_vector(Q, &quot;qfsolve&quot;)</span>
+<span class="sd">        (1, 1, 1)</span>
+<span class="sd">        sage: _isotropic_vector(Q, &quot;conic&quot;)</span>
+<span class="sd">        (1, 1, 1)</span>
+<span class="sd">        sage: _isotropic_vector(Q, &quot;norm_equation&quot;)</span>
+<span class="sd">        (-1, 1, 1)</span>
+<span class="sd">        sage: _isotropic_vector(diagonal_matrix(QQ, [1, 1, -3]), &quot;qfsolve&quot;) is None</span>
+<span class="sd">        True</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.modules.free_module_element</span><span class="w"> </span><span class="kn">import</span> <span class="n">vector</span>
+
+    <span class="n">K</span> <span class="o">=</span> <span class="n">Q</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">Q</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="o">-</span><span class="n">Q</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="o">==</span> <span class="s2">&quot;qfsolve&quot;</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.quadratic_forms.qfsolve</span><span class="w"> </span><span class="kn">import</span> <span class="n">qfsolve</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.structure.element</span><span class="w"> </span><span class="kn">import</span> <span class="n">Vector</span>
+
+        <span class="n">solution</span> <span class="o">=</span> <span class="n">qfsolve</span><span class="p">(</span><span class="n">Q</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">solution</span><span class="p">,</span> <span class="n">Vector</span><span class="p">):</span>
+            <span class="k">return</span> <span class="kc">None</span>
+        <span class="k">return</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">solution</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="o">==</span> <span class="s2">&quot;conic&quot;</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.schemes.plane_conics.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">Conic</span>
+
+        <span class="n">solvable</span><span class="p">,</span> <span class="n">point</span> <span class="o">=</span> <span class="n">Conic</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="o">-</span><span class="n">c</span><span class="p">])</span><span class="o">.</span><span class="n">has_rational_point</span><span class="p">(</span><span class="n">point</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">solvable</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">None</span>
+        <span class="k">return</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="nb">list</span><span class="p">(</span><span class="n">point</span><span class="p">))</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="o">==</span> <span class="s2">&quot;norm_equation&quot;</span><span class="p">:</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.polynomial.polynomial_ring_constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolynomialRing</span>
+
+        <span class="n">y</span> <span class="o">=</span> <span class="n">PolynomialRing</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">gen</span><span class="p">()</span>
+        <span class="n">solvable</span><span class="p">,</span> <span class="n">element</span> <span class="o">=</span> <span class="n">c</span><span class="o">.</span><span class="n">is_norm</span><span class="p">(</span><span class="n">K</span><span class="o">.</span><span class="n">extension</span><span class="p">(</span><span class="n">y</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="s2">&quot;j&quot;</span><span class="p">),</span> <span class="n">element</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">solvable</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">None</span>
+        <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">element</span><span class="o">.</span><span class="n">list</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="p">[</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+
+    <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;unsupported algorithm </span><span class="si">{</span><span class="n">algorithm</span><span class="si">!r}</span><span class="s2">&quot;</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_square_root_extension</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return the field `K(\sqrt{c})` as an absolute number field embedded in the</span>
+<span class="sd">    real algebraic numbers compatibly with the number field ``K``, with a</span>
+<span class="sd">    coercion from ``K``.</span>
+
+<span class="sd">    The embedding makes the coercion from ``K`` exist: SageMath coerces</span>
+<span class="sd">    between two number fields embedded in the reals when the generator of</span>
+<span class="sd">    one is an element of the other.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _square_root_extension</span>
+<span class="sd">        sage: _square_root_extension(QQ, 3)</span>
+<span class="sd">        Number Field in s with defining polynomial x^2 - 3 with s = 1.732050807568878?</span>
+<span class="sd">        sage: L.&lt;r&gt; = NumberField(x^2 - 2, embedding=AA(2).sqrt())</span>
+<span class="sd">        sage: F = _square_root_extension(L, r + 1)</span>
+<span class="sd">        sage: F</span>
+<span class="sd">        Number Field in s with defining polynomial x^4 - 2*x^2 - 1 with s = 1.553773974030038?</span>
+<span class="sd">        sage: F(r)</span>
+<span class="sd">        s^2 - 1</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">AA</span><span class="p">,</span> <span class="n">QQ</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.number_field.number_field</span><span class="w"> </span><span class="kn">import</span> <span class="n">NumberField</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.polynomial.polynomial_ring_constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">PolynomialRing</span>
+
+    <span class="n">root</span> <span class="o">=</span> <span class="n">AA</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="o">.</span><span class="n">sqrt</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="n">K</span> <span class="ow">is</span> <span class="n">QQ</span><span class="p">:</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="n">PolynomialRing</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="s2">&quot;x&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">gen</span><span class="p">()</span>
+        <span class="k">return</span> <span class="n">NumberField</span><span class="p">(</span><span class="n">x</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="n">QQ</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="s2">&quot;s&quot;</span><span class="p">,</span> <span class="n">embedding</span><span class="o">=</span><span class="n">root</span><span class="p">)</span>
+
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.rings.qqbar</span><span class="w"> </span><span class="kn">import</span> <span class="n">number_field_elements_from_algebraics</span>
+
+    <span class="c1"># TODO: For a relative number field K, K.gen() generates K over its base</span>
+    <span class="c1"># field, not over QQ. The field returned below therefore does not contain</span>
+    <span class="c1"># K and has no coercion from it, so this helper works for absolute number</span>
+    <span class="c1"># fields only. Missing: the absolute generator (K.absolute_field()), or</span>
+    <span class="c1"># the generators of the whole tower.</span>
+    <span class="n">F</span><span class="p">,</span> <span class="n">_</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">number_field_elements_from_algebraics</span><span class="p">(</span>
+        <span class="p">[</span><span class="n">AA</span><span class="p">(</span><span class="n">K</span><span class="o">.</span><span class="n">gen</span><span class="p">()),</span> <span class="n">root</span><span class="p">],</span> <span class="n">minimal</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">embedded</span><span class="o">=</span><span class="kc">True</span>
+    <span class="p">)</span>
+    <span class="k">return</span> <span class="n">NumberField</span><span class="p">(</span>
+        <span class="n">F</span><span class="o">.</span><span class="n">polynomial</span><span class="p">()</span><span class="o">.</span><span class="n">change_variable_name</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">),</span> <span class="s2">&quot;s&quot;</span><span class="p">,</span> <span class="n">embedding</span><span class="o">=</span><span class="n">F</span><span class="o">.</span><span class="n">gen_embedding</span><span class="p">()</span>
+    <span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_standard_form_matrix</span><span class="p">(</span><span class="n">plane</span><span class="p">,</span> <span class="n">ring</span><span class="p">,</span> <span class="n">isotropic_vector</span><span class="p">,</span> <span class="n">algorithm</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return the ring `F` and the matrix of the isomorphism from</span>
+<span class="sd">    ``plane.change_ring(F)`` to the plane of `x^2 + y^2 - z^2` over `F`.</span>
+
+<span class="sd">    This is a helper for</span>
+<span class="sd">    :meth:`~flatsurf.geometry.hyperbolic.HyperbolicPlane.standard_form_isometry`,</span>
+<span class="sd">    which documents the arguments.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_plane_morphism import _standard_form_matrix</span>
+<span class="sd">        sage: _standard_form_matrix(HyperbolicPlane(QQ, form=[1, 4, -9]), None, None, None)</span>
+<span class="sd">        (</span>
+<span class="sd">                         [1 0 0]</span>
+<span class="sd">                         [0 2 0]</span>
+<span class="sd">        Rational Field,  [0 0 3]</span>
+<span class="sd">        )</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.constructor</span><span class="w"> </span><span class="kn">import</span> <span class="n">identity_matrix</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">sage.modules.free_module_element</span><span class="w"> </span><span class="kn">import</span> <span class="n">vector</span>
+
+    <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="n">_not_defined_over</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_polygon</span><span class="w"> </span><span class="kn">import</span> <span class="n">_form_repr</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">_ALGORITHMS</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="s1">&#39;algorithm must be None, &quot;extension&quot;, &quot;conic&quot;, &quot;qfsolve&quot; or &quot;norm_equation&quot;&#39;</span>
+        <span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">isotropic_vector</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">algorithm</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;isotropic_vector and algorithm are exclusive&quot;</span><span class="p">)</span>
+
+    <span class="n">K</span> <span class="o">=</span> <span class="n">plane</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span> <span class="k">if</span> <span class="n">ring</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">ring</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">K</span><span class="o">.</span><span class="n">is_exact</span><span class="p">():</span>
+        <span class="c1"># The isomorphism is checked by exact comparisons of A^T J A with the</span>
+        <span class="c1"># form, which rounded square roots do not satisfy.</span>
+        <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">&quot;the isomorphism to the standard form needs an exact ring, not </span><span class="si">{</span><span class="n">K</span><span class="si">}</span><span class="s2">&quot;</span>
+        <span class="p">)</span>
+    <span class="n">Q</span> <span class="o">=</span> <span class="n">plane</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">K</span><span class="p">)</span><span class="o">.</span><span class="n">quadratic_form</span><span class="p">()</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="n">Q</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="o">-</span><span class="n">Q</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+
+    <span class="k">if</span> <span class="n">isotropic_vector</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">isotropic_vector</span> <span class="o">=</span> <span class="n">vector</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">isotropic_vector</span><span class="p">)</span>
+        <span class="k">if</span> <span class="p">(</span>
+            <span class="nb">len</span><span class="p">(</span><span class="n">isotropic_vector</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">3</span>
+            <span class="ow">or</span> <span class="ow">not</span> <span class="n">isotropic_vector</span>
+            <span class="ow">or</span> <span class="n">isotropic_vector</span> <span class="o">*</span> <span class="n">Q</span> <span class="o">*</span> <span class="n">isotropic_vector</span> <span class="o">!=</span> <span class="mi">0</span>
+        <span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;the vector </span><span class="si">{</span><span class="n">isotropic_vector</span><span class="si">}</span><span class="s2"> is not isotropic for </span><span class="si">{</span><span class="n">_form_repr</span><span class="p">(</span><span class="n">Q</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">plane</span><span class="o">.</span><span class="n">_standard</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">K</span><span class="p">,</span> <span class="n">identity_matrix</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;conic&quot;</span><span class="p">,</span> <span class="s2">&quot;qfsolve&quot;</span><span class="p">,</span> <span class="s2">&quot;norm_equation&quot;</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">algorithm</span> <span class="o">==</span> <span class="s2">&quot;qfsolve&quot;</span> <span class="ow">and</span> <span class="n">K</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">QQ</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;algorithm &quot;qfsolve&quot; needs the rational field, not </span><span class="si">{</span><span class="n">K</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">_is_number_field</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s1">&#39;algorithm &quot;</span><span class="si">{</span><span class="n">algorithm</span><span class="si">}</span><span class="s1">&quot; needs the rational field or a number field, not </span><span class="si">{</span><span class="n">K</span><span class="si">}</span><span class="s1">&#39;</span>
+            <span class="p">)</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="n">_isotropic_vector</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">algorithm</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">n</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="n">_not_defined_over</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">K</span><span class="p">,</span> <span class="n">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span>
+
+    <span class="n">A</span> <span class="o">=</span> <span class="n">_square_root_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">A</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">K</span><span class="p">,</span> <span class="n">A</span>
+
+    <span class="k">if</span> <span class="n">algorithm</span> <span class="o">==</span> <span class="s2">&quot;extension&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">_is_number_field</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="n">_not_defined_over</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+        <span class="n">F</span> <span class="o">=</span> <span class="n">_square_root_extension</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">F</span><span class="p">,</span> <span class="n">_square_root_matrix</span><span class="p">(</span><span class="n">plane</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">F</span><span class="p">)</span><span class="o">.</span><span class="n">quadratic_form</span><span class="p">())</span>
+
+    <span class="k">if</span> <span class="n">isotropic_vector</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">K</span><span class="p">,</span> <span class="n">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">isotropic_vector</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">K</span> <span class="ow">is</span> <span class="n">QQ</span><span class="p">:</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="n">_isotropic_vector</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="s2">&quot;qfsolve&quot;</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">_is_number_field</span><span class="p">(</span><span class="n">K</span><span class="p">):</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">AA</span>
+
+        <span class="k">for</span> <span class="n">place</span> <span class="ow">in</span> <span class="n">K</span><span class="o">.</span><span class="n">embeddings</span><span class="p">(</span><span class="n">AA</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">place</span><span class="p">(</span><span class="n">b</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">place</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="n">_not_defined_over</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+
+        <span class="n">degree</span> <span class="o">=</span> <span class="n">K</span><span class="o">.</span><span class="n">absolute_degree</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">degree</span> <span class="o">&gt;</span> <span class="mi">8</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;the search for an isotropic vector of </span><span class="si">{</span><span class="n">_form_repr</span><span class="p">(</span><span class="n">Q</span><span class="p">)</span><span class="si">}</span><span class="s2"> has no time &quot;</span>
+                <span class="sa">f</span><span class="s2">&quot;bound over a number field of degree </span><span class="si">{</span><span class="n">degree</span><span class="si">}</span><span class="s2">; pass &quot;</span>
+                <span class="sa">f</span><span class="s1">&#39;algorithm=&quot;norm_equation&quot;, &quot;conic&quot; or &quot;extension&quot;, an &#39;</span>
+                <span class="sa">f</span><span class="s2">&quot;isotropic_vector, or a ring with a square root of </span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2"> or of </span><span class="si">{</span><span class="n">c</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">b</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="p">)</span>
+        <span class="c1"># TODO: The isotropic vector comes from PARI&#39;s norm equation solver, so</span>
+        <span class="c1"># the isomorphism returned, and the matrix given by</span>
+        <span class="c1"># HyperbolicIsometry.psl2_matrix() for a form other than</span>
+        <span class="c1"># x^2 + y^2 - z^2, depend on the solution PARI picks. That choice may</span>
+        <span class="c1"># change with the PARI version. Missing: a normalisation of the</span>
+        <span class="c1"># isotropic vector, or of the resulting isomorphism, that makes the</span>
+        <span class="c1"># result independent of the solver.</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="n">_isotropic_vector</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="s2">&quot;norm_equation&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="kc">None</span>
+
+    <span class="k">if</span> <span class="n">n</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="n">_not_defined_over</span><span class="p">(</span><span class="n">K</span><span class="p">,</span> <span class="n">c</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">K</span><span class="p">,</span> <span class="n">_isotropic_matrix</span><span class="p">(</span><span class="n">Q</span><span class="p">,</span> <span class="n">n</span><span class="p">)</span>
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By the sage-flatsurf authors
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2016-2025, the sage-flatsurf authors.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

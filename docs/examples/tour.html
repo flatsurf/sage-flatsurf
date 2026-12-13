@@ -208,6 +208,8 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rel_deformations.html">Relative Period Deformations</a></li>
@@ -223,12 +225,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -245,8 +249,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -258,10 +268,12 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -271,12 +283,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -562,7 +576,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/b64df46188195337a345342fec5371a13d55be92ea71d0b97d596fefe8945453.png" src="../_images/b64df46188195337a345342fec5371a13d55be92ea71d0b97d596fefe8945453.png" />
+<img alt="../_images/895491e8c8413be9094926d617d31427e047b266c3c90835a138a52d59557a6a.png" src="../_images/895491e8c8413be9094926d617d31427e047b266c3c90835a138a52d59557a6a.png" />
 </div>
 </div>
 <p>Even more generality can be found in the collection <a class="reference internal" href="../geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators"><code class="xref py py-class docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a>.</p>
@@ -663,6 +677,7 @@ document.write(`
 <h3>Further Reading<a class="headerlink" href="#further-reading" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><a class="reference internal" href="defining_surfaces.html"><span class="doc std std-doc">Defining Surfaces</span></a></p></li>
+<li><p><a class="reference internal" href="surfaces_as_classes.html"><span class="doc std std-doc">Building finite and infinite surfaces as classes</span></a></p></li>
 <li><p><a class="reference internal" href="../geometry/similarity_surface_generators.html#module-flatsurf.geometry.similarity_surface_generators" title="flatsurf.geometry.similarity_surface_generators"><code class="xref py py-mod docutils literal notranslate"><span class="pre">flatsurf.geometry.similarity_surface_generators</span></code></a></p></li>
 </ul>
 </section>
@@ -925,7 +940,7 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0.332649016459072]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0.332950561521182]
 </pre></div>
 </div>
 </div>
@@ -1131,8 +1146,8 @@ g=6: 0
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1,2)(3,4)(5,6,7,8)(9,10,11,12)
-(1,3,5,9)(2,4,8,10)(6,12)(7,11)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1)(2)(3)(4)(5,6,7,8)(9,10)(11,12)(13,14,15,16)(17,18)(19,20)
+(1,2,3,4,5,9,11,13)(6,10,12,16,8,18,20,14)(7,17,19,15)
 </pre></div>
 </div>
 </div>
@@ -1445,7 +1460,7 @@ g=6: 0
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/337561b4f0c2082535dae6aedb8b8837b465659b86a4a204e5c23656d3a48bea.png" src="../_images/337561b4f0c2082535dae6aedb8b8837b465659b86a4a204e5c23656d3a48bea.png" />
+<img alt="../_images/785591fff03f963fc367abdc25fa5753e9eb565bc371f1675990f5c401246c49.png" src="../_images/785591fff03f963fc367abdc25fa5753e9eb565bc371f1675990f5c401246c49.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1456,7 +1471,7 @@ g=6: 0
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/f99a12efed33d260be48c8f25397caae8b253b84b40556065fcb69686dc8cb83.png" src="../_images/f99a12efed33d260be48c8f25397caae8b253b84b40556065fcb69686dc8cb83.png" />
+<img alt="../_images/61bec7f8e83282d24d14fae04ba0d9919b1a545f206f461bc3b429b8255d4de4.png" src="../_images/61bec7f8e83282d24d14fae04ba0d9919b1a545f206f461bc3b429b8255d4de4.png" />
 </div>
 </div>
 <div class="cell docutils container">
@@ -1467,7 +1482,7 @@ g=6: 0
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/fa941064c16992a871207543c0057870428d9e28efdd48988661f6ba9c12ca58.png" src="../_images/fa941064c16992a871207543c0057870428d9e28efdd48988661f6ba9c12ca58.png" />
+<img alt="../_images/d60a39d01e2011cc89d987a292f0ef6c23691106e394ce00183fc5393376ba85.png" src="../_images/d60a39d01e2011cc89d987a292f0ef6c23691106e394ce00183fc5393376ba85.png" />
 </div>
 </div>
 <p>We can work with <span class="math notranslate nohighlight">\(L^{\infty}\)</span>-Delaunay flat structures. These are also called <em>geometry</em> flat structures in <code class="docutils literal notranslate"><span class="pre">veerer</span></code>.</p>
@@ -1534,7 +1549,7 @@ g=6: 0
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/245396389c9898bf7bac491ce05df25becd3da6d697420f34181424e283faab6.png" src="../_images/245396389c9898bf7bac491ce05df25becd3da6d697420f34181424e283faab6.png" />
+<img alt="../_images/55ff84fbb2ae019215f55bb48a86eaf9faf0c4bb59510cdf534b3cb535cd4708.png" src="../_images/55ff84fbb2ae019215f55bb48a86eaf9faf0c4bb59510cdf534b3cb535cd4708.png" />
 </div>
 </div>
 <p>We now explore the <span class="math notranslate nohighlight">\(L^\infty\)</span>-Delaunay of a given linear family.</p>

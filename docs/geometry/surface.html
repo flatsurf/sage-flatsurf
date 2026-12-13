@@ -51,7 +51,7 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="surface_legacy" href="surface_legacy.html" />
-    <link rel="prev" title="subfield" href="subfield.html" />
+    <link rel="prev" title="subgroup" href="subgroup.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -206,6 +206,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -221,12 +223,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -243,8 +247,14 @@
 <li class="toctree-l2"><a class="reference internal" href="finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -256,10 +266,12 @@
 <li class="toctree-l2"><a class="reference internal" href="polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -269,12 +281,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -495,26 +509,20 @@ document.write(`
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.LabelsFromView"><code class="docutils literal notranslate"><span class="pre">LabelsFromView</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.add_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.add_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_edge_gluing"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_edge_gluing()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_polygon_gluings"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_polygon_gluings()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.cmp"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.cmp()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.delaunay_single_flip"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.delaunay_single_flip()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.from_surface"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.from_surface()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.glue"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.glue()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.join_polygons"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.join_polygons()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.opposite_edge"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.opposite_edge()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.refine_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.refine_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.relabel"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.relabel()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.remove_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.remove_polygon()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.replace_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.replace_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.reposition_polygons"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.reposition_polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.set_edge_pairing"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.set_edge_pairing()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.set_vertex_zero"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.set_vertex_zero()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.subdivide_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.subdivide_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.triangulate"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.triangulate()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.unglue"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.unglue()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface_base"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface_base</span></code></a><ul class="nav section-nav flex-column">
@@ -527,22 +535,23 @@ document.write(`
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.add_polygons"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.add_polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.change_base_label"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.change_base_label()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.components"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.components()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.glue"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.glue()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.is_mutable"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.is_mutable()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.labels()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.opposite_edge"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.opposite_edge()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygons"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.remove_polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.remove_polygon()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.replace_polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.replace_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.roots"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.roots()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_default_graphical_surface"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_default_graphical_surface()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_immutable"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_immutable()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_root"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_root()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_roots"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_roots()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.unglue"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.unglue()</span></code></a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface.Element"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface.Element</span></code></a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Polygons"><code class="docutils literal notranslate"><span class="pre">Polygons</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Polygons.__iter__"><code class="docutils literal notranslate"><span class="pre">Polygons.__iter__()</span></code></a></li>
 </ul>
@@ -553,6 +562,7 @@ document.write(`
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base"><code class="docutils literal notranslate"><span class="pre">Surface_base</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base.Element"><code class="docutils literal notranslate"><span class="pre">Surface_base.Element</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base.an_element"><code class="docutils literal notranslate"><span class="pre">Surface_base.an_element()</span></code></a></li>
 </ul>
 </li>
@@ -1012,11 +1022,6 @@ sage-flatsurf.</p>
 </pre></div>
 </div>
 <dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.add_polygon">
-<span class="sig-name descname"><span class="pre">add_polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">polygon</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.add_polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.add_polygon" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_edge_gluing">
 <span class="sig-name descname"><span class="pre">change_edge_gluing</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge1</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.change_edge_gluing"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_edge_gluing" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
@@ -1093,88 +1098,11 @@ Disconnected Surface built from 2 squares</p>
 </dd></dl>
 
 <dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.glue">
-<span class="sig-name descname"><span class="pre">glue</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.glue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.glue" title="Link to this definition">#</a></dt>
-<dd><p>Glue <code class="docutils literal notranslate"><span class="pre">x</span></code> and <code class="docutils literal notranslate"><span class="pre">y</span></code> with an (orientation preserving) similarity.</p>
-<p>INPUT:</p>
-<ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">x</span></code> – a pair consisting of a polygon label and an edge index for
-that polygon</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">y</span></code> – a pair consisting of a polygon label and an edge index for
-that polygon</p></li>
-</ul>
-<p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">,</span> <span class="n">polygons</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">())</span>
-<span class="mi">0</span>
-</pre></div>
-</div>
-<p>Glue two opposite sides of the square to each other:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
-</pre></div>
-</div>
-<p>Glue the other sides of the square to themselves:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-</pre></div>
-</div>
-<p>Note that existing gluings are removed when gluing already glued
-sides:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
-<span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">H_1</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
-</pre></div>
-</div>
-</dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.join_polygons">
 <span class="sig-name descname"><span class="pre">join_polygons</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">e1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">test</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">in_place</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.join_polygons"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.join_polygons" title="Link to this definition">#</a></dt>
 <dd><p>Overrides
 <a class="reference internal" href="categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.join_polygons" title="flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.join_polygons"><code class="xref py py-meth docutils literal notranslate"><span class="pre">flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.join_polygons()</span></code></a>
 to allow joining in-place.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.opposite_edge">
-<span class="sig-name descname"><span class="pre">opposite_edge</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.opposite_edge"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.opposite_edge" title="Link to this definition">#</a></dt>
-<dd><p>Return the edge that <code class="docutils literal notranslate"><span class="pre">edge</span></code> of <code class="docutils literal notranslate"><span class="pre">label</span></code> is glued to or <code class="docutils literal notranslate"><span class="pre">None</span></code> if this edge is unglued.</p>
-<p>This implements
-<a class="reference internal" href="categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge" title="flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge"><code class="xref py py-meth docutils literal notranslate"><span class="pre">flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge()</span></code></a>.</p>
-<p>INPUT:</p>
-<ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> – one of the labels included in <a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels" title="flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="xref py py-meth docutils literal notranslate"><span class="pre">labels()</span></code></a></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">edge</span></code> – a non-negative integer to specify an edge (the edges
-of a polygon are numbered starting from zero).</p></li>
-</ul>
-<p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
-<span class="mi">0</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
-<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
-<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
-<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
-<span class="n">doctest</span><span class="p">:</span><span class="n">warning</span>
-<span class="o">...</span>
-<span class="ne">UserWarning</span><span class="p">:</span> <span class="n">calling</span> <span class="n">opposite_edge</span><span class="p">()</span> <span class="k">with</span> <span class="n">a</span> <span class="n">single</span> <span class="n">argument</span> <span class="n">has</span> <span class="n">been</span> <span class="n">deprecated</span> <span class="ow">and</span> <span class="n">will</span> <span class="n">be</span> <span class="n">removed</span> <span class="ow">in</span> <span class="n">a</span> <span class="n">future</span> <span class="n">version</span> <span class="n">of</span> <span class="n">sage</span><span class="o">-</span><span class="n">flatsurf</span><span class="p">;</span> <span class="n">use</span> <span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span> <span class="n">instead</span>
-<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
-</pre></div>
-</div>
 </dd></dl>
 
 <dl class="py method">
@@ -1188,48 +1116,6 @@ of a polygon are numbered starting from zero).</p></li>
 <dd><p>Overrides
 <a class="reference internal" href="categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.relabel" title="flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.relabel"><code class="xref py py-meth docutils literal notranslate"><span class="pre">flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.relabel()</span></code></a>
 to allow relabeling in-place.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.remove_polygon">
-<span class="sig-name descname"><span class="pre">remove_polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.remove_polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.remove_polygon" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.replace_polygon">
-<span class="sig-name descname"><span class="pre">replace_polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polygon</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.replace_polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.replace_polygon" title="Link to this definition">#</a></dt>
-<dd><p>Replace the polygon <code class="docutils literal notranslate"><span class="pre">label</span></code> with <code class="docutils literal notranslate"><span class="pre">polygon</span></code> while keeping its
-gluings intact.</p>
-<p>INPUT:</p>
-<ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> – an element of <a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels" title="flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="xref py py-meth docutils literal notranslate"><span class="pre">labels()</span></code></a></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">polygon</span></code> – a Euclidean polygon</p></li>
-</ul>
-<p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
-<span class="mi">0</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">replace_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]))</span>
-</pre></div>
-</div>
-<p>The replacement of a polygon must have the same number of sides:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">replace_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]))</span>
-<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
-<span class="o">...</span>
-<span class="ne">ValueError</span><span class="p">:</span> <span class="n">polygon</span> <span class="n">must</span> <span class="n">be</span> <span class="n">a</span> <span class="n">quadrilateral</span>
-</pre></div>
-</div>
-<p>To replace the polygon without keeping its glueings, remove the polygon
-first and then add a new one:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">remove_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]),</span> <span class="n">label</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="mi">0</span>
-</pre></div>
-</div>
 </dd></dl>
 
 <dl class="py method">
@@ -1267,29 +1153,6 @@ to allow subdividing in-place.</p>
 <dd><p>Overrides
 <a class="reference internal" href="categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.triangulate" title="flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.triangulate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.triangulate()</span></code></a>
 to allow triangulating in-place.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutableOrientedSimilaritySurface.unglue">
-<span class="sig-name descname"><span class="pre">unglue</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutableOrientedSimilaritySurface.unglue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.unglue" title="Link to this definition">#</a></dt>
-<dd><p>Unglue the side <code class="docutils literal notranslate"><span class="pre">edge</span></code> of the polygon <code class="docutils literal notranslate"><span class="pre">label</span></code> if it is glued.</p>
-<p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">,</span> <span class="n">translation_surfaces</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">T</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="o">.</span><span class="n">from_surface</span><span class="p">(</span><span class="n">T</span><span class="p">)</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">unglue</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">gluings</span><span class="p">()</span>
-<span class="p">(((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)),</span> <span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)))</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
-<span class="n">Translation</span> <span class="n">Surface</span> <span class="k">with</span> <span class="n">boundary</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
-</pre></div>
-</div>
 </dd></dl>
 
 </dd></dl>
@@ -1370,7 +1233,7 @@ to provide in-place flipping of triangles.</p>
 <dd><p>Add an unglued polygon to this surface and return its label.</p>
 <p>INPUT:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">polygon</span></code> – a simple Euclidean polygon</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">polygon</span></code> – a simple polygon</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> – a hashable identifier or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>);
 if <code class="docutils literal notranslate"><span class="pre">None</span></code> an integer identifier is automatically selected</p></li>
 </ul>
@@ -1389,6 +1252,18 @@ if <code class="docutils literal notranslate"><span class="pre">None</span></cod
 
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;X&#39;</span><span class="p">)</span>
 <span class="s1">&#39;X&#39;</span>
+</pre></div>
+</div>
+<p>A polygon of another geometry is refused and the surface is left
+unchanged:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPlane</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">HyperbolicPlane</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">P</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">TypeError</span><span class="p">:</span> <span class="n">polygon</span> <span class="n">must</span> <span class="n">be</span> <span class="n">a</span> <span class="n">Euclidean</span> <span class="n">polygon</span>
+<span class="n">sage</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">S</span><span class="o">.</span><span class="n">polygons</span><span class="p">())</span>
+<span class="mi">2</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1465,6 +1340,48 @@ polygon labels.</p>
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutablePolygonalSurface.glue">
+<span class="sig-name descname"><span class="pre">glue</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutablePolygonalSurface.glue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutablePolygonalSurface.glue" title="Link to this definition">#</a></dt>
+<dd><p>Glue the edges <code class="docutils literal notranslate"><span class="pre">x</span></code> and <code class="docutils literal notranslate"><span class="pre">y</span></code> of polygons of this surface.</p>
+<p>The map that identifies the two edges is determined by the geometry
+of the surface, e.g., an orientation preserving similarity for
+<a class="reference internal" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface" title="flatsurf.geometry.surface.MutableOrientedSimilaritySurface"><code class="xref py py-class docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface</span></code></a>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">x</span></code> – a pair consisting of a polygon label and an edge index for
+that polygon</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">y</span></code> – a pair consisting of a polygon label and an edge index for
+that polygon</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">,</span> <span class="n">polygons</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">())</span>
+<span class="mi">0</span>
+</pre></div>
+</div>
+<p>Glue two opposite sides of the square to each other:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Glue the other sides of the square to themselves:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Note that existing gluings are removed when gluing already glued
+sides:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
+<span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">H_1</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.surface.MutablePolygonalSurface.is_mutable">
 <span class="sig-name descname"><span class="pre">is_mutable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutablePolygonalSurface.is_mutable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutablePolygonalSurface.is_mutable" title="Link to this definition">#</a></dt>
 <dd><p>Return whether this surface can be modified.</p>
@@ -1510,6 +1427,44 @@ method with a more efficient implementation.</p>
 <p class="admonition-title">See also</p>
 <p><a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygon" title="flatsurf.geometry.surface.MutablePolygonalSurface.polygon"><code class="xref py py-meth docutils literal notranslate"><span class="pre">polygon()</span></code></a> to translate polygon labels to the corresponding polygons</p>
 <p><a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygons" title="flatsurf.geometry.surface.MutablePolygonalSurface.polygons"><code class="xref py py-meth docutils literal notranslate"><span class="pre">polygons()</span></code></a> for the corresponding sequence of polygons</p>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutablePolygonalSurface.opposite_edge">
+<span class="sig-name descname"><span class="pre">opposite_edge</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutablePolygonalSurface.opposite_edge"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutablePolygonalSurface.opposite_edge" title="Link to this definition">#</a></dt>
+<dd><p>Return the edge that <code class="docutils literal notranslate"><span class="pre">edge</span></code> of <code class="docutils literal notranslate"><span class="pre">label</span></code> is glued to or <code class="docutils literal notranslate"><span class="pre">None</span></code> if this edge is unglued.</p>
+<p>This implements
+<a class="reference internal" href="categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge" title="flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge"><code class="xref py py-meth docutils literal notranslate"><span class="pre">flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.opposite_edge()</span></code></a>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> – one of the labels included in <a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels" title="flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="xref py py-meth docutils literal notranslate"><span class="pre">labels()</span></code></a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">edge</span></code> – a non-negative integer to specify an edge (the edges
+of a polygon are numbered starting from zero).</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
+<span class="mi">0</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">doctest</span><span class="p">:</span><span class="n">warning</span>
+<span class="o">...</span>
+<span class="ne">UserWarning</span><span class="p">:</span> <span class="n">calling</span> <span class="n">opposite_edge</span><span class="p">()</span> <span class="k">with</span> <span class="n">a</span> <span class="n">single</span> <span class="n">argument</span> <span class="n">has</span> <span class="n">been</span> <span class="n">deprecated</span> <span class="ow">and</span> <span class="n">will</span> <span class="n">be</span> <span class="n">removed</span> <span class="ow">in</span> <span class="n">a</span> <span class="n">future</span> <span class="n">version</span> <span class="n">of</span> <span class="n">sage</span><span class="o">-</span><span class="n">flatsurf</span><span class="p">;</span> <span class="n">use</span> <span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span> <span class="n">instead</span>
+<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+</pre></div>
 </div>
 </dd></dl>
 
@@ -1588,6 +1543,43 @@ associated to it).</p>
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">remove_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
 
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">())</span>
+<span class="mi">0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutablePolygonalSurface.replace_polygon">
+<span class="sig-name descname"><span class="pre">replace_polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polygon</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutablePolygonalSurface.replace_polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutablePolygonalSurface.replace_polygon" title="Link to this definition">#</a></dt>
+<dd><p>Replace the polygon <code class="docutils literal notranslate"><span class="pre">label</span></code> with <code class="docutils literal notranslate"><span class="pre">polygon</span></code> while keeping its
+gluings intact.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">label</span></code> – an element of <a class="reference internal" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels" title="flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="xref py py-meth docutils literal notranslate"><span class="pre">labels()</span></code></a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">polygon</span></code> – a polygon</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
+<span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">replace_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]))</span>
+</pre></div>
+</div>
+<p>The replacement of a polygon must have the same number of sides:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">replace_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]))</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">polygon</span> <span class="n">must</span> <span class="n">be</span> <span class="n">a</span> <span class="n">quadrilateral</span>
+</pre></div>
+</div>
+<p>To replace the polygon without keeping its glueings, remove the polygon
+first and then add a new one:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">remove_polygon</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)]),</span> <span class="n">label</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
 <span class="mi">0</span>
 </pre></div>
 </div>
@@ -1679,13 +1671,17 @@ thereby unlocks more methods that are available to such a surface:</p>
  <span class="s1">&#39;canonicalize_mapping&#39;</span><span class="p">,</span>
  <span class="s1">&#39;erase_marked_points&#39;</span><span class="p">,</span>
  <span class="s1">&#39;holonomy_field&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;holonomy_representation&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;is_orbifold&#39;</span><span class="p">,</span>
  <span class="s1">&#39;is_veering_triangulated&#39;</span><span class="p">,</span>
  <span class="s1">&#39;j_invariant&#39;</span><span class="p">,</span>
  <span class="s1">&#39;l_infinity_delaunay_triangulation&#39;</span><span class="p">,</span>
  <span class="s1">&#39;minimal_translation_cover&#39;</span><span class="p">,</span>
  <span class="s1">&#39;normalized_coordinates&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;orbifold_points&#39;</span><span class="p">,</span>
  <span class="s1">&#39;pyflatsurf&#39;</span><span class="p">,</span>
  <span class="s1">&#39;rel_deformation&#39;</span><span class="p">,</span>
+ <span class="s1">&#39;signature&#39;</span><span class="p">,</span>
  <span class="s1">&#39;stratum&#39;</span><span class="p">,</span>
  <span class="s1">&#39;veech_group&#39;</span><span class="p">,</span>
  <span class="s1">&#39;veering_triangulation&#39;</span><span class="p">}</span>
@@ -1816,6 +1812,29 @@ label chosen automatically.</p>
 </div>
 </dd></dl>
 
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.surface.MutablePolygonalSurface.unglue">
+<span class="sig-name descname"><span class="pre">unglue</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">label</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#MutablePolygonalSurface.unglue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.MutablePolygonalSurface.unglue" title="Link to this definition">#</a></dt>
+<dd><p>Unglue the side <code class="docutils literal notranslate"><span class="pre">edge</span></code> of the polygon <code class="docutils literal notranslate"><span class="pre">label</span></code> if it is glued.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">,</span> <span class="n">translation_surfaces</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">T</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="o">.</span><span class="n">from_surface</span><span class="p">(</span><span class="n">T</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">unglue</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">gluings</span><span class="p">()</span>
+<span class="p">(((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)),</span> <span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)))</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
+<span class="n">Translation</span> <span class="n">Surface</span> <span class="k">with</span> <span class="n">boundary</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
+</pre></div>
+</div>
+</dd></dl>
+
 </dd></dl>
 
 <dl class="py class">
@@ -1832,12 +1851,6 @@ orientation preserving similarities.</p>
 <span class="kc">True</span>
 </pre></div>
 </div>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="flatsurf.geometry.surface.OrientedSimilaritySurface.Element">
-<span class="sig-name descname"><span class="pre">Element</span></span><a class="headerlink" href="#flatsurf.geometry.surface.OrientedSimilaritySurface.Element" title="Link to this definition">#</a></dt>
-<dd><p>alias of <a class="reference internal" href="surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint" title="flatsurf.geometry.surface_objects.SurfacePoint"><code class="xref py py-class docutils literal notranslate"><span class="pre">SurfacePoint</span></code></a></p>
-</dd></dl>
-
 </dd></dl>
 
 <dl class="py class">
@@ -1958,6 +1971,12 @@ that all parent structures are immutable.</p>
 <span class="kc">True</span>
 </pre></div>
 </div>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="flatsurf.geometry.surface.Surface_base.Element">
+<span class="sig-name descname"><span class="pre">Element</span></span><a class="headerlink" href="#flatsurf.geometry.surface.Surface_base.Element" title="Link to this definition">#</a></dt>
+<dd><p>alias of <a class="reference internal" href="surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint" title="flatsurf.geometry.surface_objects.SurfacePoint"><code class="xref py py-class docutils literal notranslate"><span class="pre">SurfacePoint</span></code></a></p>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.surface.Surface_base.an_element">
 <span class="sig-name descname"><span class="pre">an_element</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/surface.html#Surface_base.an_element"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.surface.Surface_base.an_element" title="Link to this definition">#</a></dt>
@@ -1987,12 +2006,12 @@ that all parent structures are immutable.</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="subfield.html"
+       href="subgroup.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></p>
       </div>
     </a>
     <a class="right-next"
@@ -2054,26 +2073,20 @@ that all parent structures are immutable.</p>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.LabelsFromView"><code class="docutils literal notranslate"><span class="pre">LabelsFromView</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.add_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.add_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_edge_gluing"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_edge_gluing()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.change_polygon_gluings"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.change_polygon_gluings()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.cmp"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.cmp()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.delaunay_single_flip"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.delaunay_single_flip()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.from_surface"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.from_surface()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.glue"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.glue()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.join_polygons"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.join_polygons()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.opposite_edge"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.opposite_edge()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.refine_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.refine_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.relabel"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.relabel()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.remove_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.remove_polygon()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.replace_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.replace_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.reposition_polygons"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.reposition_polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.set_edge_pairing"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.set_edge_pairing()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.set_vertex_zero"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.set_vertex_zero()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.subdivide_polygon"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.subdivide_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.triangulate"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.triangulate()</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.unglue"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface.unglue()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutableOrientedSimilaritySurface_base"><code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface_base</span></code></a><ul class="nav section-nav flex-column">
@@ -2086,22 +2099,23 @@ that all parent structures are immutable.</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.add_polygons"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.add_polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.change_base_label"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.change_base_label()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.components"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.components()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.glue"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.glue()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.is_mutable"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.is_mutable()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.labels"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.labels()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.opposite_edge"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.opposite_edge()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.polygons"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.polygons()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.remove_polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.remove_polygon()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.replace_polygon"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.replace_polygon()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.roots"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.roots()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_default_graphical_surface"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_default_graphical_surface()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_immutable"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_immutable()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_root"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_root()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.set_roots"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.set_roots()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.MutablePolygonalSurface.unglue"><code class="docutils literal notranslate"><span class="pre">MutablePolygonalSurface.unglue()</span></code></a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface.Element"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface.Element</span></code></a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.OrientedSimilaritySurface"><code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Polygons"><code class="docutils literal notranslate"><span class="pre">Polygons</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Polygons.__iter__"><code class="docutils literal notranslate"><span class="pre">Polygons.__iter__()</span></code></a></li>
 </ul>
@@ -2112,6 +2126,7 @@ that all parent structures are immutable.</p>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base"><code class="docutils literal notranslate"><span class="pre">Surface_base</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base.Element"><code class="docutils literal notranslate"><span class="pre">Surface_base.Element</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.surface.Surface_base.an_element"><code class="docutils literal notranslate"><span class="pre">Surface_base.an_element()</span></code></a></li>
 </ul>
 </li>

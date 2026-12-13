@@ -205,6 +205,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -220,12 +222,14 @@
 <li class="toctree-l1"><a class="reference internal" href="features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -242,8 +246,14 @@
 <li class="toctree-l2"><a class="reference internal" href="geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -255,10 +265,12 @@
 <li class="toctree-l2"><a class="reference internal" href="geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -268,12 +280,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -568,11 +582,9 @@ document.write(`
 </li>
       <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.acos">acos() (in module flatsurf.geometry.euclidean)</a>
 </li>
-      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.add_polygon">add_polygon() (flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.add_polygon">add_polygon() (flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 
       <ul>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.add_polygon">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
-</li>
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.add_polygon">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
@@ -594,6 +606,8 @@ document.write(`
 </li>
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyClass.algebraic_intersection">algebraic_intersection() (flatsurf.geometry.homology.SimplicialHomologyClass method)</a>
 </li>
+      <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.ambient">ambient() (flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
       <li><a href="geometry/gl2r_orbit_closure.html#flatsurf.geometry.gl2r_orbit_closure.GL2ROrbitClosure.ambient_stratum">ambient_stratum() (flatsurf.geometry.gl2r_orbit_closure.GL2ROrbitClosure method)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods.an_element">an_element() (flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods method)</a>
@@ -604,42 +618,66 @@ document.write(`
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.Surface_base.an_element">(flatsurf.geometry.surface.Surface_base method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.angle">angle() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.ParentMethods.angle">(flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.ParentMethods method)</a>
 </li>
-        <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ElementMethods.angle">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ElementMethods method)</a>
+        <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented.ElementMethods.angle">(flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented.ElementMethods method)</a>
+</li>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.angle">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.angle">(flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.angle">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
         <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.angle">(in module flatsurf.geometry.euclidean)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.angles">angles() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods.angles">(flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods method)</a>
 </li>
+        <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.angles">(flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.angles">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
         <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.angles">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.angles">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexSet.apply_isometry">apply_isometry() (flatsurf.geometry.hyperbolic.HyperbolicConvexSet method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.apply_isometry">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods.apply_matrix">apply_matrix() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/pyflatsurf/surface.html#flatsurf.geometry.pyflatsurf.surface.Surface_pyflatsurf.apply_matrix">(flatsurf.geometry.pyflatsurf.surface.Surface_pyflatsurf method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.ParentMethods.area">area() (flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.ParentMethods method)</a>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.apply_similarity">apply_similarity() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+</li>
+      <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.apply_transformation">apply_transformation() (flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.ParentMethods.area">area() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.area">(flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.area">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexSet.area">(flatsurf.geometry.hyperbolic.HyperbolicConvexSet method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.area">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+        <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.area">(flatsurf.geometry.signature.SurfaceSignature method)</a>
 </li>
         <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder.area">(flatsurf.geometry.surface_objects.Cylinder method)</a>
 </li>
@@ -647,6 +685,8 @@ document.write(`
       <li><a href="graphical/hyperbolic.html#flatsurf.graphical.hyperbolic.CartesianPathPlotCommand.args">args (flatsurf.graphical.hyperbolic.CartesianPathPlotCommand attribute)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.arnoux_yoccoz">arnoux_yoccoz() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.axis">axis() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -679,17 +719,21 @@ document.write(`
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.base_ring">(flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.base_ring">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
         <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.MorphismSpace.base_ring">(flatsurf.geometry.morphism.MorphismSpace method)</a>
 </li>
         <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup.base_ring">(flatsurf.geometry.similarity.SimilarityGroup method)</a>
 </li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.base_ring">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
         <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentBundle.base_ring">(flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentBundle method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.BaseRingChangedSurface">BaseRingChangedSurface (class in flatsurf.geometry.surface)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.basic_dilation_torus">basic_dilation_torus() (flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators static method)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.billiard">billiard() (flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators static method)</a>
@@ -714,7 +758,17 @@ document.write(`
         <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder.boundary">(flatsurf.geometry.surface_objects.Cylinder method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder.boundary_components">boundary_components() (flatsurf.geometry.surface_objects.Cylinder method)</a>
+      <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.boundary_components">boundary_components() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.boundary_components">(flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
+        <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder.boundary_components">(flatsurf.geometry.surface_objects.Cylinder method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/fundamental_group.html#flatsurf.geometry.fundamental_group.FundamentalGroup.boundary_loops">boundary_loops() (flatsurf.geometry.fundamental_group.FundamentalGroup method)</a>
+</li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.boundary_traces">boundary_traces() (flatsurf.geometry.signature.SurfaceSignature method)</a>
 </li>
       <li><a href="graphical/polygon.html#flatsurf.graphical.polygon.GraphicalPolygon.bounding_box">bounding_box() (flatsurf.graphical.polygon.GraphicalPolygon method)</a>
 
@@ -830,9 +884,11 @@ document.write(`
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.change_polygon_gluings">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.change_ring">change_ring() (flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.change_ring">change_ring() (flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods method)</a>
 
       <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.change_ring">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
         <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.SubcategoryMethods.change_ring">(flatsurf.geometry.categories.polygons.Polygons.SubcategoryMethods method)</a>
 </li>
         <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.change_ring">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
@@ -847,7 +903,15 @@ document.write(`
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.change_ring">(flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.change_ring">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.change_ring">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
         <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.change_ring">(flatsurf.geometry.polygon.EuclideanPolygon method)</a>
+</li>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup.change_ring">(flatsurf.geometry.similarity.SimilarityGroup method)</a>
+</li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.change_ring">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
 </li>
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.BaseRingChangedSurface.change_ring">(flatsurf.geometry.surface.BaseRingChangedSurface method)</a>
 </li>
@@ -862,12 +926,12 @@ document.write(`
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods.circumscribed_circle">circumscribed_circle() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods.circumscribing_circle">circumscribing_circle() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicGeometry.classify_point">classify_point() (flatsurf.geometry.hyperbolic.HyperbolicGeometry method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentBundle.clockwise_edge">clockwise_edge() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentBundle method)</a>
 </li>
       <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.clockwise_to">clockwise_to() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
@@ -888,10 +952,16 @@ document.write(`
       </ul></li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory.coding">coding() (flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory method)</a>
 </li>
-      <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SurfaceMapping.codomain">codomain() (flatsurf.geometry.mappings.SurfaceMapping method)</a>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryAction.codomain">codomain() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryAction method)</a>
 
       <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryPlaneAction.codomain">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryPlaneAction method)</a>
+</li>
+        <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SurfaceMapping.codomain">(flatsurf.geometry.mappings.SurfaceMapping method)</a>
+</li>
         <li><a href="geometry/pyflatsurf/conversion.html#flatsurf.geometry.pyflatsurf.conversion.Conversion.codomain">(flatsurf.geometry.pyflatsurf.conversion.Conversion method)</a>
+</li>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityAction.codomain">(flatsurf.geometry.similarity.SimilarityAction method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyClass.coefficient">coefficient() (flatsurf.geometry.homology.SimplicialHomologyClass method)</a>
@@ -920,27 +990,29 @@ document.write(`
       </ul></li>
       <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.CompositionMorphism">CompositionMorphism (class in flatsurf.geometry.morphism)</a>
 </li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cone_angles">cone_angles() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cone_orders">cone_orders() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
       <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.ConeSurface">ConeSurface() (in module flatsurf.geometry.surface_legacy)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces">ConeSurfaces (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces">ConeSurfaces (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType">ConeSurfaces.FiniteType (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType">ConeSurfaces.FiniteType (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.Oriented">ConeSurfaces.FiniteType.Oriented (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented">ConeSurfaces.FiniteType.Oriented (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods">ConeSurfaces.FiniteType.Oriented.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.Connected">ConeSurfaces.FiniteType.Oriented.Connected (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.Oriented.WithoutBoundary">ConeSurfaces.FiniteType.Oriented.WithoutBoundary (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.Connected.ParentMethods">ConeSurfaces.FiniteType.Oriented.Connected.ParentMethods (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected">ConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods">ConeSurfaces.FiniteType.Oriented.ParentMethods (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected.ParentMethods">ConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
-</li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.FiniteType.ParentMethods">ConeSurfaces.FiniteType.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
-</li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.ParentMethods">ConeSurfaces.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.ParentMethods">ConeSurfaces.FiniteType.ParentMethods (class in flatsurf.geometry.categories.common_cone_surfaces)</a>
 </li>
       <li><a href="geometry/polyhedra.html#flatsurf.geometry.polyhedra.ConeSurfaceToPolyhedronMap">ConeSurfaceToPolyhedronMap (class in flatsurf.geometry.polyhedra)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.construction">construction() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
 </li>
       <li><a href="graphical/polygon.html#flatsurf.graphical.polygon.GraphicalPolygon.contains">contains() (flatsurf.graphical.polygon.GraphicalPolygon method)</a>
 </li>
@@ -958,6 +1030,8 @@ document.write(`
 
       <ul>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.convex_hull">(flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
+</li>
+        <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.convex_hull">(in module flatsurf.geometry.euclidean)</a>
 </li>
       </ul></li>
       <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods.convexity">convexity() (flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods method)</a>
@@ -988,6 +1062,16 @@ document.write(`
 </li>
       <li><a href="graphical/hyperbolic.html#flatsurf.graphical.hyperbolic.HyperbolicPathPlotCommand.create_segment_cartesian">create_segment_cartesian() (flatsurf.graphical.hyperbolic.HyperbolicPathPlotCommand static method)</a>
 </li>
+      <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators">CrystallographicGroupGenerators (class in flatsurf.geometry.similarity_surface_generators)</a>
+</li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cusps">cusps() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.cyclic_quotient">cyclic_quotient() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.cyclic_quotient">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder">Cylinder (class in flatsurf.geometry.surface_objects)</a>
 </li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory.cylinder">cylinder() (flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory method)</a>
@@ -1045,9 +1129,17 @@ document.write(`
       <li><a href="geometry/veech_group.html#flatsurf.geometry.veech_group.DerivativeMap">DerivativeMap (class in flatsurf.geometry.veech_group)</a>
 </li>
       <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.describe_polygon">describe_polygon() (flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.describe_polygon">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
-      <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.det">det() (flatsurf.geometry.similarity.Similarity method)</a>
+      </ul></li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.det">det() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+
+      <ul>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.det">(flatsurf.geometry.similarity.Similarity method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.differs_by_scaling">differs_by_scaling() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
 </li>
   </ul></td>
@@ -1090,6 +1182,8 @@ document.write(`
       </ul></li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SaddleConnection.direction">direction() (flatsurf.geometry.surface_objects.SaddleConnection method)</a>
 </li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.divisor_euler_characteristic">divisor_euler_characteristic() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SurfaceMapping.domain">domain() (flatsurf.geometry.mappings.SurfaceMapping method)</a>
 
       <ul>
@@ -1122,6 +1216,8 @@ document.write(`
       </ul></li>
       <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.LabelWalker.edge_back">edge_back() (flatsurf.geometry.surface_legacy.LabelWalker method)</a>
 </li>
+      <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.edge_cosh_squared">edge_cosh_squared() (flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.edge_gluing_iterator">edge_gluing_iterator() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods method)</a>
 </li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonPosition.EDGE_INTERIOR">EDGE_INTERIOR (flatsurf.geometry.polygon.PolygonPosition attribute)</a>
@@ -1136,15 +1232,41 @@ document.write(`
 </li>
       <li><a href="graphical/surface.html#flatsurf.graphical.surface.GraphicalSurface.edge_labels">edge_labels() (flatsurf.graphical.surface.GraphicalSurface method)</a>
 </li>
-      <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.edge_matrix">edge_matrix() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.edge_matrix">edge_matrix() (flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods method)</a>
 
       <ul>
+        <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.edge_matrix">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+</li>
         <li><a href="geometry/categories/translation_surfaces.html#flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.ParentMethods.edge_matrix">(flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.ParentMethods method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.edge_pointing_along">edge_pointing_along() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
 </li>
-      <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.edge_transformation">edge_transformation() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.edge_segment">edge_segment() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.edge_segment">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.edge_segment">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.edge_segments">edge_segments() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.edge_segments">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.edge_segments">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.edge_transformation">edge_transformation() (flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.edge_transformation">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.edge_vector">edge_vector() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+</li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.edge_vectors">edge_vectors() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 </li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.Edges">Edges (class in flatsurf.geometry.surface)</a>
 </li>
@@ -1175,20 +1297,26 @@ document.write(`
 </li>
         <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyGroup.Element">(flatsurf.geometry.homology.SimplicialHomologyGroup attribute)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.Element">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup attribute)</a>
+</li>
         <li><a href="geometry/mega_wollmilchsau.html#flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup.Element">(flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup attribute)</a>
 </li>
         <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.Element">(flatsurf.geometry.polygon.EuclideanPolygon attribute)</a>
 </li>
         <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup.Element">(flatsurf.geometry.similarity.SimilarityGroup attribute)</a>
 </li>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.OrientedSimilaritySurface.Element">(flatsurf.geometry.surface.OrientedSimilaritySurface attribute)</a>
+        <li><a href="geometry/surface.html#flatsurf.geometry.surface.Surface_base.Element">(flatsurf.geometry.surface.Surface_base attribute)</a>
 </li>
       </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.empty_set">empty_set() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
-      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.end">end() (flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.EuclideanOrientedSegment.end">end() (flatsurf.geometry.euclidean.EuclideanOrientedSegment method)</a>
 
       <ul>
+        <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.end">(flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
+</li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedSegment.end">(flatsurf.geometry.hyperbolic.HyperbolicOrientedSegment method)</a>
 </li>
         <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.SegmentInPolygon.end">(flatsurf.geometry.straight_line_trajectory.SegmentInPolygon method)</a>
@@ -1196,8 +1324,6 @@ document.write(`
         <li><a href="graphical/straight_line_trajectory.html#flatsurf.graphical.straight_line_trajectory.GraphicalSegmentInPolygon.end">(flatsurf.graphical.straight_line_trajectory.GraphicalSegmentInPolygon method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SaddleConnection.end_data">end_data() (flatsurf.geometry.surface_objects.SaddleConnection method)</a>
 </li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SaddleConnection.end_direction">end_direction() (flatsurf.geometry.surface_objects.SaddleConnection method)</a>
@@ -1219,10 +1345,20 @@ document.write(`
       <li><a href="geometry/categories/translation_surfaces.html#flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.FiniteType.WithoutBoundary.ParentMethods.erase_marked_points">erase_marked_points() (flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.FiniteType.WithoutBoundary.ParentMethods method)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.erase_marked_vertices">erase_marked_vertices() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.erase_marked_vertices">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.erase_marked_vertices">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.EuclideanOrientedSegment">EuclideanOrientedSegment (class in flatsurf.geometry.euclidean)</a>
 </li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon">EuclideanPolygon (class in flatsurf.geometry.polygon)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces">EuclideanPolygonalSurfaces (class in flatsurf.geometry.categories.euclidean_polygonal_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ElementMethods">EuclideanPolygonalSurfaces.ElementMethods (class in flatsurf.geometry.categories.euclidean_polygonal_surfaces)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ParentMethods">EuclideanPolygonalSurfaces.ParentMethods (class in flatsurf.geometry.categories.euclidean_polygonal_surfaces)</a>
 </li>
@@ -1248,6 +1384,8 @@ document.write(`
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.SubcategoryMethods">EuclideanPolygons.SubcategoryMethods (class in flatsurf.geometry.categories.euclidean_polygons)</a>
 </li>
+      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsConstructor">EuclideanPolygonsConstructor (class in flatsurf.geometry.polygon)</a>
+</li>
       <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles">EuclideanPolygonsWithAngles (class in flatsurf.geometry.categories.euclidean_polygons_with_angles)</a>
 </li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsWithAngles">EuclideanPolygonsWithAngles() (in module flatsurf.geometry.polygon)</a>
@@ -1259,7 +1397,11 @@ document.write(`
       <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods">EuclideanPolygonsWithAngles.SubcategoryMethods (class in flatsurf.geometry.categories.euclidean_polygons_with_angles)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.euler_characteristic">euler_characteristic() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.euler_characteristic">(flatsurf.geometry.signature.SurfaceSignature method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.example">example() (flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators static method)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.extra_super_categories">extra_super_categories() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType method)</a>
@@ -1300,11 +1442,31 @@ document.write(`
 </li>
       <li><a href="geometry/finitely_generated_matrix_group.html#flatsurf.geometry.finitely_generated_matrix_group.FinitelyGenerated2x2MatrixGroup">FinitelyGenerated2x2MatrixGroup (class in flatsurf.geometry.finitely_generated_matrix_group)</a>
 </li>
+      <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup">FinitelyGeneratedSubgroup (class in flatsurf.geometry.subgroup)</a>
+</li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.SubcategoryMethods.FiniteType">FiniteType() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.SubcategoryMethods method)</a>
 </li>
       <li><a href="features.html#flatsurf.features.PyeanticModule.fix_unwrap_intrusive_ptr">fix_unwrap_intrusive_ptr() (flatsurf.features.PyeanticModule static method)</a>
 </li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.fixed_point">fixed_point() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+</li>
       <li><a href="geometry/pyflatsurf/surface.html#flatsurf.geometry.pyflatsurf.surface.Surface_pyflatsurf.flat_triangulation">flat_triangulation() (flatsurf.geometry.pyflatsurf.surface.Surface_pyflatsurf method)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces">FlatConeSurfaces (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType">FlatConeSurfaces.FiniteType (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType.Oriented">FlatConeSurfaces.FiniteType.Oriented (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType.Oriented.ParentMethods">FlatConeSurfaces.FiniteType.Oriented.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary">FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected">FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected.ParentMethods">FlatConeSurfaces.FiniteType.Oriented.WithoutBoundary.Connected.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.ParentMethods">FlatConeSurfaces.ParentMethods (class in flatsurf.geometry.categories.cone_surfaces)</a>
 </li>
       <li>
     flatsurf.cache
@@ -1332,6 +1494,13 @@ document.write(`
 
       <ul>
         <li><a href="geometry/categories.html#module-flatsurf.geometry.categories">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.categories.common_cone_surfaces
+
+      <ul>
+        <li><a href="geometry/categories/common_cone_surfaces.html#module-flatsurf.geometry.categories.common_cone_surfaces">module</a>
 </li>
       </ul></li>
       <li>
@@ -1374,6 +1543,13 @@ document.write(`
 
       <ul>
         <li><a href="geometry/categories/half_translation_surfaces.html#module-flatsurf.geometry.categories.half_translation_surfaces">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.categories.hyperbolic_cone_surfaces
+
+      <ul>
+        <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#module-flatsurf.geometry.categories.hyperbolic_cone_surfaces">module</a>
 </li>
       </ul></li>
       <li>
@@ -1475,6 +1651,13 @@ document.write(`
 </li>
       </ul></li>
       <li>
+    flatsurf.geometry.holonomy
+
+      <ul>
+        <li><a href="geometry/holonomy.html#module-flatsurf.geometry.holonomy">module</a>
+</li>
+      </ul></li>
+      <li>
     flatsurf.geometry.homology
 
       <ul>
@@ -1489,12 +1672,49 @@ document.write(`
 </li>
       </ul></li>
       <li>
+    flatsurf.geometry.hyperbolic_isometry
+
+      <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#module-flatsurf.geometry.hyperbolic_isometry">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.hyperbolic_plane_morphism
+
+      <ul>
+        <li><a href="geometry/hyperbolic_plane_morphism.html#module-flatsurf.geometry.hyperbolic_plane_morphism">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.hyperbolic_polygon
+
+      <ul>
+        <li><a href="geometry/hyperbolic_polygon.html#module-flatsurf.geometry.hyperbolic_polygon">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.hyperbolic_surface
+
+      <ul>
+        <li><a href="geometry/hyperbolic_surface.html#module-flatsurf.geometry.hyperbolic_surface">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.hyperbolic_surface_generators
+
+      <ul>
+        <li><a href="geometry/hyperbolic_surface_generators.html#module-flatsurf.geometry.hyperbolic_surface_generators">module</a>
+</li>
+      </ul></li>
+      <li>
     flatsurf.geometry.interval_exchange_transformation
 
       <ul>
         <li><a href="geometry/interval_exchange_transformation.html#module-flatsurf.geometry.interval_exchange_transformation">module</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     flatsurf.geometry.l_infinity_delaunay_cells
 
@@ -1523,8 +1743,6 @@ document.write(`
         <li><a href="geometry/mega_wollmilchsau.html#module-flatsurf.geometry.mega_wollmilchsau">module</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     flatsurf.geometry.minimal_cover
 
@@ -1596,6 +1814,13 @@ document.write(`
 </li>
       </ul></li>
       <li>
+    flatsurf.geometry.signature
+
+      <ul>
+        <li><a href="geometry/signature.html#module-flatsurf.geometry.signature">module</a>
+</li>
+      </ul></li>
+      <li>
     flatsurf.geometry.similarity
 
       <ul>
@@ -1621,6 +1846,13 @@ document.write(`
 
       <ul>
         <li><a href="geometry/subfield.html#module-flatsurf.geometry.subfield">module</a>
+</li>
+      </ul></li>
+      <li>
+    flatsurf.geometry.subgroup
+
+      <ul>
+        <li><a href="geometry/subgroup.html#module-flatsurf.geometry.subgroup">module</a>
 </li>
       </ul></li>
       <li>
@@ -1737,6 +1969,8 @@ document.write(`
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.from_flipper">from_flipper() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
 </li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.from_orbifold_orders">from_orbifold_orders() (flatsurf.geometry.signature.SurfaceSignature class method)</a>
+</li>
       <li><a href="geometry/pyflatsurf/conversion.html#flatsurf.geometry.pyflatsurf.conversion.Conversion.from_pyflatsurf">from_pyflatsurf() (flatsurf.geometry.pyflatsurf.conversion.Conversion class method)</a>
 
       <ul>
@@ -1755,9 +1989,13 @@ document.write(`
       </ul></li>
       <li><a href="geometry/pyflatsurf/conversion.html#flatsurf.geometry.pyflatsurf.conversion.RingConversion.from_pyflatsurf_from_flat_triangulation">from_pyflatsurf_from_flat_triangulation() (flatsurf.geometry.pyflatsurf.conversion.RingConversion class method)</a>
 </li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.from_signature">from_signature() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators static method)</a>
+</li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.from_surface">from_surface() (flatsurf.geometry.surface.MutableOrientedSimilaritySurface class method)</a>
 </li>
-      <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods.fundamental_group">fundamental_group() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods method)</a>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.FuchsianGroupGenerators">FuchsianGroupGenerators (class in flatsurf.geometry.hyperbolic_surface_generators)</a>
+</li>
+      <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.fundamental_group">fundamental_group() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods method)</a>
 </li>
       <li><a href="geometry/fundamental_group.html#flatsurf.geometry.fundamental_group.FundamentalGroup">FundamentalGroup (class in flatsurf.geometry.fundamental_group)</a>
 </li>
@@ -1778,6 +2016,8 @@ document.write(`
 </li>
         <li><a href="geometry/mega_wollmilchsau.html#flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup.gens">(flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup method)</a>
 </li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.gens">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
         <li><a href="geometry/veech_group.html#flatsurf.geometry.veech_group.VeechGroup_generic.gens">(flatsurf.geometry.veech_group.VeechGroup_generic method)</a>
 </li>
       </ul></li>
@@ -1785,6 +2025,8 @@ document.write(`
 
       <ul>
         <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.genus">(flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.genus">(flatsurf.geometry.signature.SurfaceSignature method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.genus_two_square">genus_two_square() (flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators static method)</a>
@@ -1797,6 +2039,8 @@ document.write(`
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicSegment.geodesic">(flatsurf.geometry.hyperbolic.HyperbolicSegment method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.geometry">geometry() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.EInfinitySurface.get_black">get_black() (flatsurf.geometry.similarity_surface_generators.EInfinitySurface method)</a>
 </li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonPosition.get_edge">get_edge() (flatsurf.geometry.polygon.PolygonPosition method)</a>
@@ -1806,17 +2050,23 @@ document.write(`
       <li><a href="graphical/hyperbolic.html#flatsurf.graphical.hyperbolic.CartesianPathPlot.get_minmax_data">get_minmax_data() (flatsurf.graphical.hyperbolic.CartesianPathPlot method)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.get_point_position">get_point_position() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.get_point_position">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.get_point_position">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonPosition.get_position_type">get_position_type() (flatsurf.geometry.polygon.PolygonPosition method)</a>
 </li>
       <li><a href="graphical/surface.html#flatsurf.graphical.surface.GraphicalSurface.get_surface">get_surface() (flatsurf.graphical.surface.GraphicalSurface method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonPosition.get_vertex">get_vertex() (flatsurf.geometry.polygon.PolygonPosition method)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.EInfinitySurface.get_white">get_white() (flatsurf.geometry.similarity_surface_generators.EInfinitySurface method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/lazy.html#flatsurf.geometry.lazy.GL2RImageSurface">GL2RImageSurface (class in flatsurf.geometry.lazy)</a>
 </li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.GL2RMapping">GL2RMapping (class in flatsurf.geometry.mappings)</a>
@@ -1825,10 +2075,12 @@ document.write(`
 </li>
       <li><a href="geometry/gl2r_orbit_closure.html#flatsurf.geometry.gl2r_orbit_closure.GL2ROrbitClosure">GL2ROrbitClosure (class in flatsurf.geometry.gl2r_orbit_closure)</a>
 </li>
-      <li><a href="geometry/lazy.html#flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface.glue">glue() (flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface method)</a>
+      <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface.glue">glue() (flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface method)</a>
 
       <ul>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.glue">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+        <li><a href="geometry/lazy.html#flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface.glue">(flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface method)</a>
+</li>
+        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.glue">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SimilarityJoinPolygonsMapping.glued_vertices">glued_vertices() (flatsurf.geometry.mappings.SimilarityJoinPolygonsMapping method)</a>
@@ -1849,7 +2101,7 @@ document.write(`
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.graphical_surface">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.graphical_surface_point">graphical_surface_point() (flatsurf.geometry.surface_objects.SurfacePoint method)</a>
+      <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ElementMethods.graphical_surface_point">graphical_surface_point() (flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ElementMethods method)</a>
 </li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory.graphical_trajectory">graphical_trajectory() (flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory method)</a>
 </li>
@@ -1876,6 +2128,8 @@ document.write(`
 </li>
       </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.half_space">half_space() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
+</li>
+      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.half_space_intersection">half_space_intersection() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon.half_spaces">half_spaces() (flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon method)</a>
 
@@ -1931,8 +2185,14 @@ document.write(`
 </li>
       <li><a href="geometry/categories/half_translation_surfaces.html#flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces.Oriented.ParentMethods.holonomy_field">holonomy_field() (flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces.Oriented.ParentMethods method)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods.holonomy_representation">holonomy_representation() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/holonomy.html#flatsurf.geometry.holonomy.holonomy_representation">(in module flatsurf.geometry.holonomy)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/holonomy.html#flatsurf.geometry.holonomy.HolonomyRepresentation">HolonomyRepresentation (class in flatsurf.geometry.holonomy)</a>
+</li>
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyGroup.hom">hom() (flatsurf.geometry.homology.SimplicialHomologyGroup method)</a>
 </li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods.homology">homology() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods method)</a>
@@ -1942,6 +2202,28 @@ document.write(`
 </li>
       </ul></li>
       <li><a href="graphical/hyperbolic.html#flatsurf.graphical.hyperbolic.hyperbolic_path">hyperbolic_path() (in module flatsurf.graphical.hyperbolic)</a>
+</li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods.hyperbolic_plane">hyperbolic_plane() (flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.hyperbolic_plane">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup.hyperbolic_plane">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.OrientedHyperbolicSurface.hyperbolic_plane">(flatsurf.geometry.hyperbolic_surface.OrientedHyperbolicSurface method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.hyperbolic_polygon">hyperbolic_polygon() (in module flatsurf.geometry.hyperbolic_polygon)</a>
+</li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces">HyperbolicConeSurfaces (class in flatsurf.geometry.categories.hyperbolic_cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented">HyperbolicConeSurfaces.Oriented (class in flatsurf.geometry.categories.hyperbolic_cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods">HyperbolicConeSurfaces.Oriented.ParentMethods (class in flatsurf.geometry.categories.hyperbolic_cone_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods">HyperbolicConeSurfaces.ParentMethods (class in flatsurf.geometry.categories.hyperbolic_cone_surfaces)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexFacade">HyperbolicConvexFacade (class in flatsurf.geometry.hyperbolic)</a>
 </li>
@@ -1965,6 +2247,18 @@ document.write(`
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicHalfSpaces">HyperbolicHalfSpaces (class in flatsurf.geometry.hyperbolic)</a>
 </li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry">HyperbolicIsometry (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryAction">HyperbolicIsometryAction (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup">HyperbolicIsometryGroup (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroupFunctor">HyperbolicIsometryGroupFunctor (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryPlaneAction">HyperbolicIsometryPlaneAction (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup">HyperbolicIsometrySubgroup (class in flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedConvexSet">HyperbolicOrientedConvexSet (class in flatsurf.geometry.hyperbolic)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic">HyperbolicOrientedGeodesic (class in flatsurf.geometry.hyperbolic)</a>
@@ -1975,15 +2269,23 @@ document.write(`
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane">HyperbolicPlane (class in flatsurf.geometry.hyperbolic)</a>
 </li>
+      <li><a href="geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism">HyperbolicPlaneIsomorphism (class in flatsurf.geometry.hyperbolic_plane_morphism)</a>
+</li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPoint">HyperbolicPoint (class in flatsurf.geometry.hyperbolic)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPointFromCoordinates">HyperbolicPointFromCoordinates (class in flatsurf.geometry.hyperbolic)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPointFromGeodesic">HyperbolicPointFromGeodesic (class in flatsurf.geometry.hyperbolic)</a>
 </li>
+      <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon">HyperbolicPolygon (class in flatsurf.geometry.hyperbolic_polygon)</a>
+</li>
       <li><a href="geometry/categories/hyperbolic_polygons.html#flatsurf.geometry.categories.hyperbolic_polygons.HyperbolicPolygons">HyperbolicPolygons (class in flatsurf.geometry.categories.hyperbolic_polygons)</a>
 </li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor">HyperbolicPolygonsConstructor (class in flatsurf.geometry.hyperbolic_surface_generators)</a>
+</li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicSegment">HyperbolicSegment (class in flatsurf.geometry.hyperbolic)</a>
+</li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators">HyperbolicSurfaceGenerators (class in flatsurf.geometry.hyperbolic_surface_generators)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicUnorientedGeodesic">HyperbolicUnorientedGeodesic (class in flatsurf.geometry.hyperbolic)</a>
 </li>
@@ -2010,6 +2312,8 @@ document.write(`
       <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.IdentityMorphism">IdentityMorphism (class in flatsurf.geometry.morphism)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPoint.imag">imag() (flatsurf.geometry.hyperbolic.HyperbolicPoint method)</a>
+</li>
+      <li><a href="geometry/holonomy.html#flatsurf.geometry.holonomy.HolonomyRepresentation.image">image() (flatsurf.geometry.holonomy.HolonomyRepresentation method)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.infinite_staircase">infinite_staircase() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
 </li>
@@ -2049,6 +2353,12 @@ document.write(`
       </ul></li>
       <li><a href="geometry/finitely_generated_matrix_group.html#flatsurf.geometry.finitely_generated_matrix_group.invariant_quadratic_forms">invariant_quadratic_forms() (in module flatsurf.geometry.finitely_generated_matrix_group)</a>
 </li>
+      <li><a href="geometry/holonomy.html#flatsurf.geometry.holonomy.HolonomyRepresentation.invariant_trace_field">invariant_trace_field() (flatsurf.geometry.holonomy.HolonomyRepresentation method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup.invariant_trace_field">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.SegmentInPolygon.invert">invert() (flatsurf.geometry.straight_line_trajectory.SegmentInPolygon method)</a>
 
       <ul>
@@ -2119,7 +2429,7 @@ document.write(`
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface_list.is_compact">(flatsurf.geometry.surface_legacy.Surface_list method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.ParentMethods.is_cone_surface">is_cone_surface() (flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.ParentMethods method)</a>
+      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.ParentMethods.is_cone_surface">is_cone_surface() (flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods.is_cone_surface">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods method)</a>
@@ -2150,7 +2460,11 @@ document.write(`
 </li>
         <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.is_convex">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_convex">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
       </ul></li>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.is_convex_polygon">is_convex_polygon() (in module flatsurf.geometry.euclidean)</a>
+</li>
       <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.is_cosine_sine_of_rational">is_cosine_sine_of_rational() (in module flatsurf.geometry.euclidean)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.is_degenerate">is_degenerate() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
@@ -2159,6 +2473,8 @@ document.write(`
         <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.is_degenerate">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon.is_degenerate">(flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_degenerate">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.is_delaunay_decomposed">is_delaunay_decomposed() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
@@ -2192,9 +2508,21 @@ document.write(`
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexSet.is_empty">is_empty() (flatsurf.geometry.hyperbolic.HyperbolicConvexSet method)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.is_equiangular">is_equiangular() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.is_equiangular">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_equiangular">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.is_equilateral">is_equilateral() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.is_equilateral">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_equilateral">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.is_exact">is_exact() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.is_finite">is_finite() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods method)</a>
@@ -2221,12 +2549,18 @@ document.write(`
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.is_finite_type">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.StraightLineTrajectory.is_forward_separatrix">is_forward_separatrix() (flatsurf.geometry.straight_line_trajectory.StraightLineTrajectory method)</a>
 
       <ul>
         <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.StraightLineTrajectoryTranslation.is_forward_separatrix">(flatsurf.geometry.straight_line_trajectory.StraightLineTrajectoryTranslation method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.is_glide_reflection">is_glide_reflection() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+
+      <ul>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.is_glide_reflection">(flatsurf.geometry.similarity.Similarity method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods.is_half_translate">is_half_translate() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.Simple.Convex.ParentMethods method)</a>
@@ -2243,6 +2577,8 @@ document.write(`
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPointFromGeodesic.is_ideal">(flatsurf.geometry.hyperbolic.HyperbolicPointFromGeodesic method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.is_identity">is_identity() (flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism method)</a>
+</li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonPosition.is_in_boundary">is_in_boundary() (flatsurf.geometry.polygon.PolygonPosition method)</a>
 </li>
       <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.is_in_boundary_of_polygon">is_in_boundary_of_polygon() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
@@ -2263,6 +2599,14 @@ document.write(`
 </li>
       <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.is_isometry">is_isometry() (flatsurf.geometry.similarity.Similarity method)</a>
 </li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.is_isosceles_triangle">is_isosceles_triangle() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.is_isosceles_triangle">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_isosceles_triangle">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.is_mutable">is_mutable() (flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods method)</a>
 
       <ul>
@@ -2305,12 +2649,18 @@ document.write(`
       </ul></li>
       <li><a href="geometry/fundamental_group.html#flatsurf.geometry.fundamental_group.Path.is_one">is_one() (flatsurf.geometry.fundamental_group.Path method)</a>
 </li>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods.is_orbifold">is_orbifold() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+</li>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.Orientable.ParentMethods.is_orientable">is_orientable() (flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.Orientable.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.is_orientable">(flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.is_orientable">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+</li>
         <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.is_orientable">(flatsurf.geometry.similarity.Similarity method)</a>
+</li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.is_orientable">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexSet.is_oriented">is_oriented() (flatsurf.geometry.hyperbolic.HyperbolicConvexSet method)</a>
@@ -2326,11 +2676,27 @@ document.write(`
       <ul>
         <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.Rational.ParentMethods.is_rational">(flatsurf.geometry.categories.polygons.Polygons.Rational.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_rational">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
       </ul></li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods.is_rational_surface">is_rational_surface() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Rational.ParentMethods.is_rational_surface">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Rational.ParentMethods method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.is_reflection">is_reflection() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+
+      <ul>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.is_reflection">(flatsurf.geometry.similarity.Similarity method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.is_right_triangle">is_right_triangle() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.is_right_triangle">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_right_triangle">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.is_rotation">is_rotation() (flatsurf.geometry.similarity.Similarity method)</a>
@@ -2350,7 +2716,11 @@ document.write(`
 </li>
         <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.Simple.ParentMethods.is_simple">(flatsurf.geometry.categories.polygons.Polygons.Simple.ParentMethods method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.is_simple">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
       </ul></li>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.is_simple_polygon">is_simple_polygon() (in module flatsurf.geometry.euclidean)</a>
+</li>
       <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.is_strictly_convex">is_strictly_convex() (flatsurf.geometry.polygon.EuclideanPolygon method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexSet.is_subset">is_subset() (flatsurf.geometry.hyperbolic.HyperbolicConvexSet method)</a>
@@ -2422,6 +2792,10 @@ document.write(`
 </li>
       </ul></li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.isometry">isometry() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.isometry_group_morphism">isometry_group_morphism() (flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism method)</a>
+</li>
+      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.isomorphism">isomorphism() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
   </ul></td>
 </tr></table>
@@ -2582,9 +2956,15 @@ document.write(`
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyMorphism_base.matrix">matrix() (flatsurf.geometry.homology.SimplicialHomologyMorphism_base method)</a>
 
       <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.matrix">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.matrix">(flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism method)</a>
+</li>
         <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity.matrix">(flatsurf.geometry.similarity.Similarity method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.matrix_group">matrix_group() (flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
       <li><a href="geometry/finitely_generated_matrix_group.html#flatsurf.geometry.finitely_generated_matrix_group.matrix_multiplicative_order">matrix_multiplicative_order() (in module flatsurf.geometry.finitely_generated_matrix_group)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.mcmullen_genus2_prototype">mcmullen_genus2_prototype() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
@@ -2627,6 +3007,8 @@ document.write(`
 </li>
         <li><a href="geometry/categories.html#module-flatsurf.geometry.categories">flatsurf.geometry.categories</a>
 </li>
+        <li><a href="geometry/categories/common_cone_surfaces.html#module-flatsurf.geometry.categories.common_cone_surfaces">flatsurf.geometry.categories.common_cone_surfaces</a>
+</li>
         <li><a href="geometry/categories/cone_surfaces.html#module-flatsurf.geometry.categories.cone_surfaces">flatsurf.geometry.categories.cone_surfaces</a>
 </li>
         <li><a href="geometry/categories/dilation_surfaces.html#module-flatsurf.geometry.categories.dilation_surfaces">flatsurf.geometry.categories.dilation_surfaces</a>
@@ -2638,6 +3020,8 @@ document.write(`
         <li><a href="geometry/categories/euclidean_polygons_with_angles.html#module-flatsurf.geometry.categories.euclidean_polygons_with_angles">flatsurf.geometry.categories.euclidean_polygons_with_angles</a>
 </li>
         <li><a href="geometry/categories/half_translation_surfaces.html#module-flatsurf.geometry.categories.half_translation_surfaces">flatsurf.geometry.categories.half_translation_surfaces</a>
+</li>
+        <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#module-flatsurf.geometry.categories.hyperbolic_cone_surfaces">flatsurf.geometry.categories.hyperbolic_cone_surfaces</a>
 </li>
         <li><a href="geometry/categories/hyperbolic_polygons.html#module-flatsurf.geometry.categories.hyperbolic_polygons">flatsurf.geometry.categories.hyperbolic_polygons</a>
 </li>
@@ -2667,9 +3051,21 @@ document.write(`
 </li>
         <li><a href="geometry/gl2r_orbit_closure.html#module-flatsurf.geometry.gl2r_orbit_closure">flatsurf.geometry.gl2r_orbit_closure</a>
 </li>
+        <li><a href="geometry/holonomy.html#module-flatsurf.geometry.holonomy">flatsurf.geometry.holonomy</a>
+</li>
         <li><a href="geometry/homology.html#module-flatsurf.geometry.homology">flatsurf.geometry.homology</a>
 </li>
         <li><a href="geometry/hyperbolic.html#module-flatsurf.geometry.hyperbolic">flatsurf.geometry.hyperbolic</a>
+</li>
+        <li><a href="geometry/hyperbolic_isometry.html#module-flatsurf.geometry.hyperbolic_isometry">flatsurf.geometry.hyperbolic_isometry</a>
+</li>
+        <li><a href="geometry/hyperbolic_plane_morphism.html#module-flatsurf.geometry.hyperbolic_plane_morphism">flatsurf.geometry.hyperbolic_plane_morphism</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#module-flatsurf.geometry.hyperbolic_polygon">flatsurf.geometry.hyperbolic_polygon</a>
+</li>
+        <li><a href="geometry/hyperbolic_surface.html#module-flatsurf.geometry.hyperbolic_surface">flatsurf.geometry.hyperbolic_surface</a>
+</li>
+        <li><a href="geometry/hyperbolic_surface_generators.html#module-flatsurf.geometry.hyperbolic_surface_generators">flatsurf.geometry.hyperbolic_surface_generators</a>
 </li>
         <li><a href="geometry/interval_exchange_transformation.html#module-flatsurf.geometry.interval_exchange_transformation">flatsurf.geometry.interval_exchange_transformation</a>
 </li>
@@ -2701,6 +3097,8 @@ document.write(`
 </li>
         <li><a href="geometry/pyflatsurf_conversion.html#module-flatsurf.geometry.pyflatsurf_conversion">flatsurf.geometry.pyflatsurf_conversion</a>
 </li>
+        <li><a href="geometry/signature.html#module-flatsurf.geometry.signature">flatsurf.geometry.signature</a>
+</li>
         <li><a href="geometry/similarity.html#module-flatsurf.geometry.similarity">flatsurf.geometry.similarity</a>
 </li>
         <li><a href="geometry/similarity_surface_generators.html#module-flatsurf.geometry.similarity_surface_generators">flatsurf.geometry.similarity_surface_generators</a>
@@ -2708,6 +3106,8 @@ document.write(`
         <li><a href="geometry/straight_line_trajectory.html#module-flatsurf.geometry.straight_line_trajectory">flatsurf.geometry.straight_line_trajectory</a>
 </li>
         <li><a href="geometry/subfield.html#module-flatsurf.geometry.subfield">flatsurf.geometry.subfield</a>
+</li>
+        <li><a href="geometry/subgroup.html#module-flatsurf.geometry.subgroup">flatsurf.geometry.subgroup</a>
 </li>
         <li><a href="geometry/surface.html#module-flatsurf.geometry.surface">flatsurf.geometry.surface</a>
 </li>
@@ -2750,6 +3150,8 @@ document.write(`
 </li>
       <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.MorphismSpace">MorphismSpace (class in flatsurf.geometry.morphism)</a>
 </li>
+      <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface">MutableOrientedHyperbolicSurface (class in flatsurf.geometry.hyperbolic_surface)</a>
+</li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface">MutableOrientedSimilaritySurface (class in flatsurf.geometry.surface)</a>
 </li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface_base">MutableOrientedSimilaritySurface_base (class in flatsurf.geometry.surface)</a>
@@ -2777,13 +3179,19 @@ document.write(`
 </li>
       </ul></li>
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyGroup.ngens">ngens() (flatsurf.geometry.homology.SimplicialHomologyGroup method)</a>
+
+      <ul>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.ngens">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
 </li>
+      </ul></li>
       <li><a href="graphical/surface.html#flatsurf.graphical.surface.GraphicalSurface.non_adjacent_edge_options">non_adjacent_edge_options (flatsurf.graphical.surface.GraphicalSurface attribute)</a>
 </li>
       <li><a href="geometry/categories/half_translation_surfaces.html#flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces.Oriented.FiniteType.ParentMethods.normalized_coordinates">normalized_coordinates() (flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces.Oriented.FiniteType.ParentMethods method)</a>
 </li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.num_coordinates">num_coordinates() (flatsurf.geometry.surface_objects.SurfacePoint method)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.num_edges">num_edges() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods method)</a>
 
       <ul>
@@ -2792,8 +3200,6 @@ document.write(`
         <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.num_edges">(flatsurf.geometry.polygon.EuclideanPolygon method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/l_infinity_delaunay_cells.html#flatsurf.geometry.l_infinity_delaunay_cells.LInfinityMarkedTriangulation.num_faces">num_faces() (flatsurf.geometry.l_infinity_delaunay_cells.LInfinityMarkedTriangulation method)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.num_polygons">num_polygons() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods method)</a>
@@ -2825,9 +3231,13 @@ document.write(`
       <ul>
         <li><a href="geometry/fundamental_group.html#flatsurf.geometry.fundamental_group.FundamentalGroup.one">(flatsurf.geometry.fundamental_group.FundamentalGroup method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.one">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
         <li><a href="geometry/mega_wollmilchsau.html#flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup.one">(flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup method)</a>
 </li>
         <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup.one">(flatsurf.geometry.similarity.SimilarityGroup method)</a>
+</li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.one">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.one_delaunay_flip_mapping">one_delaunay_flip_mapping() (in module flatsurf.geometry.mappings)</a>
@@ -2877,7 +3287,7 @@ document.write(`
 </li>
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.BaseRingChangedSurface.opposite_edge">(flatsurf.geometry.surface.BaseRingChangedSurface method)</a>
 </li>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.opposite_edge">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.opposite_edge">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 </li>
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.opposite_edge">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
@@ -2890,11 +3300,19 @@ document.write(`
       </ul></li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.orbifold_orders">orbifold_orders() (flatsurf.geometry.signature.SurfaceSignature method)</a>
+</li>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods.orbifold_points">orbifold_points() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods method)</a>
+</li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.OrderedSet">OrderedSet (class in flatsurf.geometry.hyperbolic)</a>
 </li>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.SubcategoryMethods.Orientable">Orientable() (flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.SubcategoryMethods method)</a>
 </li>
+      <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.orientation_preserving_subgroup">orientation_preserving_subgroup() (flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.SubcategoryMethods.Oriented">Oriented() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.SubcategoryMethods method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.OrientedHyperbolicSurface">OrientedHyperbolicSurface (class in flatsurf.geometry.hyperbolic_surface)</a>
 </li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.OrientedSimilaritySurface">OrientedSimilaritySurface (class in flatsurf.geometry.surface)</a>
 </li>
@@ -2914,11 +3332,15 @@ document.write(`
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.OrderedSet.pairs">pairs() (flatsurf.geometry.hyperbolic.OrderedSet method)</a>
 </li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.pants">pants() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators static method)</a>
+</li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.parametrize">parametrize() (flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexFacade.parent">parent() (flatsurf.geometry.hyperbolic.HyperbolicConvexFacade method)</a>
 
       <ul>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.parent">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
         <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.parent">(flatsurf.geometry.polygon.EuclideanPolygon method)</a>
 </li>
       </ul></li>
@@ -2928,6 +3350,12 @@ document.write(`
 
       <ul>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicSegment.perpendicular">(flatsurf.geometry.hyperbolic.HyperbolicSegment method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.pillowcase">pillowcase() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators static method)</a>
+
+      <ul>
+        <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase">(flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators static method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/polyhedra.html#flatsurf.geometry.polyhedra.platonic_cube">platonic_cube() (in module flatsurf.geometry.polyhedra)</a>
@@ -2940,9 +3368,11 @@ document.write(`
 </li>
       <li><a href="geometry/polyhedra.html#flatsurf.geometry.polyhedra.platonic_tetrahedron">platonic_tetrahedron() (in module flatsurf.geometry.polyhedra)</a>
 </li>
-      <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ParentMethods.plot">plot() (flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ParentMethods method)</a>
+      <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ElementMethods.plot">plot() (flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ElementMethods method)</a>
 
       <ul>
+        <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ParentMethods.plot">(flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.ParentMethods method)</a>
+</li>
         <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.plot">(flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon.plot">(flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon method)</a>
@@ -2966,8 +3396,6 @@ document.write(`
         <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.Cylinder.plot">(flatsurf.geometry.surface_objects.Cylinder method)</a>
 </li>
         <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SaddleConnection.plot">(flatsurf.geometry.surface_objects.SaddleConnection method)</a>
-</li>
-        <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.plot">(flatsurf.geometry.surface_objects.SurfacePoint method)</a>
 </li>
         <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.plot">(flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
 </li>
@@ -3084,6 +3512,8 @@ document.write(`
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.polygon_compare">polygon_compare() (in module flatsurf.geometry.mappings)</a>
 </li>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.polygon_corners">polygon_corners() (in module flatsurf.geometry.euclidean)</a>
+</li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.polygon_double">polygon_double() (flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators static method)</a>
 </li>
       <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.LabelWalker.polygon_iterator">polygon_iterator() (flatsurf.geometry.surface_legacy.LabelWalker method)</a>
@@ -3101,6 +3531,8 @@ document.write(`
       <li><a href="geometry/origami.html#flatsurf.geometry.origami.AbstractOrigami.polygon_labels">polygon_labels() (flatsurf.geometry.origami.AbstractOrigami method)</a>
 </li>
       <li><a href="graphical/surface.html#flatsurf.graphical.surface.GraphicalSurface.polygon_options">polygon_options (flatsurf.graphical.surface.GraphicalSurface attribute)</a>
+</li>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.polygon_point_position">polygon_point_position() (in module flatsurf.geometry.euclidean)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces">PolygonalSurfaces (class in flatsurf.geometry.categories.polygonal_surfaces)</a>
 </li>
@@ -3125,6 +3557,8 @@ document.write(`
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.InfiniteType.ParentMethods">PolygonalSurfaces.InfiniteType.ParentMethods (class in flatsurf.geometry.categories.polygonal_surfaces)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented">PolygonalSurfaces.Oriented (class in flatsurf.geometry.categories.polygonal_surfaces)</a>
+</li>
+      <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented.ElementMethods">PolygonalSurfaces.Oriented.ElementMethods (class in flatsurf.geometry.categories.polygonal_surfaces)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented.WithoutBoundary">PolygonalSurfaces.Oriented.WithoutBoundary (class in flatsurf.geometry.categories.polygonal_surfaces)</a>
 </li>
@@ -3208,6 +3642,8 @@ document.write(`
       </ul></li>
       <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.projectivization">projectivization() (in module flatsurf.geometry.euclidean)</a>
 </li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.psl2_matrix">psl2_matrix() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
+</li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.CanonicalizePolygonsMapping.pull_vector_back">pull_vector_back() (flatsurf.geometry.mappings.CanonicalizePolygonsMapping method)</a>
 
       <ul>
@@ -3258,6 +3694,16 @@ document.write(`
 <h2 id="Q">Q</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.quadratic_form">quadratic_form() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.quadratic_form">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup.quadratic_form">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometrySubgroup method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/mega_wollmilchsau.html#flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroupElement.quat_to_tuple">quat_to_tuple() (flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroupElement static method)</a>
 </li>
   </ul></td>
@@ -3268,7 +3714,7 @@ document.write(`
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/circle.html#flatsurf.geometry.circle.Circle.radius_squared">radius_squared() (flatsurf.geometry.circle.Circle method)</a>
 </li>
-      <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.ramified_cover">ramified_cover() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+      <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.ramified_cover">ramified_cover() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods method)</a>
 </li>
       <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods.random_element">random_element() (flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods method)</a>
 
@@ -3298,6 +3744,8 @@ document.write(`
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicUnorientedSegment.random_set">(flatsurf.geometry.hyperbolic.HyperbolicUnorientedSegment class method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroupFunctor.rank">rank (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroupFunctor attribute)</a>
+</li>
       <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.SubcategoryMethods.Rational">Rational() (flatsurf.geometry.categories.polygons.Polygons.SubcategoryMethods method)</a>
 
       <ul>
@@ -3314,8 +3762,12 @@ document.write(`
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPoint.real">(flatsurf.geometry.hyperbolic.HyperbolicPoint method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.rectangle">rectangle() (flatsurf.geometry.polygon.PolygonsConstructor method)</a>
+      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.rectangle">rectangle() (flatsurf.geometry.polygon.EuclideanPolygonsConstructor static method)</a>
+
+      <ul>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.rectangle">(flatsurf.geometry.polygon.PolygonsConstructor method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.refine_polygon">refine_polygon() (flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
 </li>
       <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods.refined_category">refined_category() (flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.ParentMethods method)</a>
@@ -3326,10 +3778,26 @@ document.write(`
         <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.refined_category">(flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.regular_ngon">regular_ngon() (flatsurf.geometry.polygon.PolygonsConstructor static method)</a>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.reflection">reflection() (in module flatsurf.geometry.hyperbolic_isometry)</a>
+
+      <ul>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.reflection">(in module flatsurf.geometry.similarity)</a>
 </li>
-      <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.regular_octagon">regular_octagon() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
+      </ul></li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor.regular_ngon">regular_ngon() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor static method)</a>
+
+      <ul>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.regular_ngon">(flatsurf.geometry.polygon.EuclideanPolygonsConstructor static method)</a>
 </li>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.regular_ngon">(flatsurf.geometry.polygon.PolygonsConstructor static method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.regular_octagon">regular_octagon() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators static method)</a>
+
+      <ul>
+        <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.regular_octagon">(flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.ReindexMapping">ReindexMapping (class in flatsurf.geometry.mappings)</a>
 </li>
       <li><a href="geometry/categories/translation_surfaces.html#flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.FiniteType.WithoutBoundary.ParentMethods.rel_deformation">rel_deformation() (flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.FiniteType.WithoutBoundary.ParentMethods method)</a>
@@ -3340,30 +3808,30 @@ document.write(`
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.relabel">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.remove_polygon">remove_polygon() (flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.remove_polygon">remove_polygon() (flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 
       <ul>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.remove_polygon">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
-</li>
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.remove_polygon">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SimilarityJoinPolygonsMapping.removed_label">removed_label() (flatsurf.geometry.mappings.SimilarityJoinPolygonsMapping method)</a>
 </li>
-      <li><a href="geometry/lazy.html#flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface.replace_polygon">replace_polygon() (flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface method)</a>
+      <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface.replace_polygon">replace_polygon() (flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface method)</a>
 
       <ul>
-        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.replace_polygon">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+        <li><a href="geometry/lazy.html#flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface.replace_polygon">(flatsurf.geometry.lazy.LazyMutableOrientedSimilaritySurface method)</a>
+</li>
+        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.replace_polygon">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods.reposition_polygons">reposition_polygons() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods method)</a>
 
       <ul>
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.reposition_polygons">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.representative">representative() (flatsurf.geometry.surface_objects.SurfacePoint method)</a>
 </li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.representatives">representatives() (flatsurf.geometry.surface_objects.SurfacePoint method)</a>
@@ -3379,6 +3847,12 @@ document.write(`
 </li>
       </ul></li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.right_angle_triangle">right_angle_triangle() (flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor.right_angled_hexagon">right_angled_hexagon() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor.right_angled_pentagon">right_angled_pentagon() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor.right_angled_quadrilateral">right_angled_quadrilateral() (flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor static method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.right_half_space">right_half_space() (flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
 </li>
@@ -3456,9 +3930,11 @@ document.write(`
 </li>
       <li><a href="geometry/pyflatsurf/conversion.html#flatsurf.geometry.pyflatsurf.conversion.sage_ring">sage_ring() (in module flatsurf.geometry.pyflatsurf.conversion)</a>
 </li>
-      <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.CompositionMorphism.section">section() (flatsurf.geometry.morphism.CompositionMorphism method)</a>
+      <li><a href="geometry/hyperbolic_plane_morphism.html#flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism.section">section() (flatsurf.geometry.hyperbolic_plane_morphism.HyperbolicPlaneIsomorphism method)</a>
 
       <ul>
+        <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.CompositionMorphism.section">(flatsurf.geometry.morphism.CompositionMorphism method)</a>
+</li>
         <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.GL2RMorphism.section">(flatsurf.geometry.morphism.GL2RMorphism method)</a>
 </li>
         <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.IdentityMorphism.section">(flatsurf.geometry.morphism.IdentityMorphism method)</a>
@@ -3504,6 +3980,10 @@ document.write(`
         <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.StraightLineTrajectoryTranslation.segment">(flatsurf.geometry.straight_line_trajectory.StraightLineTrajectoryTranslation method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.segment_isometry">segment_isometry() (in module flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.segment_midpoint">segment_midpoint() (in module flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.SegmentInPolygon">SegmentInPolygon (class in flatsurf.geometry.straight_line_trajectory)</a>
 </li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory.segments">segments() (flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory method)</a>
@@ -3530,9 +4010,11 @@ document.write(`
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.set_edge_pairing">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.set_immutable">set_immutable() (flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
+      <li><a href="geometry/hyperbolic_surface.html#flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface.set_immutable">set_immutable() (flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface method)</a>
 
       <ul>
+        <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.set_immutable">(flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
+</li>
         <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.Surface.set_immutable">(flatsurf.geometry.surface_legacy.Surface method)</a>
 </li>
       </ul></li>
@@ -3552,13 +4034,19 @@ document.write(`
 </li>
       <li><a href="geometry/l_infinity_delaunay_cells.html#flatsurf.geometry.l_infinity_delaunay_cells.sign_and_norm_conditions">sign_and_norm_conditions() (in module flatsurf.geometry.l_infinity_delaunay_cells)</a>
 </li>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.Connected.ParentMethods.signature">signature() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.Connected.ParentMethods method)</a>
+</li>
       <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.Similarity">Similarity (class in flatsurf.geometry.similarity)</a>
 </li>
       <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.similarity_from_vectors">similarity_from_vectors() (in module flatsurf.geometry.similarity)</a>
 </li>
+      <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityAction">SimilarityAction (class in flatsurf.geometry.similarity)</a>
+</li>
       <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup">SimilarityGroup (class in flatsurf.geometry.similarity)</a>
 </li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SimilarityJoinPolygonsMapping">SimilarityJoinPolygonsMapping (class in flatsurf.geometry.mappings)</a>
+</li>
+      <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilaritySubgroup">SimilaritySubgroup (class in flatsurf.geometry.similarity)</a>
 </li>
       <li><a href="geometry/surface_legacy.html#flatsurf.geometry.surface_legacy.SimilaritySurface">SimilaritySurface() (in module flatsurf.geometry.surface_legacy)</a>
 </li>
@@ -3628,13 +4116,13 @@ document.write(`
         <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods.slopes">(flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.SubcategoryMethods method)</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.solve">solve() (in module flatsurf.geometry.euclidean)</a>
 </li>
-      <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.some_elements">some_elements() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+      <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods.some_elements">some_elements() (flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods method)</a>
 
       <ul>
+        <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.some_elements">(flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
+</li>
         <li><a href="geometry/finitely_generated_matrix_group.html#flatsurf.geometry.finitely_generated_matrix_group.FinitelyGenerated2x2MatrixGroup.some_elements">(flatsurf.geometry.finitely_generated_matrix_group.FinitelyGenerated2x2MatrixGroup method)</a>
 </li>
         <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyGroup.some_elements">(flatsurf.geometry.homology.SimplicialHomologyGroup method)</a>
@@ -3643,16 +4131,30 @@ document.write(`
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.some_elements">(flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
+        <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.some_elements">(flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.some_elements">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
         <li><a href="geometry/mega_wollmilchsau.html#flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup.some_elements">(flatsurf.geometry.mega_wollmilchsau.MegaWollmilchsauGroup method)</a>
 </li>
+        <li><a href="geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.some_elements">(flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup method)</a>
+</li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.some_subsets">some_subsets() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
       <li><a href="geometry/mappings.html#flatsurf.geometry.mappings.SplitPolygonsMapping">SplitPolygonsMapping (class in flatsurf.geometry.mappings)</a>
 </li>
-      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.square">square() (flatsurf.geometry.polygon.PolygonsConstructor method)</a>
+      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.square">square() (flatsurf.geometry.polygon.EuclideanPolygonsConstructor static method)</a>
+
+      <ul>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.square">(flatsurf.geometry.polygon.PolygonsConstructor method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.square_torus">square_torus() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.standard_form_isometry">standard_form_isometry() (flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
 </li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods.standardize_polygons">standardize_polygons() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.FiniteType.Oriented.ParentMethods method)</a>
 
@@ -3660,9 +4162,11 @@ document.write(`
         <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface_base.standardize_polygons">(flatsurf.geometry.surface.MutableOrientedSimilaritySurface_base method)</a>
 </li>
       </ul></li>
-      <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.start">start() (flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.EuclideanOrientedSegment.start">start() (flatsurf.geometry.euclidean.EuclideanOrientedSegment method)</a>
 
       <ul>
+        <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic.start">(flatsurf.geometry.hyperbolic.HyperbolicOrientedGeodesic method)</a>
+</li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicOrientedSegment.start">(flatsurf.geometry.hyperbolic.HyperbolicOrientedSegment method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane.start">(flatsurf.geometry.hyperbolic.HyperbolicPlane method)</a>
@@ -3722,9 +4226,17 @@ document.write(`
 </li>
       <li><a href="geometry/subfield.html#flatsurf.geometry.subfield.subfield_from_elements">subfield_from_elements() (in module flatsurf.geometry.subfield)</a>
 </li>
-      <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.ConeSurfaces.super_categories">super_categories() (flatsurf.geometry.categories.cone_surfaces.ConeSurfaces method)</a>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.subgroup">subgroup() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup method)</a>
 
       <ul>
+        <li><a href="geometry/similarity.html#flatsurf.geometry.similarity.SimilarityGroup.subgroup">(flatsurf.geometry.similarity.SimilarityGroup method)</a>
+</li>
+      </ul></li>
+      <li><a href="geometry/categories/common_cone_surfaces.html#flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.super_categories">super_categories() (flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces method)</a>
+
+      <ul>
+        <li><a href="geometry/categories/cone_surfaces.html#flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces.super_categories">(flatsurf.geometry.categories.cone_surfaces.FlatConeSurfaces method)</a>
+</li>
         <li><a href="geometry/categories/dilation_surfaces.html#flatsurf.geometry.categories.dilation_surfaces.DilationSurfaces.super_categories">(flatsurf.geometry.categories.dilation_surfaces.DilationSurfaces method)</a>
 </li>
         <li><a href="geometry/categories/euclidean_polygonal_surfaces.html#flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces.super_categories">(flatsurf.geometry.categories.euclidean_polygonal_surfaces.EuclideanPolygonalSurfaces method)</a>
@@ -3734,6 +4246,8 @@ document.write(`
         <li><a href="geometry/categories/euclidean_polygons_with_angles.html#flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles.super_categories">(flatsurf.geometry.categories.euclidean_polygons_with_angles.EuclideanPolygonsWithAngles method)</a>
 </li>
         <li><a href="geometry/categories/half_translation_surfaces.html#flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces.super_categories">(flatsurf.geometry.categories.half_translation_surfaces.HalfTranslationSurfaces method)</a>
+</li>
+        <li><a href="geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.super_categories">(flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces method)</a>
 </li>
         <li><a href="geometry/categories/hyperbolic_polygons.html#flatsurf.geometry.categories.hyperbolic_polygons.HyperbolicPolygons.super_categories">(flatsurf.geometry.categories.hyperbolic_polygons.HyperbolicPolygons method)</a>
 </li>
@@ -3812,6 +4326,8 @@ document.write(`
 </li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint">SurfacePoint (class in flatsurf.geometry.surface_objects)</a>
 </li>
+      <li><a href="geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature">SurfaceSignature (class in flatsurf.geometry.signature)</a>
+</li>
       <li><a href="geometry/homology.html#flatsurf.geometry.homology.SimplicialHomologyGroup.symplectic_basis">symplectic_basis() (flatsurf.geometry.homology.SimplicialHomologyGroup method)</a>
 </li>
   </ul></td>
@@ -3832,6 +4348,8 @@ document.write(`
         <li><a href="geometry/circle.html#flatsurf.geometry.circle.Circle.tangent_vector">(flatsurf.geometry.circle.Circle method)</a>
 </li>
       </ul></li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.tangent_vector_isometry">tangent_vector_isometry() (in module flatsurf.geometry.hyperbolic_isometry)</a>
+</li>
       <li><a href="graphical/hyperbolic.html#flatsurf.graphical.hyperbolic.HyperbolicPathPlotCommand.target">target (flatsurf.graphical.hyperbolic.HyperbolicPathPlotCommand attribute)</a>
 </li>
       <li><a href="geometry/straight_line_trajectory.html#flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory.terminal_tangent_vector">terminal_tangent_vector() (flatsurf.geometry.straight_line_trajectory.AbstractStraightLineTrajectory method)</a>
@@ -3890,15 +4408,17 @@ document.write(`
 </li>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.WithBoundary.ParentMethods">TopologicalSurfaces.WithBoundary.ParentMethods (class in flatsurf.geometry.categories.topological_surfaces)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.WithBoundary.WithoutBoundary">TopologicalSurfaces.WithBoundary.WithoutBoundary (class in flatsurf.geometry.categories.topological_surfaces)</a>
 </li>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.WithoutBoundary">TopologicalSurfaces.WithoutBoundary (class in flatsurf.geometry.categories.topological_surfaces)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.WithoutBoundary.ParentMethods">TopologicalSurfaces.WithoutBoundary.ParentMethods (class in flatsurf.geometry.categories.topological_surfaces)</a>
 </li>
       <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators.torus">torus() (flatsurf.geometry.similarity_surface_generators.TranslationSurfaceGenerators static method)</a>
+</li>
+      <li><a href="geometry/hyperbolic_isometry.html#flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry.trace">trace() (flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry method)</a>
 </li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SaddleConnection.trajectory">trajectory() (flatsurf.geometry.surface_objects.SaddleConnection method)</a>
 </li>
@@ -3928,8 +4448,18 @@ document.write(`
 </li>
       <li><a href="geometry/categories/translation_surfaces.html#flatsurf.geometry.categories.translation_surfaces.TranslationSurfaces.ParentMethods">TranslationSurfaces.ParentMethods (class in flatsurf.geometry.categories.translation_surfaces)</a>
 </li>
-      <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.triangle">triangle() (flatsurf.geometry.polygon.PolygonsConstructor method)</a>
+      <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.FuchsianGroupGenerators.triangle">triangle() (flatsurf.geometry.hyperbolic_surface_generators.FuchsianGroupGenerators static method)</a>
+
+      <ul>
+        <li><a href="geometry/hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor.triangle">(flatsurf.geometry.hyperbolic_surface_generators.HyperbolicPolygonsConstructor static method)</a>
 </li>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.triangle">(flatsurf.geometry.polygon.EuclideanPolygonsConstructor static method)</a>
+</li>
+        <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.PolygonsConstructor.triangle">(flatsurf.geometry.polygon.PolygonsConstructor method)</a>
+</li>
+        <li><a href="geometry/similarity_surface_generators.html#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators.triangle">(flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators static method)</a>
+</li>
+      </ul></li>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.triangle_flip">triangle_flip() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
 
       <ul>
@@ -3970,7 +4500,7 @@ document.write(`
   <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="geometry/categories/similarity_surfaces.html#flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods.underlying_surface">underlying_surface() (flatsurf.geometry.categories.similarity_surfaces.SimilaritySurfaces.Oriented.ParentMethods method)</a>
 </li>
-      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutableOrientedSimilaritySurface.unglue">unglue() (flatsurf.geometry.surface.MutableOrientedSimilaritySurface method)</a>
+      <li><a href="geometry/surface.html#flatsurf.geometry.surface.MutablePolygonalSurface.unglue">unglue() (flatsurf.geometry.surface.MutablePolygonalSurface method)</a>
 </li>
       <li><a href="geometry/morphism.html#flatsurf.geometry.morphism.UnknownRing">UnknownRing (class in flatsurf.geometry.morphism)</a>
 </li>
@@ -4004,8 +4534,12 @@ document.write(`
 <h2 id="V">V</h2>
 <table style="width: 100%" class="indextable genindextable"><tr>
   <td style="width: 33%; vertical-align: top;"><ul>
-      <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.vector">vector() (flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
+      <li><a href="geometry/euclidean.html#flatsurf.geometry.euclidean.EuclideanOrientedSegment.vector">vector() (flatsurf.geometry.euclidean.EuclideanOrientedSegment method)</a>
+
+      <ul>
+        <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.vector">(flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
 </li>
+      </ul></li>
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.vector_space">vector_space() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 
       <ul>
@@ -4037,11 +4571,17 @@ document.write(`
       <li><a href="geometry/categories/euclidean_polygons.html#flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods.vertex">vertex() (flatsurf.geometry.categories.euclidean_polygons.EuclideanPolygons.ParentMethods method)</a>
 
       <ul>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.vertex">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.vertex">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
+</li>
         <li><a href="geometry/tangent_bundle.html#flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector.vertex">(flatsurf.geometry.tangent_bundle.SimilaritySurfaceTangentVector method)</a>
 </li>
       </ul></li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="geometry/fundamental_group.html#flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops">vertex_loops() (flatsurf.geometry.fundamental_group.FundamentalGroup method)</a>
+</li>
       <li><a href="geometry/surface_objects.html#flatsurf.geometry.surface_objects.SurfacePoint.vertex_set">vertex_set() (flatsurf.geometry.surface_objects.SurfacePoint method)</a>
 </li>
       <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicGeometry.vertical">vertical() (flatsurf.geometry.hyperbolic.HyperbolicGeometry method)</a>
@@ -4054,6 +4594,8 @@ document.write(`
 
       <ul>
         <li><a href="geometry/categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.ParentMethods.vertices">(flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.ParentMethods method)</a>
+</li>
+        <li><a href="geometry/categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.vertices">(flatsurf.geometry.categories.polygons.Polygons.ParentMethods method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon.vertices">(flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon method)</a>
 </li>
@@ -4068,6 +4610,8 @@ document.write(`
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPoint.vertices">(flatsurf.geometry.hyperbolic.HyperbolicPoint method)</a>
 </li>
         <li><a href="geometry/hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicSegment.vertices">(flatsurf.geometry.hyperbolic.HyperbolicSegment method)</a>
+</li>
+        <li><a href="geometry/hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.vertices">(flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon method)</a>
 </li>
         <li><a href="geometry/polygon.html#flatsurf.geometry.polygon.EuclideanPolygon.vertices">(flatsurf.geometry.polygon.EuclideanPolygon method)</a>
 </li>

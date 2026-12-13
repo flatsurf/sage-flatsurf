@@ -206,6 +206,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -221,12 +223,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -243,8 +247,14 @@
 <li class="toctree-l2"><a class="reference internal" href="finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -256,10 +266,12 @@
 <li class="toctree-l2"><a class="reference internal" href="polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -269,12 +281,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -463,8 +477,10 @@ document.write(`
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.Element"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.Element</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.boundary_loops"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.boundary_loops()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.gens"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.gens()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.one"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.one()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.vertex_loops()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.Path"><code class="docutils literal notranslate"><span class="pre">Path</span></code></a><ul class="nav section-nav flex-column">
@@ -489,12 +505,61 @@ document.write(`
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.FundamentalGroup">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.fundamental_group.</span></span><span class="sig-name descname"><span class="pre">FundamentalGroup</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">surface</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup" title="Link to this definition">#</a></dt>
-<dd><p>The fundamental group of a punctured surface</p>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.fundamental_group.</span></span><span class="sig-name descname"><span class="pre">FundamentalGroup</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">surface</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">punctured_vertices</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup" title="Link to this definition">#</a></dt>
+<dd><p>The fundamental group of a surface built from polygons, punctured at
+some of its vertices.</p>
+<p>The elements are closed walks in the dual graph of the surface, based at
+a polygon: the vertices of the dual graph are the polygons, its edges
+the gluings, and its faces the vertices of the surface. These walks
+avoid the vertices of the surface; up to free reduction they form the
+fundamental group of the surface punctured at all of its vertices, a
+free group on <a class="reference internal" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.gens" title="flatsurf.geometry.fundamental_group.FundamentalGroup.gens"><code class="xref py py-meth docutils literal notranslate"><span class="pre">gens()</span></code></a>. Filling a vertex adds its loop (see
+<a class="reference internal" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops" title="flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops"><code class="xref py py-meth docutils literal notranslate"><span class="pre">vertex_loops()</span></code></a>) as a relation.</p>
+<p>A walk is the sequence of its letters: the oriented edges <code class="docutils literal notranslate"><span class="pre">(label,</span>
+<span class="pre">edge)</span></code> through which it enters its successive polygons. An oriented
+edge runs counterclockwise around its polygon, and its partner is the
+edge it is glued to. A walk starts at the polygon of the partner of its
+first letter. The product <code class="docutils literal notranslate"><span class="pre">u</span> <span class="pre">*</span> <span class="pre">v</span></code> is the walk of <code class="docutils literal notranslate"><span class="pre">u</span></code> followed by the
+walk of <code class="docutils literal notranslate"><span class="pre">v</span></code>; the inverse reverses the walk and replaces each letter by
+its partner. A letter followed by its partner cancels.</p>
+<p>When every vertex is punctured, two elements are equal if and only if
+their reduced walks agree, and the elements are hashable. Otherwise,
+<code class="docutils literal notranslate"><span class="pre">==</span></code> answers <code class="docutils literal notranslate"><span class="pre">True</span></code> when the reduced walks agree and raises a
+<code class="docutils literal notranslate"><span class="pre">NotImplementedError</span></code> when they differ, since deciding equality
+then needs a homotopy test; the elements are not hashable.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">surface</span></code> – an oriented surface built from finitely many polygons</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base</span></code> – the label of the base polygon</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">punctured_vertices</span></code> – a boolean or a list of vertices of
+<code class="docutils literal notranslate"><span class="pre">surface</span></code> (default: <code class="docutils literal notranslate"><span class="pre">False</span></code>); the vertices at which the surface is
+punctured, <code class="docutils literal notranslate"><span class="pre">True</span></code> standing for all of them</p></li>
+</ul>
 <p>EXAMPLES:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">())</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span>
+<span class="n">Fundamental</span> <span class="n">group</span> <span class="n">of</span> <span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">H_1</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span> <span class="n">punctured</span> <span class="n">at</span> <span class="nb">all</span> <span class="n">of</span> <span class="n">its</span> <span class="n">vertices</span> <span class="n">based</span> <span class="n">at</span> <span class="n">polygon</span> <span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">F</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>Without punctures, the equality of elements is only partially decided.
+The default test suite passes because <code class="docutils literal notranslate"><span class="pre">some_elements()</span></code> is a single
+element here, which is only compared with itself:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span>
+<span class="n">Fundamental</span> <span class="n">group</span> <span class="n">of</span> <span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">H_1</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span> <span class="n">based</span> <span class="n">at</span> <span class="n">polygon</span> <span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">some_elements</span><span class="p">())</span>
+<span class="p">[</span><span class="mi">0</span> <span class="o">--</span><span class="mi">0</span><span class="o">--</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">1</span><span class="o">--</span> <span class="mi">0</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">F</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>On the generators, the three hooks below compare distinct reduced walks,
+whose equality raises a <code class="docutils literal notranslate"><span class="pre">NotImplementedError</span></code>, and are skipped:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">F</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">elements</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()),</span>
+<span class="o">....</span><span class="p">:</span>     <span class="n">skip</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;_test_elements_eq_symmetric&#39;</span><span class="p">,</span> <span class="s1">&#39;_test_elements_eq_transitive&#39;</span><span class="p">,</span>
+<span class="o">....</span><span class="p">:</span>           <span class="s1">&#39;_test_elements_neq&#39;</span><span class="p">])</span>
 </pre></div>
 </div>
 <dl class="py attribute">
@@ -504,17 +569,87 @@ document.write(`
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.FundamentalGroup.boundary_loops">
+<span class="sig-name descname"><span class="pre">boundary_loops</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup.boundary_loops"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.boundary_loops" title="Link to this definition">#</a></dt>
+<dd><p>Return the loops parallel to the boundary components of the surface.</p>
+<p>For a boundary component <code class="docutils literal notranslate"><span class="pre">(q_0,</span> <span class="pre">j_0),</span> <span class="pre">...,</span> <span class="pre">(q_{k-1},</span> <span class="pre">j_{k-1})</span></code> of
+<a class="reference internal" href="categories/polygonal_surfaces.html#flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.boundary_components" title="flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.FiniteType.Oriented.ParentMethods.boundary_components"><code class="xref py py-meth docutils literal notranslate"><span class="pre">boundary_components()</span></code></a>,
+the loop follows the boundary in its order, the surface on its left:
+around the end vertex of each unglued edge <code class="docutils literal notranslate"><span class="pre">j_i</span></code> of <code class="docutils literal notranslate"><span class="pre">q_i</span></code>, it
+crosses the glued edges met before the next unglued edge, its letters
+being the edges through which it enters the polygons. It is a walk at
+<code class="docutils literal notranslate"><span class="pre">q_0</span></code>, which is conjugated into the group by the walk in the
+spanning tree from the base polygon to <code class="docutils literal notranslate"><span class="pre">q_0</span></code>. A component whose
+edges belong to a single polygon, with no glued edge between them, has
+the trivial loop.</p>
+<p>The loops avoid the vertices of the surface, so they are defined
+whatever the punctured vertices.</p>
+<p>OUTPUT:</p>
+<p>A list of elements of this group, one per boundary component, in the
+order of the boundary components.</p>
+<p>EXAMPLES:</p>
+<p>On a cylinder, the loops parallel to the two boundary components are
+a generator of the group and its inverse:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
+<span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">boundary_components</span><span class="p">()</span>
+<span class="p">[((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),),</span> <span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">),)]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">0</span> <span class="o">--</span><span class="mi">0</span><span class="o">--</span> <span class="mi">0</span><span class="p">,)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">boundary_loops</span><span class="p">()</span>
+<span class="p">[</span><span class="mi">0</span> <span class="o">--</span><span class="mi">2</span><span class="o">--</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">0</span><span class="o">--</span> <span class="mi">0</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">boundary_loops</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">==</span> <span class="o">~</span><span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span> <span class="ow">and</span> <span class="n">b</span> <span class="o">==</span> <span class="o">~</span><span class="n">a</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>A polygon without gluings is a disk, whose boundary loop is trivial:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]))</span>
+<span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">boundary_loops</span><span class="p">()</span>
+<span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>A surface without boundary has no boundary loop:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">boundary_loops</span><span class="p">()</span>
+<span class="p">[]</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.FundamentalGroup.gens">
 <span class="sig-name descname"><span class="pre">gens</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup.gens"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.gens" title="Link to this definition">#</a></dt>
-<dd><p>Return a generating set</p>
+<dd><p>Return a generating set: one generator for each gluing off a
+spanning tree of the dual graph.</p>
+<p>With every vertex punctured, the group is free on these generators.</p>
 <p>EXAMPLES:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SymmetricGroup</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">r</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(1,2,3,4,5,6,7,8)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">u</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(1,8,5,4)(2,3)(6,7)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">o</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">origami</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="n">u</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">())</span>
+<span class="n">sage</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">gens</span><span class="p">())</span>
 <span class="mi">9</span>
+</pre></div>
+</div>
+<p>Unglued edges are not crossed by any generator:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">)]))</span>
+<span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">0</span> <span class="o">--</span><span class="mi">1</span><span class="o">--</span> <span class="mi">0</span><span class="p">,)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -522,20 +657,66 @@ document.write(`
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.FundamentalGroup.one">
 <span class="sig-name descname"><span class="pre">one</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup.one"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.one" title="Link to this definition">#</a></dt>
-<dd><p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="k">class</span><span class="w"> </span><span class="nc">Foo</span><span class="p">:</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
-<span class="o">....</span><span class="p">:</span>         <span class="bp">self</span><span class="o">.</span><span class="n">_x</span> <span class="o">=</span> <span class="n">x</span>
-<span class="o">....</span><span class="p">:</span>     <span class="nd">@cached_method</span>
-<span class="o">....</span><span class="p">:</span>     <span class="k">def</span><span class="w"> </span><span class="nf">f</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="o">....</span><span class="p">:</span>         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_x</span><span class="o">^</span><span class="mi">2</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">Foo</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span><span class="p">)</span>
-<span class="kc">None</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="p">()</span>
-<span class="mi">4</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">cache</span>
-<span class="mi">4</span>
+<dd><p>Return the identity element, the empty walk at the base polygon.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">one</span><span class="p">()</span>
+<span class="mi">0</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops">
+<span class="sig-name descname"><span class="pre">vertex_loops</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#FundamentalGroup.vertex_loops"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops" title="Link to this definition">#</a></dt>
+<dd><p>Return the loops around the vertices of the surface.</p>
+<p>For a vertex <code class="docutils literal notranslate"><span class="pre">v</span></code>, let <code class="docutils literal notranslate"><span class="pre">(q_0,</span> <span class="pre">j_0)</span></code> be its first corner in the
+order of the edges of the surface, <code class="docutils literal notranslate"><span class="pre">v</span></code> being the start of the edge
+<code class="docutils literal notranslate"><span class="pre">j_0</span></code> of <code class="docutils literal notranslate"><span class="pre">q_0</span></code>. The loop around <code class="docutils literal notranslate"><span class="pre">v</span></code> has one letter per corner,
+counterclockwise around <code class="docutils literal notranslate"><span class="pre">v</span></code>: <code class="docutils literal notranslate"><span class="pre">(q_0,</span> <span class="pre">j_0),</span> <span class="pre">(q_1,</span> <span class="pre">j_1),</span> <span class="pre">...,</span>
+<span class="pre">(q_{k-1},</span> <span class="pre">j_{k-1})</span></code>, where <code class="docutils literal notranslate"><span class="pre">(q_{i+1},</span> <span class="pre">j_{i+1})</span></code> is the edge glued
+to the edge <code class="docutils literal notranslate"><span class="pre">j_i</span> <span class="pre">-</span> <span class="pre">1</span></code> of <code class="docutils literal notranslate"><span class="pre">q_i</span></code>. It is a walk at <code class="docutils literal notranslate"><span class="pre">q_{k-1}</span></code>,
+which is conjugated into the group by the walk in the spanning tree
+from the base polygon to <code class="docutils literal notranslate"><span class="pre">q_{k-1}</span></code>.</p>
+<p>A vertex on the boundary of the surface has no loop and is left out.</p>
+<p>OUTPUT:</p>
+<p>A dictionary from the vertices of the surface (as returned by
+<code class="docutils literal notranslate"><span class="pre">vertices()</span></code>) to elements of this group.</p>
+<p>EXAMPLES:</p>
+<p>On the square torus, the loop around the vertex is a commutator of
+the generators:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">vertex_loops</span><span class="p">()</span>
+<span class="p">{</span><span class="n">Vertex</span> <span class="mi">0</span> <span class="n">of</span> <span class="n">polygon</span> <span class="mi">0</span><span class="p">:</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">2</span><span class="o">--</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">3</span><span class="o">--</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">0</span><span class="o">--</span> <span class="mi">0</span> <span class="o">--</span><span class="mi">1</span><span class="o">--</span> <span class="mi">0</span><span class="p">}</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">vertex_loops</span><span class="p">()[</span><span class="n">t</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)]</span> <span class="o">==</span> <span class="o">~</span><span class="n">a</span> <span class="o">*</span> <span class="o">~</span><span class="n">b</span> <span class="o">*</span> <span class="n">a</span> <span class="o">*</span> <span class="n">b</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>On the square glued by rotations of angle π/2, the loops around the
+three vertices multiply to the identity:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span><span class="p">,</span> <span class="n">MutableOrientedSimilaritySurface</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedSimilaritySurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">P</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="mi">0</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">loops</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">vertex_loops</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]</span> <span class="o">==</span> <span class="n">x</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)]</span> <span class="o">==</span> <span class="n">y</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)]</span> <span class="o">==</span> <span class="o">~</span><span class="n">x</span> <span class="o">*</span> <span class="o">~</span><span class="n">y</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">)]</span> <span class="o">*</span> <span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]</span> <span class="o">*</span> <span class="n">loops</span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)])</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">True</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -544,19 +725,48 @@ document.write(`
 
 <dl class="py class">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.Path">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.fundamental_group.</span></span><span class="sig-name descname"><span class="pre">Path</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">polys</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edge_rev</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reduced</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#Path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.Path" title="Link to this definition">#</a></dt>
-<dd><dl class="py method">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.fundamental_group.</span></span><span class="sig-name descname"><span class="pre">Path</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">walk</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reduced</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#Path"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.Path" title="Link to this definition">#</a></dt>
+<dd><p>A closed walk in the dual graph of a surface, an element of a
+<a class="reference internal" href="#flatsurf.geometry.fundamental_group.FundamentalGroup" title="flatsurf.geometry.fundamental_group.FundamentalGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">FundamentalGroup</span></code></a>.</p>
+<p>The walk is stored as the sequence of its letters: the oriented edges
+<code class="docutils literal notranslate"><span class="pre">(label,</span> <span class="pre">edge)</span></code> through which it enters its successive polygons. It is
+freely reduced at construction.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">parent</span></code> – a <a class="reference internal" href="#flatsurf.geometry.fundamental_group.FundamentalGroup" title="flatsurf.geometry.fundamental_group.FundamentalGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">FundamentalGroup</span></code></a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">walk</span></code> – a sequence of pairs <code class="docutils literal notranslate"><span class="pre">(label,</span> <span class="pre">edge)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">check</span></code> – a boolean (default: <code class="docutils literal notranslate"><span class="pre">True</span></code>); whether to check that
+<code class="docutils literal notranslate"><span class="pre">walk</span></code> is a closed walk at the base polygon of <code class="docutils literal notranslate"><span class="pre">parent</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">reduced</span></code> – a boolean (default: <code class="docutils literal notranslate"><span class="pre">False</span></code>); whether <code class="docutils literal notranslate"><span class="pre">walk</span></code> is
+known to be freely reduced</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">b</span><span class="p">)</span><span class="o">.</span><span class="n">_walk</span>
+<span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.Path.intersection">
 <span class="sig-name descname"><span class="pre">intersection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">other</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#Path.intersection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.Path.intersection" title="Link to this definition">#</a></dt>
 <dd><p>The intersection number of this element with <code class="docutils literal notranslate"><span class="pre">other</span></code>.</p>
 <p>EXAMPLES:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span><span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span><span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
 <span class="mi">1</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">b</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 <span class="o">-</span><span class="mi">1</span>
+</pre></div>
+</div>
+<p>The identity intersects every element zero times:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">one</span><span class="p">()</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="n">a</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">one</span><span class="p">())</span>
+<span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>This is an Abelian invariant:</p>
@@ -574,7 +784,7 @@ document.write(`
 <span class="n">sage</span><span class="p">:</span> <span class="n">r</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(1,2)(3,4)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">u</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(2,3)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">o</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">origami</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="n">u</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span> <span class="o">=</span> <span class="n">F</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">])</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
 <span class="mi">0</span>
@@ -594,7 +804,7 @@ document.write(`
 <span class="n">sage</span><span class="p">:</span> <span class="n">r</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(1,2,3,4,5,6,7,8)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">u</span> <span class="o">=</span> <span class="n">S</span><span class="p">(</span><span class="s1">&#39;(1,8,5,4)(2,3)(6,7)&#39;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">o</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">origami</span><span class="p">(</span><span class="n">r</span><span class="p">,</span><span class="n">u</span><span class="p">)</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span> <span class="o">=</span> <span class="n">o</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">(</span><span class="n">punctured_vertices</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">=</span> <span class="n">matrix</span><span class="p">(</span><span class="n">ZZ</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">i</span><span class="p">,</span><span class="n">j</span><span class="p">:</span> <span class="n">a</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">a</span><span class="p">[</span><span class="n">j</span><span class="p">]))</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">m</span>
 <span class="p">[</span> <span class="mi">0</span> <span class="o">-</span><span class="mi">1</span>  <span class="mi">1</span> <span class="o">-</span><span class="mi">1</span>  <span class="mi">1</span> <span class="o">-</span><span class="mi">1</span> <span class="o">-</span><span class="mi">1</span> <span class="o">-</span><span class="mi">1</span>  <span class="mi">1</span><span class="p">]</span>
@@ -613,7 +823,19 @@ document.write(`
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.fundamental_group.Path.is_one">
 <span class="sig-name descname"><span class="pre">is_one</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/fundamental_group.html#Path.is_one"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.fundamental_group.Path.is_one" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Return whether this element is the identity, that is, whether its
+reduced walk is empty.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">translation_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">t</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">square_torus</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">fundamental_group</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="o">~</span><span class="n">a</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">a</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
+</dd></dl>
 
 </dd></dl>
 
@@ -678,8 +900,10 @@ document.write(`
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.Element"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.Element</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.boundary_loops"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.boundary_loops()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.gens"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.gens()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.one"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.one()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.FundamentalGroup.vertex_loops"><code class="docutils literal notranslate"><span class="pre">FundamentalGroup.vertex_loops()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.fundamental_group.Path"><code class="docutils literal notranslate"><span class="pre">Path</span></code></a><ul class="nav section-nav flex-column">

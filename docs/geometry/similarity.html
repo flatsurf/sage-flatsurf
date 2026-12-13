@@ -51,7 +51,7 @@
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="similarity_surface_generators" href="similarity_surface_generators.html" />
-    <link rel="prev" title="pyflatsurf_conversion" href="pyflatsurf_conversion.html" />
+    <link rel="prev" title="signature" href="signature.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -206,6 +206,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -221,12 +223,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -243,8 +247,14 @@
 <li class="toctree-l2"><a class="reference internal" href="finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -256,10 +266,12 @@
 <li class="toctree-l2"><a class="reference internal" href="polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -269,12 +281,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -464,22 +478,32 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity"><code class="docutils literal notranslate"><span class="pre">Similarity</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.derivative"><code class="docutils literal notranslate"><span class="pre">Similarity.derivative()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.det"><code class="docutils literal notranslate"><span class="pre">Similarity.det()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="docutils literal notranslate"><span class="pre">Similarity.is_glide_reflection()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_half_translation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_half_translation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_isometry"><code class="docutils literal notranslate"><span class="pre">Similarity.is_isometry()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_orientable"><code class="docutils literal notranslate"><span class="pre">Similarity.is_orientable()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_reflection"><code class="docutils literal notranslate"><span class="pre">Similarity.is_reflection()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_rotation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_rotation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_translation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_translation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.matrix"><code class="docutils literal notranslate"><span class="pre">Similarity.matrix()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.sign"><code class="docutils literal notranslate"><span class="pre">Similarity.sign()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityAction"><code class="docutils literal notranslate"><span class="pre">SimilarityAction</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityAction.codomain"><code class="docutils literal notranslate"><span class="pre">SimilarityAction.codomain()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.Element"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.Element</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.base_ring"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.base_ring()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.change_ring"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.change_ring()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.is_abelian"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.is_abelian()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.one"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.one()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.subgroup"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.subgroup()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilaritySubgroup"><code class="docutils literal notranslate"><span class="pre">SimilaritySubgroup</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.reflection"><code class="docutils literal notranslate"><span class="pre">reflection()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.similarity_from_vectors"><code class="docutils literal notranslate"><span class="pre">similarity_from_vectors()</span></code></a></li>
 </ul>
             </nav>
@@ -501,6 +525,9 @@ document.write(`
 <dd><p>Class for a similarity of the plane with possible reflection.</p>
 <p>Construct the similarity (x,y) mapsto (ax-by+s,bx+ay+t) if sign=1,
 and (ax+by+s,bx-ay+t) if sign=-1</p>
+<p>The sign is <code class="docutils literal notranslate"><span class="pre">1</span></code> for an orientation-preserving similarity and <code class="docutils literal notranslate"><span class="pre">-1</span></code> for
+an orientation-reversing one, see <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_reflection" title="flatsurf.geometry.similarity.Similarity.is_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_reflection()</span></code></a> and
+<a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection" title="flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_glide_reflection()</span></code></a>.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.derivative">
 <span class="sig-name descname"><span class="pre">derivative</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.derivative"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.derivative" title="Link to this definition">#</a></dt>
@@ -519,7 +546,62 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.det">
 <span class="sig-name descname"><span class="pre">det</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.det"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.det" title="Link to this definition">#</a></dt>
-<dd><p>Return the determinant of this element</p>
+<dd><p>Return the determinant of the linear part of this element, which is
+<cite>pm(a^2 + b^2)</cite> where the sign is the one of <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.sign" title="flatsurf.geometry.similarity.Similarity.sign"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sign()</span></code></a>.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="o">-</span><span class="mi">1</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="o">-</span><span class="mi">4</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="mi">1</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="mi">5</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.is_glide_reflection">
+<span class="sig-name descname"><span class="pre">is_glide_reflection</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.is_glide_reflection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection" title="Link to this definition">#</a></dt>
+<dd><p>Return whether this element is a glide reflection, i.e., an
+orientation-reversing isometry that is not an involution.</p>
+<p>A reflection is not a glide reflection (the glide is not zero). An
+orientation-reversing similarity that is not an isometry (a dilative
+reflection) has a unique fixed point and is neither a reflection nor
+a glide reflection.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_reflection" title="flatsurf.geometry.similarity.Similarity.is_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_reflection()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.sign" title="flatsurf.geometry.similarity.Similarity.sign"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sign()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_orientable" title="flatsurf.geometry.similarity.Similarity.is_orientable"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_orientable()</span></code></a></p>
+</div>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>A reflection is not a glide reflection:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
+<p>Neither is a dilative reflection, nor an orientation-preserving
+element:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">one</span><span class="p">()</span><span class="o">.</span><span class="n">is_glide_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py method">
@@ -563,7 +645,68 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.is_orientable">
 <span class="sig-name descname"><span class="pre">is_orientable</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.is_orientable"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.is_orientable" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Return whether this element preserves the orientation of the plane,
+i.e., whether its determinant is positive.</p>
+<p>This concerns the transformation; for a surface, see
+<a class="reference internal" href="categories/topological_surfaces.html#flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.is_orientable" title="flatsurf.geometry.categories.topological_surfaces.TopologicalSurfaces.ParentMethods.is_orientable"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_orientable()</span></code></a>.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.sign" title="flatsurf.geometry.similarity.Similarity.sign"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sign()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_reflection" title="flatsurf.geometry.similarity.Similarity.is_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_reflection()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection" title="flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_glide_reflection()</span></code></a></p>
+</div>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">one</span><span class="p">()</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.is_reflection">
+<span class="sig-name descname"><span class="pre">is_reflection</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.is_reflection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.is_reflection" title="Link to this definition">#</a></dt>
+<dd><p>Return whether this element is a reflection, i.e., an
+orientation-reversing involution.</p>
+<p>A reflection is an isometry. An orientation-reversing similarity that
+is not an isometry (a dilative reflection) has a unique fixed point
+and is neither a reflection nor a glide reflection.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection" title="flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_glide_reflection()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.sign" title="flatsurf.geometry.similarity.Similarity.sign"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sign()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_orientable" title="flatsurf.geometry.similarity.Similarity.is_orientable"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_orientable()</span></code></a></p>
+</div>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>A glide reflection is not a reflection:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
+<p>Neither is a dilative reflection, nor an orientation-preserving
+element:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">one</span><span class="p">()</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">False</span>
+</pre></div>
+</div>
+</dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.is_rotation">
@@ -618,7 +761,66 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.Similarity.sign">
 <span class="sig-name descname"><span class="pre">sign</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#Similarity.sign"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.Similarity.sign" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Return <code class="docutils literal notranslate"><span class="pre">1</span></code> if this element preserves the orientation and <code class="docutils literal notranslate"><span class="pre">-1</span></code> if
+it reverses it.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_orientable" title="flatsurf.geometry.similarity.Similarity.is_orientable"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_orientable()</span></code></a>, <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_reflection" title="flatsurf.geometry.similarity.Similarity.is_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_reflection()</span></code></a>,
+<a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection" title="flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_glide_reflection()</span></code></a></p>
+</div>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">sign</span><span class="p">()</span>
+<span class="mi">1</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">sign</span><span class="p">()</span>
+<span class="o">-</span><span class="mi">1</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">sign</span><span class="p">()</span>
+<span class="o">-</span><span class="mi">1</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilarityAction">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity.</span></span><span class="sig-name descname"><span class="pre">SimilarityAction</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">G</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">M</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilarityAction"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilarityAction" title="Link to this definition">#</a></dt>
+<dd><p>The action of a <a class="reference internal" href="#flatsurf.geometry.similarity.SimilarityGroup" title="flatsurf.geometry.similarity.SimilarityGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a> on the vectors of the plane by
+multiplication from the left.</p>
+<p>The image of a vector lives in the free module of rank two over the
+pushout of the base ring of the group and the base ring of the vector.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">G</span></code> – a <a class="reference internal" href="#flatsurf.geometry.similarity.SimilarityGroup" title="flatsurf.geometry.similarity.SimilarityGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">M</span></code> – a free module of rank two</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g</span> <span class="o">=</span> <span class="n">G</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g</span> <span class="o">*</span> <span class="n">vector</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityAction</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span> <span class="o">=</span> <span class="n">SimilarityAction</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">ZZ</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span>
+<span class="n">Left</span> <span class="n">action</span> <span class="n">by</span> <span class="n">Similarity</span> <span class="n">group</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span> <span class="n">on</span> <span class="n">Ambient</span> <span class="n">free</span> <span class="n">module</span> <span class="n">of</span> <span class="n">rank</span> <span class="mi">2</span> <span class="n">over</span> <span class="n">the</span> <span class="n">principal</span> <span class="n">ideal</span> <span class="n">domain</span> <span class="n">Integer</span> <span class="n">Ring</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span>
+<span class="n">Vector</span> <span class="n">space</span> <span class="n">of</span> <span class="n">dimension</span> <span class="mi">2</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span>
+</pre></div>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilarityAction.codomain">
+<span class="sig-name descname"><span class="pre">codomain</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilarityAction.codomain"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilarityAction.codomain" title="Link to this definition">#</a></dt>
+<dd><p>Return the parent of the images of this action.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityAction</span><span class="p">,</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">SimilarityAction</span><span class="p">(</span><span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">),</span> <span class="n">AA</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">codomain</span><span class="p">()</span>
+<span class="n">Vector</span> <span class="n">space</span> <span class="n">of</span> <span class="n">dimension</span> <span class="mi">2</span> <span class="n">over</span> <span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+</dd></dl>
 
 </dd></dl>
 
@@ -639,6 +841,21 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilarityGroup.change_ring">
+<span class="sig-name descname"><span class="pre">change_ring</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ring</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilarityGroup.change_ring"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilarityGroup.change_ring" title="Link to this definition">#</a></dt>
+<dd><p>Return the group of similarities over <code class="docutils literal notranslate"><span class="pre">ring</span></code>.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">AA</span><span class="p">)</span>
+<span class="n">Similarity</span> <span class="n">group</span> <span class="n">over</span> <span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">AA</span><span class="p">)</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span> <span class="ow">is</span> <span class="n">G</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilarityGroup.is_abelian">
 <span class="sig-name descname"><span class="pre">is_abelian</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilarityGroup.is_abelian"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilarityGroup.is_abelian" title="Link to this definition">#</a></dt>
 <dd></dd></dl>
@@ -656,12 +873,146 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 </div>
 </dd></dl>
 
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilarityGroup.subgroup">
+<span class="sig-name descname"><span class="pre">subgroup</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">gens</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilarityGroup.subgroup"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilarityGroup.subgroup" title="Link to this definition">#</a></dt>
+<dd><p>Return the subgroup of this group generated by <code class="docutils literal notranslate"><span class="pre">gens</span></code>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">gens</span></code> – a list or tuple of similarities, each converted into
+this group, so that similarities over a subring of the base ring
+are accepted; an empty list gives the trivial subgroup</p></li>
+</ul>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">AA</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">rot</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)(</span><span class="n">matrix</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([</span><span class="n">rot</span><span class="p">])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span>
+<span class="n">Subgroup</span> <span class="k">with</span> <span class="mi">1</span> <span class="n">generator</span> <span class="n">of</span> <span class="n">Similarity</span> <span class="n">group</span> <span class="n">over</span> <span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span> <span class="ow">is</span> <span class="n">F</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([])</span>
+<span class="n">Subgroup</span> <span class="k">with</span> <span class="mi">0</span> <span class="n">generators</span> <span class="n">of</span> <span class="n">Similarity</span> <span class="n">group</span> <span class="n">over</span> <span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.SimilaritySubgroup">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity.</span></span><span class="sig-name descname"><span class="pre">SimilaritySubgroup</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ambient</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">gens</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#SimilaritySubgroup"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.SimilaritySubgroup" title="Link to this definition">#</a></dt>
+<dd><p>The subgroup of a <a class="reference internal" href="#flatsurf.geometry.similarity.SimilarityGroup" title="flatsurf.geometry.similarity.SimilarityGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a> generated by finitely many of
+its elements.</p>
+<p>Membership is not decided, and the elements of the subgroup are those of
+the ambient group, which is their parent. See
+<a class="reference internal" href="subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup" title="flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">FinitelyGeneratedSubgroup</span></code></a> for the
+methods.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">ambient</span></code> – a <a class="reference internal" href="#flatsurf.geometry.similarity.SimilarityGroup" title="flatsurf.geometry.similarity.SimilarityGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">gens</span></code> – a list or tuple of similarities, converted into <code class="docutils literal notranslate"><span class="pre">ambient</span></code></p></li>
+</ul>
+<p>EXAMPLES:</p>
+<p>The subgroup generated by a quarter turn and a translation is orientable,
+while a reflection makes the subgroup generated with the quarter turn
+reverse the orientation:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">F</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">rot</span> <span class="o">=</span> <span class="n">F</span><span class="p">(</span><span class="n">matrix</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">tr</span> <span class="o">=</span> <span class="n">F</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">r</span> <span class="o">=</span> <span class="n">F</span><span class="p">(</span><span class="n">matrix</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([</span><span class="n">rot</span><span class="p">,</span> <span class="n">tr</span><span class="p">])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span>
+<span class="n">Subgroup</span> <span class="k">with</span> <span class="mi">2</span> <span class="n">generators</span> <span class="n">of</span> <span class="n">Similarity</span> <span class="n">group</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">A</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">B</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([</span><span class="n">rot</span><span class="p">,</span> <span class="n">r</span><span class="p">])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">B</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">B</span><span class="o">.</span><span class="n">orientation_preserving_subgroup</span><span class="p">()</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">((</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="o">-</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">),)</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py function">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity.reflection">
+<span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity.</span></span><span class="sig-name descname"><span class="pre">reflection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">q</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#reflection"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.reflection" title="Link to this definition">#</a></dt>
+<dd><p>Return the affine matrix of the reflection in the line through <code class="docutils literal notranslate"><span class="pre">p</span></code> and
+<code class="docutils literal notranslate"><span class="pre">q</span></code>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">p</span></code>, <code class="docutils literal notranslate"><span class="pre">q</span></code> – two distinct points of the plane, as pairs or vectors</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">ring</span></code> – a field or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the base ring of the
+result, by default the fraction field of the pushout of the rings of the
+coordinates</p></li>
+</ul>
+<p>OUTPUT: an immutable 3x3 matrix <cite>[a, b, s; b, -a, t; 0, 0, 1]</cite>, as returned
+by <a class="reference internal" href="#flatsurf.geometry.similarity.Similarity.matrix" title="flatsurf.geometry.similarity.Similarity.matrix"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Similarity.matrix()</span></code></a>; <code class="docutils literal notranslate"><span class="pre">SimilarityGroup(K)(reflection(p,</span> <span class="pre">q))</span></code> is
+the corresponding element of the similarity group.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">reflection</span><span class="p">,</span> <span class="n">SimilarityGroup</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">R</span> <span class="o">=</span> <span class="n">reflection</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">));</span> <span class="n">R</span>
+<span class="p">[</span> <span class="mi">3</span><span class="o">/</span><span class="mi">5</span>  <span class="mi">4</span><span class="o">/</span><span class="mi">5</span>    <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span>    <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span>   <span class="mi">0</span>    <span class="mi">0</span>    <span class="mi">1</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">reflection</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="p">[</span> <span class="mi">3</span><span class="o">/</span><span class="mi">5</span>  <span class="mi">4</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">6</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="p">[</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span> <span class="mi">12</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="p">[</span>   <span class="mi">0</span>    <span class="mi">0</span>    <span class="mi">1</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>The reflection is rational in the coordinates, over any field:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">K</span><span class="o">.&lt;</span><span class="n">a</span><span class="o">&gt;</span> <span class="o">=</span> <span class="n">NumberField</span><span class="p">(</span><span class="n">x</span><span class="o">^</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">3</span><span class="p">,</span> <span class="n">embedding</span><span class="o">=</span><span class="mf">1.7</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">reflection</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">a</span><span class="p">))</span>
+<span class="p">[</span> <span class="o">-</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span>     <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span>   <span class="mi">1</span><span class="o">/</span><span class="mi">2</span>     <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span>    <span class="mi">0</span>     <span class="mi">0</span>     <span class="mi">1</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>The corresponding element of the similarity group:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">g</span> <span class="o">=</span> <span class="n">SimilarityGroup</span><span class="p">(</span><span class="n">QQ</span><span class="p">)(</span><span class="n">R</span><span class="p">);</span> <span class="n">g</span>
+<span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span><span class="o">*</span><span class="n">x</span> <span class="o">+</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span><span class="o">*</span><span class="n">y</span><span class="p">,</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span><span class="o">*</span><span class="n">x</span> <span class="o">-</span> <span class="mi">3</span><span class="o">/</span><span class="mi">5</span><span class="o">*</span><span class="n">y</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g</span><span class="o">.</span><span class="n">is_reflection</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g</span> <span class="o">*</span> <span class="n">g</span>
+<span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">R</span> <span class="o">*</span> <span class="n">R</span>
+<span class="p">[</span><span class="mi">1</span> <span class="mi">0</span> <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span><span class="mi">0</span> <span class="mi">1</span> <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span><span class="mi">0</span> <span class="mi">0</span> <span class="mi">1</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>The two points must differ:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">reflection</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">points</span> <span class="n">must</span> <span class="n">be</span> <span class="n">distinct</span>
+</pre></div>
+</div>
+<p>ALGORITHM:</p>
+<p>With <cite>d = q - p</cite>, the linear part is <cite>L = 2 d d^T / |d|^2 - 1</cite> and the
+translation is <cite>p - L p</cite>, which makes <cite>p</cite> and <cite>q</cite> fixed.</p>
 </dd></dl>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity.similarity_from_vectors">
-<span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity.</span></span><span class="sig-name descname"><span class="pre">similarity_from_vectors</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">u</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">matrix_space</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#similarity_from_vectors"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.similarity_from_vectors" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity.</span></span><span class="sig-name descname"><span class="pre">similarity_from_vectors</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">u</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">matrix_space</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">orientation_preserving</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity.html#similarity_from_vectors"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity.similarity_from_vectors" title="Link to this definition">#</a></dt>
 <dd><p>Return the unique similarity matrix that maps <code class="docutils literal notranslate"><span class="pre">u</span></code> to <code class="docutils literal notranslate"><span class="pre">v</span></code>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">u</span></code>, <code class="docutils literal notranslate"><span class="pre">v</span></code> – non-zero vectors of the same vector space of rank 2</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">matrix_space</span></code> – a space of 2x2 matrices or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default:
+<code class="docutils literal notranslate"><span class="pre">None</span></code>); the parent of the result, by default the matrices over the
+base ring of <code class="docutils literal notranslate"><span class="pre">u</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">orientation_preserving</span></code> – a boolean (default: <code class="docutils literal notranslate"><span class="pre">True</span></code>); whether the
+similarity preserves the orientation. If <code class="docutils literal notranslate"><span class="pre">False</span></code>, the result is the
+unique orientation-reversing similarity that maps <code class="docutils literal notranslate"><span class="pre">u</span></code> to <code class="docutils literal notranslate"><span class="pre">v</span></code>; when
+<code class="docutils literal notranslate"><span class="pre">u</span> <span class="pre">==</span> <span class="pre">v</span></code> this is the reflection in the line spanned by <code class="docutils literal notranslate"><span class="pre">u</span></code>.</p></li>
+</ul>
+<p>OUTPUT: an immutable matrix</p>
 <p>EXAMPLES:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.similarity</span><span class="w"> </span><span class="kn">import</span> <span class="n">similarity_from_vectors</span>
 
@@ -711,6 +1062,41 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <span class="kc">True</span>
 </pre></div>
 </div>
+<p>The orientation-reversing similarity that maps <code class="docutils literal notranslate"><span class="pre">u</span></code> to <code class="docutils literal notranslate"><span class="pre">v</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">V</span> <span class="o">=</span> <span class="n">VectorSpace</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">=</span> <span class="n">similarity_from_vectors</span><span class="p">(</span><span class="n">V</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">)),</span> <span class="n">V</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">False</span><span class="p">);</span> <span class="n">m</span>
+<span class="p">[</span><span class="mi">0</span> <span class="mi">1</span><span class="p">]</span>
+<span class="p">[</span><span class="mi">1</span> <span class="mi">0</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">*</span> <span class="n">V</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span> <span class="o">==</span> <span class="n">V</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="n">m</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">u</span> <span class="o">=</span> <span class="n">V</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">=</span> <span class="n">similarity_from_vectors</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">u</span><span class="p">,</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">False</span><span class="p">);</span> <span class="n">m</span>
+<span class="p">[</span> <span class="mi">1</span>  <span class="mi">0</span><span class="p">]</span>
+<span class="p">[</span> <span class="mi">0</span> <span class="o">-</span><span class="mi">1</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">*</span> <span class="n">u</span> <span class="o">==</span> <span class="n">u</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">u</span><span class="p">,</span> <span class="n">v</span> <span class="o">=</span> <span class="n">V</span><span class="p">((</span><span class="mi">5</span><span class="p">,</span> <span class="mi">0</span><span class="p">)),</span> <span class="n">V</span><span class="p">((</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">=</span> <span class="n">similarity_from_vectors</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">False</span><span class="p">);</span> <span class="n">m</span>
+<span class="p">[</span> <span class="mi">3</span><span class="o">/</span><span class="mi">5</span>  <span class="mi">4</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="p">[</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">*</span> <span class="n">u</span> <span class="o">==</span> <span class="n">v</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">u</span><span class="p">,</span> <span class="n">v</span> <span class="o">=</span> <span class="n">V</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="n">V</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">=</span> <span class="n">similarity_from_vectors</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">False</span><span class="p">);</span> <span class="n">m</span>
+<span class="p">[</span> <span class="mi">4</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="o">/</span><span class="mi">5</span> <span class="o">-</span><span class="mi">4</span><span class="o">/</span><span class="mi">5</span><span class="p">]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">m</span> <span class="o">*</span> <span class="n">u</span> <span class="o">==</span> <span class="n">v</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">det</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>ALGORITHM:</p>
+<p>The orientation-preserving similarity is <cite>[c, -s; s, c]</cite>; composing it
+with the conjugation <cite>(x, y) mapsto (x, -y)</cite> gives the
+orientation-reversing one, <cite>[c, s; s, -c]</cite> with <cite>c = (u_0 v_0 - u_1
+v_1) / |u|^2</cite> and <cite>s = (u_1 v_0 + u_0 v_1) / |u|^2</cite>, over the same ring.</p>
 </dd></dl>
 
 </section>
@@ -727,12 +1113,12 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="pyflatsurf_conversion.html"
+       href="signature.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></p>
+        <p class="prev-next-title"><code class="docutils literal notranslate"><span class="pre">signature</span></code></p>
       </div>
     </a>
     <a class="right-next"
@@ -763,22 +1149,32 @@ and (ax+by+s,bx-ay+t) if sign=-1</p>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity"><code class="docutils literal notranslate"><span class="pre">Similarity</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.derivative"><code class="docutils literal notranslate"><span class="pre">Similarity.derivative()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.det"><code class="docutils literal notranslate"><span class="pre">Similarity.det()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_glide_reflection"><code class="docutils literal notranslate"><span class="pre">Similarity.is_glide_reflection()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_half_translation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_half_translation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_isometry"><code class="docutils literal notranslate"><span class="pre">Similarity.is_isometry()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_orientable"><code class="docutils literal notranslate"><span class="pre">Similarity.is_orientable()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_reflection"><code class="docutils literal notranslate"><span class="pre">Similarity.is_reflection()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_rotation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_rotation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.is_translation"><code class="docutils literal notranslate"><span class="pre">Similarity.is_translation()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.matrix"><code class="docutils literal notranslate"><span class="pre">Similarity.matrix()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.Similarity.sign"><code class="docutils literal notranslate"><span class="pre">Similarity.sign()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityAction"><code class="docutils literal notranslate"><span class="pre">SimilarityAction</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityAction.codomain"><code class="docutils literal notranslate"><span class="pre">SimilarityAction.codomain()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.Element"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.Element</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.base_ring"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.base_ring()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.change_ring"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.change_ring()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.is_abelian"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.is_abelian()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.one"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.one()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilarityGroup.subgroup"><code class="docutils literal notranslate"><span class="pre">SimilarityGroup.subgroup()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.SimilaritySubgroup"><code class="docutils literal notranslate"><span class="pre">SimilaritySubgroup</span></code></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.reflection"><code class="docutils literal notranslate"><span class="pre">reflection()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity.similarity_from_vectors"><code class="docutils literal notranslate"><span class="pre">similarity_from_vectors()</span></code></a></li>
 </ul>
   </nav></div>

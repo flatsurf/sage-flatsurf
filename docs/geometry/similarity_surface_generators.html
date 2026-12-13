@@ -208,6 +208,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -223,12 +225,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -245,8 +249,14 @@
 <li class="toctree-l2"><a class="reference internal" href="finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -258,10 +268,12 @@
 <li class="toctree-l2"><a class="reference internal" href="polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -271,12 +283,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -463,6 +477,10 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators"><code class="docutils literal notranslate"><span class="pre">CrystallographicGroupGenerators</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators.triangle"><code class="docutils literal notranslate"><span class="pre">CrystallographicGroupGenerators.triangle()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.basic_dilation_torus"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators.basic_dilation_torus()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.genus_two_square"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators.genus_two_square()</span></code></a></li>
@@ -486,6 +504,7 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.billiard"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.billiard()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.example"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.example()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.pillowcase()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.polygon_double"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.polygon_double()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.right_angle_triangle"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.right_angle_triangle()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.self_glued_polygon"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.self_glued_polygon()</span></code></a></li>
@@ -539,6 +558,120 @@ document.write(`
 <span id="similarity-surface-generators"></span><h1><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code><a class="headerlink" href="#module-flatsurf.geometry.similarity_surface_generators" title="Link to this heading">#</a></h1>
 <p>Initialize self.  See help(type(self)) for accurate signature.</p>
 <dl class="py class">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity_surface_generators.</span></span><span class="sig-name descname"><span class="pre">CrystallographicGroupGenerators</span></span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity_surface_generators.html#CrystallographicGroupGenerators"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators" title="Link to this definition">#</a></dt>
+<dd><p>Constructors of crystallographic groups, as subgroups of the similarities
+of the Euclidean plane.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">crystallographic_groups</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">crystallographic_groups</span>
+<span class="n">crystallographic</span> <span class="n">groups</span>
+</pre></div>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators.triangle">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">triangle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">m2</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">m3</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">orientation_preserving</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity_surface_generators.html#CrystallographicGroupGenerators.triangle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators.triangle" title="Link to this definition">#</a></dt>
+<dd><p>Return the Euclidean triangle group with periods <code class="docutils literal notranslate"><span class="pre">m1</span></code>, <code class="docutils literal notranslate"><span class="pre">m2</span></code> and
+<code class="docutils literal notranslate"><span class="pre">m3</span></code>.</p>
+<p>These are the wallpaper groups <cite>p4</cite> for <cite>(2, 4, 4)</cite>, <cite>p3</cite> for <cite>(3, 3,
+3)</cite> and <cite>p6</cite> for <cite>(2, 3, 6)</cite>; with <code class="docutils literal notranslate"><span class="pre">orientation_preserving=False</span></code>,
+the groups <cite>p4m</cite>, <cite>p3m1</cite> and <cite>p6m</cite> generated by the reflections in the
+sides of the triangle.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">m1</span></code>, <code class="docutils literal notranslate"><span class="pre">m2</span></code>, <code class="docutils literal notranslate"><span class="pre">m3</span></code> – integers at least 2, with <cite>1/m_1 + 1/m_2
++ 1/m_3 = 1</cite></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact field or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>);
+with <code class="docutils literal notranslate"><span class="pre">None</span></code>, the field of the triangle below; otherwise an exact
+field into which that field converts along the embeddings in the
+reals, such as <code class="docutils literal notranslate"><span class="pre">AA</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">orientation_preserving</span></code> – a boolean (default: <code class="docutils literal notranslate"><span class="pre">True</span></code>); with
+<code class="docutils literal notranslate"><span class="pre">False</span></code>, the group generated by the three reflections instead of
+the rotations <cite>g_1, g_2, g_3</cite> of orders <cite>m_1, m_2, m_3</cite> about the
+vertices of the triangle</p></li>
+</ul>
+<p>OUTPUT:</p>
+<p>A <a class="reference internal" href="similarity.html#flatsurf.geometry.similarity.SimilaritySubgroup" title="flatsurf.geometry.similarity.SimilaritySubgroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilaritySubgroup</span></code></a> of the
+<a class="reference internal" href="similarity.html#flatsurf.geometry.similarity.SimilarityGroup" title="flatsurf.geometry.similarity.SimilarityGroup"><code class="xref py py-class docutils literal notranslate"><span class="pre">SimilarityGroup</span></code></a> over the field
+of the triangle with angles <cite>pi/m_1, pi/m_3, pi/m_2</cite>,
+that is <cite>QQ</cite> for <cite>(2, 4, 4)</cite> and <cite>QQ(sqrt{3})</cite> otherwise. The
+vertex of period <cite>m_1</cite> is at the origin and its edge to the vertex of
+period <cite>m_3</cite> on the positive <cite>x</cite>-axis.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">crystallographic_groups</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">((</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="o">-</span><span class="n">x</span><span class="p">,</span> <span class="o">-</span><span class="n">y</span><span class="p">),</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="o">-</span><span class="n">y</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">|-&gt;</span> <span class="p">(</span><span class="o">-</span><span class="n">y</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g1</span><span class="p">,</span> <span class="n">g2</span><span class="p">,</span> <span class="n">g3</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g2</span><span class="o">^</span><span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g3</span><span class="o">^</span><span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span> <span class="o">*</span> <span class="n">g2</span> <span class="o">*</span> <span class="n">g3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Rational</span> <span class="n">Field</span>
+</pre></div>
+</div>
+<p>The triangle groups <cite>(2, 3, 6)</cite> and <cite>(3, 3, 3)</cite> are defined over
+<cite>QQ(sqrt{3})</cite>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span><span class="o">.</span><span class="n">polynomial</span><span class="p">()</span>
+<span class="n">x</span><span class="o">^</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">3</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g1</span><span class="p">,</span> <span class="n">g2</span><span class="p">,</span> <span class="n">g3</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span><span class="o">^</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g2</span><span class="o">^</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g3</span><span class="o">^</span><span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span> <span class="o">*</span> <span class="n">g2</span> <span class="o">*</span> <span class="n">g3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">g1</span><span class="p">,</span> <span class="n">g2</span><span class="p">,</span> <span class="n">g3</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span><span class="o">^</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g2</span><span class="o">^</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">(),</span> <span class="p">(</span><span class="n">g3</span><span class="o">^</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="p">(</span><span class="n">g1</span> <span class="o">*</span> <span class="n">g2</span> <span class="o">*</span> <span class="n">g3</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>The group can be converted into <code class="docutils literal notranslate"><span class="pre">AA</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">G</span> <span class="o">=</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">AA</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">G</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+<p>With <code class="docutils literal notranslate"><span class="pre">orientation_preserving=False</span></code>, the group generated by the
+reflections in the sides of the triangle:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">W</span> <span class="o">=</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">W</span><span class="o">.</span><span class="n">ngens</span><span class="p">()</span>
+<span class="mi">3</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">W</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span>
+<span class="kc">False</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">W</span><span class="o">.</span><span class="n">orientation_preserving_subgroup</span><span class="p">()</span><span class="o">.</span><span class="n">ngens</span><span class="p">()</span>
+<span class="mi">2</span>
+</pre></div>
+</div>
+<p>The periods are integers at least 2, and the group is euclidean:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">period</span> <span class="mi">1</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">an</span> <span class="n">integer</span> <span class="n">at</span> <span class="n">least</span> <span class="mi">2</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">triangle</span> <span class="n">group</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span> <span class="ow">is</span> <span class="n">hyperbolic</span><span class="p">,</span> <span class="ow">not</span> <span class="n">euclidean</span><span class="p">:</span> <span class="mi">1</span><span class="o">/</span><span class="n">m1</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="n">m2</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="n">m3</span> <span class="n">must</span> <span class="n">be</span> <span class="n">equal</span> <span class="n">to</span> <span class="mi">1</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">crystallographic_groups</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">triangle</span> <span class="n">group</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span> <span class="ow">is</span> <span class="n">spherical</span><span class="p">,</span> <span class="ow">not</span> <span class="n">euclidean</span><span class="p">:</span> <span class="mi">1</span><span class="o">/</span><span class="n">m1</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="n">m2</span> <span class="o">+</span> <span class="mi">1</span><span class="o">/</span><span class="n">m3</span> <span class="n">must</span> <span class="n">be</span> <span class="n">equal</span> <span class="n">to</span> <span class="mi">1</span>
+</pre></div>
+</div>
+<p>ALGORITHM:</p>
+<p>Let <cite>r_0, r_1, r_2</cite> be the reflections in the sides of the triangle,
+the side <cite>i</cite> going from the vertex <cite>i</cite> to the vertex <cite>i + 1</cite>. The
+generators are the words <cite>r_2 r_0, r_1 r_2, r_2 r_1 r_0 r_2</cite>, the
+rotations about its vertices by twice its angles; with
+<code class="docutils literal notranslate"><span class="pre">orientation_preserving=False</span></code>, the generators are <cite>r_0, r_1, r_2</cite>.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.similarity_surface_generators.</span></span><span class="sig-name descname"><span class="pre">DilationSurfaceGenerators</span></span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity_surface_generators.html#DilationSurfaceGenerators"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators" title="Link to this definition">#</a></dt>
 <dd><dl class="py method">
@@ -576,9 +709,7 @@ translation:</p>
 <dd><p>A genus two dilation surface is returned.</p>
 <p>The unit square is made into an octagon by marking a point on
 each of its edges. Then opposite sides of this octagon are
-glued together by translation. (Since we currently require strictly
-convex polygons, we subdivide the square into a hexagon and two
-triangles as depicted below.) The parameters <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">c</span></code>, and
+glued together by dilations. The parameters <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">c</span></code>, and
 <code class="docutils literal notranslate"><span class="pre">d</span></code> should be real numbers strictly between zero and one. These
 represent the lengths of an edge of the resulting octagon, as below:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>        <span class="n">c</span>
@@ -599,11 +730,17 @@ Dilations used to glue edges will be by factors <cite>c/a</cite>, <cite>d/b</cit
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">dilation_surfaces</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ds</span> <span class="o">=</span> <span class="n">dilation_surfaces</span><span class="o">.</span><span class="n">genus_two_square</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">5</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ds</span>
-<span class="n">Genus</span> <span class="mi">2</span> <span class="n">Positive</span> <span class="n">Dilation</span> <span class="n">Surface</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">right</span> <span class="n">triangles</span> <span class="ow">and</span> <span class="n">a</span> <span class="n">hexagon</span>
+<span class="n">Genus</span> <span class="mi">2</span> <span class="n">Positive</span> <span class="n">Dilation</span> <span class="n">Surface</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
 <span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">DilationSurfaces</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">ds</span> <span class="ow">in</span> <span class="n">DilationSurfaces</span><span class="p">()</span><span class="o">.</span><span class="n">Positive</span><span class="p">()</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">ds</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">ds</span> <span class="o">=</span> <span class="n">dilation_surfaces</span><span class="o">.</span><span class="n">genus_two_square</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="n">AA</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(),</span> <span class="mi">1</span><span class="o">/</span><span class="n">AA</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(),</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">ds</span>
+<span class="n">Genus</span> <span class="mi">2</span> <span class="n">Positive</span> <span class="n">Dilation</span> <span class="n">Surface</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">a</span> <span class="n">square</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">ds</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -759,8 +896,8 @@ to assume that all the angles of <code class="docutils literal notranslate"><spa
 <span class="ne">UserWarning</span><span class="p">:</span> <span class="n">the</span> <span class="n">rational</span> <span class="n">keyword</span> <span class="n">argument</span> <span class="n">of</span> <span class="n">billiard</span><span class="p">()</span> <span class="n">has</span> <span class="n">been</span> <span class="n">deprecated</span> <span class="ow">and</span> <span class="n">will</span> <span class="n">be</span> <span class="n">removed</span> <span class="ow">in</span> <span class="n">a</span> <span class="n">future</span> <span class="n">version</span> <span class="n">of</span> <span class="n">sage</span><span class="o">-</span><span class="n">flatsurf</span><span class="p">;</span> <span class="n">rationality</span> <span class="n">checking</span> <span class="ow">is</span> <span class="n">now</span> <span class="n">faster</span> <span class="n">so</span> <span class="n">this</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">needed</span> <span class="n">anymore</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">Q</span>
 <span class="n">Genus</span> <span class="mi">0</span> <span class="n">Rational</span> <span class="n">Cone</span> <span class="n">Surface</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">isosceles</span> <span class="n">triangles</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConeSurfaces</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">Q</span> <span class="ow">in</span> <span class="n">ConeSurfaces</span><span class="p">()</span><span class="o">.</span><span class="n">Rational</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">FlatConeSurfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">Q</span> <span class="ow">in</span> <span class="n">FlatConeSurfaces</span><span class="p">()</span><span class="o">.</span><span class="n">Rational</span><span class="p">()</span>
 <span class="kc">True</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">M</span> <span class="o">=</span> <span class="n">Q</span><span class="o">.</span><span class="n">minimal_cover</span><span class="p">(</span><span class="n">cover_type</span><span class="o">=</span><span class="s2">&quot;translation&quot;</span><span class="p">)</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">M</span>
@@ -805,11 +942,14 @@ to assume that all the angles of <code class="docutils literal notranslate"><spa
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">billiard</span><span class="p">(</span><span class="n">P</span><span class="p">);</span> <span class="n">S</span> <span class="c1"># optional: pyexactreal</span>
 <span class="n">Genus</span> <span class="mi">0</span> <span class="n">Rational</span> <span class="n">Cone</span> <span class="n">Surface</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">isosceles</span> <span class="n">triangles</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">S</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span> <span class="c1"># long time (6s), optional: pyexactreal</span>
-<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConeSurfaces</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="ow">in</span> <span class="n">ConeSurfaces</span><span class="p">()</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">FlatConeSurfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="ow">in</span> <span class="n">FlatConeSurfaces</span><span class="p">()</span>
 <span class="kc">True</span>
 </pre></div>
 </div>
+<p>SEEALSO:</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pillowcase()</span></code></a>, which reflects <code class="docutils literal notranslate"><span class="pre">P</span></code> in the line of one of its
+edges and can leave edges unglued</p>
 </dd></dl>
 
 <dl class="py method">
@@ -826,11 +966,132 @@ to assume that all the angles of <code class="docutils literal notranslate"><spa
 </dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">pillowcase</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">glued_edges</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mirror_edge</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity_surface_generators.html#SimilaritySurfaceGenerators.pillowcase"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase" title="Link to this definition">#</a></dt>
+<dd><p>Return the surface built from the polygon <code class="docutils literal notranslate"><span class="pre">P</span></code> and its mirror image,
+glued along <code class="docutils literal notranslate"><span class="pre">glued_edges</span></code>.</p>
+<p>The polygon <code class="docutils literal notranslate"><span class="pre">P</span></code> has label 0 and its reflection <cite>Q</cite> in the line of
+the edge <cite>m</cite> = <code class="docutils literal notranslate"><span class="pre">mirror_edge</span></code> has label 1. With <cite>n</cite> the number of
+vertices of <code class="docutils literal notranslate"><span class="pre">P</span></code>, the vertex <cite>j</cite> of <cite>Q</cite> is the reflection of the
+vertex <cite>2m + 1 - j bmod n</cite> of <code class="docutils literal notranslate"><span class="pre">P</span></code>, so that the edge <cite>j</cite> of <cite>Q</cite> is
+the reflection of the edge <cite>2m - j bmod n</cite> of <code class="docutils literal notranslate"><span class="pre">P</span></code>. The polygon
+<cite>Q</cite> is the image of <code class="docutils literal notranslate"><span class="pre">P</span></code> under the reflection, as given by
+<a class="reference internal" href="categories/polygons.html#flatsurf.geometry.categories.polygons.Polygons.ParentMethods.apply_transformation" title="flatsurf.geometry.categories.polygons.Polygons.ParentMethods.apply_transformation"><code class="xref py py-meth docutils literal notranslate"><span class="pre">apply_transformation()</span></code></a>,
+with its vertex 0 moved to the reflection of the vertex <cite>2m + 1 bmod
+n</cite>, so that the edge <cite>m</cite> of <cite>Q</cite> is the edge <cite>m</cite> of <code class="docutils literal notranslate"><span class="pre">P</span></code>. The edge <cite>e</cite>
+of <code class="docutils literal notranslate"><span class="pre">P</span></code> is glued to the edge <cite>2m - e bmod n</cite> of <cite>Q</cite> for every <cite>e</cite>
+in <code class="docutils literal notranslate"><span class="pre">glued_edges</span></code>, by the reflection in the line of <cite>e</cite> followed by
+the reflection in the line of <cite>m</cite>; the edge <cite>m</cite> of <code class="docutils literal notranslate"><span class="pre">P</span></code> is glued to
+the edge <cite>m</cite> of <cite>Q</cite>, which is the same segment of the plane, by the
+identity. The other edges of <code class="docutils literal notranslate"><span class="pre">P</span></code> and of <cite>Q</cite> form the boundary of
+the surface.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">P</span></code> – a Euclidean polygon, convex or not</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">glued_edges</span></code> – an iterable of edges of <code class="docutils literal notranslate"><span class="pre">P</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code>
+(default: <code class="docutils literal notranslate"><span class="pre">None</span></code>) for all the edges of <code class="docutils literal notranslate"><span class="pre">P</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">mirror_edge</span></code> – an edge in <code class="docutils literal notranslate"><span class="pre">glued_edges</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default:
+<code class="docutils literal notranslate"><span class="pre">None</span></code>) for the first of <code class="docutils literal notranslate"><span class="pre">glued_edges</span></code>, the edge <cite>0</cite> when
+<code class="docutils literal notranslate"><span class="pre">glued_edges</span></code> is <code class="docutils literal notranslate"><span class="pre">None</span></code></p></li>
+</ul>
+<p>OUTPUT:</p>
+<p>An immutable surface over the base ring of <code class="docutils literal notranslate"><span class="pre">P</span></code>: a reflection in a
+line through two points has rational coefficients in their
+coordinates.</p>
+<p>EXAMPLES:</p>
+<p>A triangle reflected in its edge 0, of slope <cite>sqrt{2}</cite>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: from flatsurf import Polygon, similarity_surfaces
+sage: K.&lt;a&gt; = NumberField(x^2 - 2, embedding=1.4)
+sage: P = Polygon(vertices=[(0, 0), (1, a), (-1, 1)])
+sage: S = similarity_surfaces.pillowcase(P)
+sage: S
+Genus 0 Cone Surface built from 2 triangles
+sage: S.base_ring()
+Number Field in a with defining polynomial x^2 - 2 with a = 1.414213562373095?
+sage: S.polygon(1)
+Polygon(vertices=[(1, a), (0, 0), (2/3*a + 1/3, -2/3*a + 1/3)])
+sage: S.edge_transformation(0, 0).is_one()
+True
+sage: TestSuite(S).run()
+</pre></div>
+</div>
+<p>A square glued along two of its edges has a boundary:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">glued_edges</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
+<span class="n">Half</span><span class="o">-</span><span class="n">Translation</span> <span class="n">Surface</span> <span class="k">with</span> <span class="n">boundary</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">squares</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">boundary_components</span><span class="p">()</span>
+<span class="p">[((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">))]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">S</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>A non-convex polygon is not triangulated:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">P</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
+<span class="n">Half</span><span class="o">-</span><span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">Q_0</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="o">^</span><span class="mi">5</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">non</span><span class="o">-</span><span class="n">convex</span> <span class="n">hexagons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">TestSuite</span><span class="p">(</span><span class="n">S</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>The mirror edge must be glued, and the glued edges distinct edges of
+<code class="docutils literal notranslate"><span class="pre">P</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">glued_edges</span><span class="o">=</span><span class="p">[])</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">glued_edges</span> <span class="n">must</span> <span class="ow">not</span> <span class="n">be</span> <span class="n">empty</span><span class="p">,</span> <span class="n">the</span> <span class="n">two</span> <span class="n">polygons</span> <span class="n">would</span> <span class="n">be</span> <span class="n">disjoint</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">glued_edges</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="n">mirror_edge</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">mirror_edge</span> <span class="mi">2</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">one</span> <span class="n">of</span> <span class="n">the</span> <span class="n">glued</span> <span class="n">edges</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">glued_edges</span><span class="o">=</span><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">edge</span> <span class="mi">1</span> <span class="ow">is</span> <span class="n">repeated</span> <span class="ow">in</span> <span class="n">glued_edges</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(),</span> <span class="n">glued_edges</span><span class="o">=</span><span class="p">[</span><span class="mi">4</span><span class="p">])</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="mi">4</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">an</span> <span class="n">edge</span> <span class="n">of</span> <span class="n">a</span> <span class="n">polygon</span> <span class="k">with</span> <span class="mi">4</span> <span class="n">vertices</span>
+</pre></div>
+</div>
+<p>A hyperbolic polygon is refused, see
+<a class="reference internal" href="hyperbolic_surface_generators.html#flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.pillowcase" title="flatsurf.geometry.hyperbolic_surface_generators.HyperbolicSurfaceGenerators.pillowcase"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pillowcase()</span></code></a>
+instead:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPlane</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">HyperbolicPlane</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">P</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">TypeError</span><span class="p">:</span> <span class="n">P</span> <span class="n">must</span> <span class="n">be</span> <span class="n">a</span> <span class="n">Euclidean</span> <span class="n">polygon</span>
+</pre></div>
+</div>
+<p>SEEALSO:</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.billiard" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.billiard"><code class="xref py py-meth docutils literal notranslate"><span class="pre">billiard()</span></code></a>, which triangulates a non-convex polygon</p>
+</dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.polygon_double">
 <em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">polygon_double</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">P</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/similarity_surface_generators.html#SimilaritySurfaceGenerators.polygon_double"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.polygon_double" title="Link to this definition">#</a></dt>
-<dd><p>Return the ConeSurface associated to the billiard in the polygon <code class="docutils literal notranslate"><span class="pre">P</span></code>.
-Differs from billiard(P) only in the graphical display. Here, we display
-the polygons separately.</p>
+<dd><p>Return the surface built from the polygon <code class="docutils literal notranslate"><span class="pre">P</span></code> and its mirror image
+in a horizontal line, with the edge <cite>e</cite> of <code class="docutils literal notranslate"><span class="pre">P</span></code> glued to the edge <cite>n -
+1 - e</cite> of the mirror image.</p>
+<p>This method is deprecated, use <a class="reference internal" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pillowcase()</span></code></a> instead, which
+reflects <code class="docutils literal notranslate"><span class="pre">P</span></code> in the line of one of its edges; for an even number of
+vertices, <a class="reference internal" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pillowcase()</span></code></a> also numbers the vertices of the mirror
+image differently.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span><span class="p">,</span> <span class="n">similarity_surfaces</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">polygon_double</span><span class="p">(</span><span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">())</span>
+<span class="n">doctest</span><span class="p">:</span><span class="n">warning</span>
+<span class="o">...</span>
+<span class="ne">UserWarning</span><span class="p">:</span> <span class="n">polygon_double</span><span class="p">()</span> <span class="n">has</span> <span class="n">been</span> <span class="n">deprecated</span> <span class="ow">and</span> <span class="n">will</span> <span class="n">be</span> <span class="n">removed</span> <span class="ow">in</span> <span class="n">a</span> <span class="n">future</span> <span class="n">version</span> <span class="n">of</span> <span class="n">sage</span><span class="o">-</span><span class="n">flatsurf</span><span class="p">;</span> <span class="n">use</span> <span class="n">pillowcase</span><span class="p">()</span> <span class="n">instead</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span>
+<span class="n">Half</span><span class="o">-</span><span class="n">Translation</span> <span class="n">Surface</span> <span class="ow">in</span> <span class="n">Q_0</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="o">^</span><span class="mi">4</span><span class="p">)</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="mi">2</span> <span class="n">squares</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>SEEALSO:</p>
+<p><a class="reference internal" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase" title="flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pillowcase()</span></code></a></p>
 </dd></dl>
 
 <dl class="py method">
@@ -1582,6 +1843,10 @@ sage: AA(K_sage.gen())                                     # optional - flipper
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators"><code class="docutils literal notranslate"><span class="pre">CrystallographicGroupGenerators</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.CrystallographicGroupGenerators.triangle"><code class="docutils literal notranslate"><span class="pre">CrystallographicGroupGenerators.triangle()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.basic_dilation_torus"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators.basic_dilation_torus()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.DilationSurfaceGenerators.genus_two_square"><code class="docutils literal notranslate"><span class="pre">DilationSurfaceGenerators.genus_two_square()</span></code></a></li>
@@ -1605,6 +1870,7 @@ sage: AA(K_sage.gen())                                     # optional - flipper
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.billiard"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.billiard()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.example"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.example()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.pillowcase"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.pillowcase()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.polygon_double"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.polygon_double()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.right_angle_triangle"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.right_angle_triangle()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.similarity_surface_generators.SimilaritySurfaceGenerators.self_glued_polygon"><code class="docutils literal notranslate"><span class="pre">SimilaritySurfaceGenerators.self_glued_polygon()</span></code></a></li>

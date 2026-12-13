@@ -1,0 +1,1182 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flatsurf.geometry.subgroup &#8212; sage-flatsurf 0.8.0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter_execute.css?v=1d0c7212" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../_static/documentation_options.js?v=d6acfc83"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../_static/thebelab-helper.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/flatsurf/geometry/subgroup';</script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.svg" class="logo__image only-light" alt="sage-flatsurf 0.8.0 documentation - Home"/>
+    <script>document.write(`<img src="../../../_static/logo.svg" class="logo__image only-dark" alt="sage-flatsurf 0.8.0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://flatsurf.github.io" title="flatsurf" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="https://flatsurf.github.io/assets/logo.svg" class="icon-link-image" alt="flatsurf"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/flatsurf/sage-flatsurf" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://sagemath.zulipchat.com/#narrow/channel/271193-flatsurf" title="Zulip" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-regular fa-comments fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Zulip</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../install.html">Installing sage-flatsurf</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../developer.html">The Developer’s Guide for sage-flatsurf</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/tour.html">A Tour of the flatsurf Suite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/graphics_configuration.html">Graphics Configuration</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/rel_deformations.html">Relative Period Deformations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/saddle_connections.html">Working with Saddle Connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/apisa_wright.html">Exploring Orbit Closures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/siegel_veech.html">Siegel-Veech Constants</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/straight_line_flow.html">Straight-Line Flow</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/warwick-2017.html">Notes from the Warwick EPSRC Symposium on “Computation in geometric topology”</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/boshernitzan_conjecture.html">Boshernitzan’s Conjectures</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../cache.html">The flatsurf.cache Module</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../features.html">The flatsurf.features Module</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/chamanara.html"><code class="docutils literal notranslate"><span class="pre">chamanara</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/circle.html"><code class="docutils literal notranslate"><span class="pre">circle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/cohomology.html"><code class="docutils literal notranslate"><span class="pre">cohomology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/euclidean.html"><code class="docutils literal notranslate"><span class="pre">euclidean</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mappings.html"><code class="docutils literal notranslate"><span class="pre">mappings</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mega_wollmilchsau.html"><code class="docutils literal notranslate"><span class="pre">mega_wollmilchsau</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/minimal_cover.html"><code class="docutils literal notranslate"><span class="pre">minimal_cover</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/origami.html"><code class="docutils literal notranslate"><span class="pre">origami</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/tangent_bundle.html"><code class="docutils literal notranslate"><span class="pre">tangent_bundle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/thurston_veech.html"><code class="docutils literal notranslate"><span class="pre">thurston_veech</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/veech_group.html"><code class="docutils literal notranslate"><span class="pre">veech_group</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/pyflatsurf.html">The flatsurf.geometry.pyflatsurf Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/conversion.html"><code class="docutils literal notranslate"><span class="pre">conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../graphical.html">The flatsurf.graphical Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface_point.html"><code class="docutils literal notranslate"><span class="pre">surface_point</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for flatsurf.geometry.subgroup</h1><div class="highlight"><pre>
+<span></span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">Finitely generated subgroups of the groups of transformations of the plane.</span>
+
+<span class="sd">A :class:`FinitelyGeneratedSubgroup` is the subgroup of a group of similarities</span>
+<span class="sd">of the Euclidean plane (:class:`~flatsurf.geometry.similarity.SimilarityGroup`)</span>
+<span class="sd">or of a group of isometries of the hyperbolic plane</span>
+<span class="sd">(:class:`~flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup`)</span>
+<span class="sd">generated by finitely many elements. Such a group has no decision procedure</span>
+<span class="sd">for membership, but the orientation of its elements is a character, so</span>
+<span class="sd">whether it preserves the orientation, and its subgroup of index 2 of</span>
+<span class="sd">orientation preserving elements, are computed from the generators.</span>
+
+<span class="sd">EXAMPLES:</span>
+
+<span class="sd">In the group of similarities of the plane, the quarter turn and the reflection</span>
+<span class="sd">in the `x`-axis generate a subgroup with reversing elements, whose subgroup of</span>
+<span class="sd">orientation preserving elements is generated by the quarter turn, since its</span>
+<span class="sd">conjugate by the reflection is its inverse::</span>
+
+<span class="sd">    sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">    sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">    sage: rot = F(matrix(QQ, 2, [0, -1, 1, 0]))</span>
+<span class="sd">    sage: r = F(matrix(QQ, 2, [1, 0, 0, -1]))</span>
+<span class="sd">    sage: B = F.subgroup([rot, r])</span>
+<span class="sd">    sage: B.is_orientable()</span>
+<span class="sd">    False</span>
+<span class="sd">    sage: B.orientation_preserving_subgroup().gens()</span>
+<span class="sd">    ((x, y) |-&gt; (-y, x),)</span>
+
+<span class="sd">In the group of isometries of the hyperbolic plane::</span>
+
+<span class="sd">    sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">    sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">    sage: m = G(diagonal_matrix([1, -1, 1]))</span>
+<span class="sd">    sage: G.subgroup([m]).orientation_preserving_subgroup().gens()</span>
+<span class="sd">    ()</span>
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="c1"># ****************************************************************************</span>
+<span class="c1">#  This file is part of sage-flatsurf.</span>
+<span class="c1">#</span>
+<span class="c1">#        Copyright (C) 2026 Vincent Delecroix</span>
+<span class="c1">#                      2023-2023 Julian Rüth</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is free software: you can redistribute it and/or modify</span>
+<span class="c1">#  it under the terms of the GNU General Public License as published by</span>
+<span class="c1">#  the Free Software Foundation, either version 2 of the License, or</span>
+<span class="c1">#  (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is distributed in the hope that it will be useful,</span>
+<span class="c1">#  but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1">#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1">#  GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1">#  You should have received a copy of the GNU General Public License</span>
+<span class="c1">#  along with sage-flatsurf. If not, see &lt;https://www.gnu.org/licenses/&gt;.</span>
+<span class="c1"># ****************************************************************************</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.structure.parent</span><span class="w"> </span><span class="kn">import</span> <span class="n">Parent</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.structure.unique_representation</span><span class="w"> </span><span class="kn">import</span> <span class="n">UniqueRepresentation</span>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">FinitelyGeneratedSubgroup</span><span class="p">(</span><span class="n">UniqueRepresentation</span><span class="p">,</span> <span class="n">Parent</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    The subgroup of a group of transformations of the plane generated by</span>
+<span class="sd">    finitely many of its elements.</span>
+
+<span class="sd">    Membership is not decided: it is the word problem of the subgroup, which</span>
+<span class="sd">    is a Fuchsian group when the subgroup is a discrete group of hyperbolic</span>
+<span class="sd">    isometries. The elements of the subgroup are those of the ambient group,</span>
+<span class="sd">    which is their parent.</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``ambient`` -- a group of similarities or of hyperbolic isometries,</span>
+<span class="sd">      with the methods ``subgroup()`` and ``change_ring()``</span>
+
+<span class="sd">    - ``gens`` -- a list or tuple of elements, converted into ``ambient``</span>
+
+<span class="sd">    EXAMPLES:</span>
+
+<span class="sd">    The subgroup of the similarities of the plane generated by the quarter</span>
+<span class="sd">    turn and the translation by 1 in the `x` direction::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">        sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">        sage: rot = F(matrix(QQ, 2, [0, -1, 1, 0]))</span>
+<span class="sd">        sage: tr = F(1, 0, 1, 0)</span>
+<span class="sd">        sage: A = F.subgroup([rot, tr])</span>
+<span class="sd">        sage: A</span>
+<span class="sd">        Subgroup with 2 generators of Similarity group over Rational Field</span>
+<span class="sd">        sage: A.gens()</span>
+<span class="sd">        ((x, y) |-&gt; (-y, x), (x, y) |-&gt; (x + 1, y))</span>
+<span class="sd">        sage: A.is_orientable()</span>
+<span class="sd">        True</span>
+
+<span class="sd">    The subgroup generated by the rotation of</span>
+<span class="sd">    :meth:`~flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometryGroup.some_elements`</span>
+<span class="sd">    about the origin and the product of the reflections in the line `y = 0`</span>
+<span class="sd">    and in the line through `(1/2, 0)` and `(0, 1/2)`, which fixes `(1/2,</span>
+<span class="sd">    0)`::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup, _form_reflection</span>
+<span class="sd">        sage: G3 = HyperbolicIsometryGroup(QQ, form=[1, 2, -3])</span>
+<span class="sd">        sage: Q = G3.quadratic_form()</span>
+<span class="sd">        sage: r = G3.some_elements()[2]</span>
+<span class="sd">        sage: n = Q.inverse() * vector(QQ, (1/2, 0, 1)).cross_product(vector(QQ, (0, 1/2, 1)))</span>
+<span class="sd">        sage: s = G3(_form_reflection(vector(QQ, (0, 1, 0)), Q) * _form_reflection(n, Q))</span>
+<span class="sd">        sage: G = G3.subgroup([r, s])</span>
+<span class="sd">        sage: G</span>
+<span class="sd">        Subgroup with 2 generators of Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">        sage: G.gens()</span>
+<span class="sd">        ([-1/3  4/3    0]</span>
+<span class="sd">         [-2/3 -1/3    0]</span>
+<span class="sd">         [   0    0    1],</span>
+<span class="sd">         [ -7/17 -24/17  12/17]</span>
+<span class="sd">         [ 12/17  -5/17  -6/17]</span>
+<span class="sd">         [ -4/17  -4/17  19/17])</span>
+<span class="sd">        sage: G.ngens()</span>
+<span class="sd">        2</span>
+<span class="sd">        sage: [g.trace() for g in G.gens()]</span>
+<span class="sd">        [1/3, 7/17]</span>
+<span class="sd">        sage: (r * s).trace(), (r * ~s).trace()</span>
+<span class="sd">        (55/17, -9/17)</span>
+<span class="sd">        sage: G.ambient() is G3</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: G.matrix_group()</span>
+<span class="sd">        Matrix group over Rational Field with 2 generators (</span>
+<span class="sd">        [-1/3  4/3    0]  [ -7/17 -24/17  12/17]</span>
+<span class="sd">        [-2/3 -1/3    0]  [ 12/17  -5/17  -6/17]</span>
+<span class="sd">        [   0    0    1], [ -4/17  -4/17  19/17]</span>
+<span class="sd">        )</span>
+
+<span class="sd">    The trivial subgroup::</span>
+
+<span class="sd">        sage: T = G3.subgroup([])</span>
+<span class="sd">        sage: T</span>
+<span class="sd">        Subgroup with 0 generators of Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">        sage: T.gens()</span>
+<span class="sd">        ()</span>
+<span class="sd">        sage: F.subgroup([]).gens()</span>
+<span class="sd">        ()</span>
+
+<span class="sd">    Membership is not decided::</span>
+
+<span class="sd">        sage: r in G</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        NotImplementedError: membership in a finitely generated subgroup is not decided</span>
+<span class="sd">        sage: G(r)</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        NotImplementedError: membership in a finitely generated subgroup is not decided</span>
+<span class="sd">        sage: rot in A</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        NotImplementedError: membership in a finitely generated subgroup is not decided</span>
+
+<span class="sd">    TESTS:</span>
+
+<span class="sd">    The subgroup is determined by the ambient group and the generators, in</span>
+<span class="sd">    their order::</span>
+
+<span class="sd">        sage: G3.subgroup([r, s]) is G</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: G3.subgroup([s, r]) is G</span>
+<span class="sd">        False</span>
+<span class="sd">        sage: loads(dumps(G)) is G</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: F.subgroup([rot, tr]) is A</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: loads(dumps(A)) is A</span>
+<span class="sd">        True</span>
+
+<span class="sd">    The tests that check that an element, the identity or the generators,</span>
+<span class="sd">    lies in the subgroup are skipped, since membership is not decided and</span>
+<span class="sd">    the parent of these elements is the ambient group::</span>
+
+<span class="sd">        sage: skip = [&quot;_test_an_element&quot;, &quot;_test_one&quot;, &quot;_test_some_elements&quot;]</span>
+<span class="sd">        sage: TestSuite(G).run(skip=skip)</span>
+<span class="sd">        sage: TestSuite(T).run(skip=skip)</span>
+<span class="sd">        sage: TestSuite(A).run(skip=skip)</span>
+<span class="sd">        sage: TestSuite(F.subgroup([])).run(skip=skip)</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+
+    <span class="nd">@staticmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">__classcall__</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">ambient</span><span class="p">,</span> <span class="n">gens</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Create the subgroup with its generators converted into ``ambient``,</span>
+<span class="sd">        as a tuple, which is the key of the unique representation.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup, HyperbolicIsometrySubgroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(AA)</span>
+<span class="sd">            sage: g = HyperbolicIsometryGroup(QQ).an_element()</span>
+<span class="sd">            sage: HyperbolicIsometrySubgroup(G, [g]) is G.subgroup((G(g),))</span>
+<span class="sd">            True</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(AA)</span>
+<span class="sd">            sage: h = SimilarityGroup(QQ).an_element()</span>
+<span class="sd">            sage: F.subgroup([h]) is F.subgroup((F(h),))</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">__classcall__</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">ambient</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">ambient</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">gens</span><span class="p">))</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ambient</span><span class="p">,</span> <span class="n">gens</span><span class="p">):</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.categories.groups</span><span class="w"> </span><span class="kn">import</span> <span class="n">Groups</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span> <span class="o">=</span> <span class="n">ambient</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span> <span class="o">=</span> <span class="n">gens</span>
+        <span class="n">Parent</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">category</span><span class="o">=</span><span class="n">Groups</span><span class="p">())</span>
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.ambient">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.ambient">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">ambient</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the group of transformations of which this is a subgroup.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G.an_element()]).ambient() is G</span>
+<span class="sd">            True</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F.an_element()]).ambient() is F</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.gens">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.gens">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">gens</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the generators of this subgroup, elements of the ambient group.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G.an_element()]).gens()</span>
+<span class="sd">            ([ 7 -4  8]</span>
+<span class="sd">             [ 4 -1  4]</span>
+<span class="sd">             [ 8 -4  9],)</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F.an_element()]).gens()</span>
+<span class="sd">            ((x, y) |-&gt; (3*x + 4*y + 2, 4*x - 3*y - 1),)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.ngens">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.ngens">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">ngens</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the number of generators of this subgroup.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup(G.some_elements()).ngens()</span>
+<span class="sd">            7</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F.an_element(), F.one()]).ngens()</span>
+<span class="sd">            2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.one">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.one">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">one</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the identity, an element of the ambient group.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([]).one() == G.one()</span>
+<span class="sd">            True</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([]).one() == F.one()</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span><span class="o">.</span><span class="n">one</span><span class="p">()</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_an_element_</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return an element of this subgroup, of the ambient group.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G.an_element()]).an_element() == G.an_element()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: G.subgroup([]).an_element().is_one()</span>
+<span class="sd">            True</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F.an_element()]).an_element() == F.an_element()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: F.subgroup([]).an_element().is_one()</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">one</span><span class="p">()</span>
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.some_elements">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.some_elements">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">some_elements</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return some elements of this subgroup, of the ambient group: the</span>
+<span class="sd">        identity and the generators.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: [g.trace() for g in G.subgroup(G.some_elements()[3:5]).some_elements()]</span>
+<span class="sd">            [3, 15, 7/2]</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F((1, 0))]).some_elements()</span>
+<span class="sd">            [(x, y) |-&gt; (x, y), (x, y) |-&gt; (x + 1, y)]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">one</span><span class="p">()]</span> <span class="o">+</span> <span class="nb">list</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.base_ring">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.base_ring">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">base_ring</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the base ring of the ambient group.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: HyperbolicIsometryGroup(AA).subgroup([]).base_ring()</span>
+<span class="sd">            Algebraic Real Field</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: SimilarityGroup(QQ).subgroup([]).base_ring()</span>
+<span class="sd">            Rational Field</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.change_ring">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.change_ring">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">change_ring</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ring</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the subgroup of the ambient group over ``ring``, with the same</span>
+<span class="sd">        geometry, generated by the generators of this subgroup.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: H = G.subgroup([G.some_elements()[2]]).change_ring(AA)</span>
+<span class="sd">            sage: H</span>
+<span class="sd">            Subgroup with 1 generator of Group of isometries of the hyperbolic plane over Algebraic Real Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">            sage: H.change_ring(QQ).ambient() is G</span>
+<span class="sd">            True</span>
+
+<span class="sd">        A generator must have its entries in ``ring``::</span>
+
+<span class="sd">            sage: K.&lt;a&gt; = NumberField(x^2 - 3, embedding=AA(3).sqrt())</span>
+<span class="sd">            sage: GK = HyperbolicIsometryGroup(K)</span>
+<span class="sd">            sage: g = GK([[a/2, -1/2, 0], [1/2, a/2, 0], [0, 0, 1]])</span>
+<span class="sd">            sage: GK.subgroup([g]).change_ring(QQ)</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            TypeError: ...</span>
+
+<span class="sd">        The same for similarities of the plane::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: B = F.subgroup([F(matrix(QQ, 2, [0, -1, 1, 0]))])</span>
+<span class="sd">            sage: B.change_ring(AA)</span>
+<span class="sd">            Subgroup with 1 generator of Similarity group over Algebraic Real Field</span>
+<span class="sd">            sage: B.change_ring(AA).change_ring(QQ) is B</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">ring</span><span class="p">)</span><span class="o">.</span><span class="n">subgroup</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.matrix_group">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.matrix_group">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">matrix_group</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the group of matrices generated by the matrices of the</span>
+<span class="sd">        generators, over the base ring.</span>
+
+<span class="sd">        With no generator, this is the group generated by the identity</span>
+<span class="sd">        matrix.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G.some_elements()[1]]).matrix_group()</span>
+<span class="sd">            Matrix group over Rational Field with 1 generators (</span>
+<span class="sd">            [ 0 -1  0]</span>
+<span class="sd">            [ 1  0  0]</span>
+<span class="sd">            [ 0  0  1]</span>
+<span class="sd">            )</span>
+<span class="sd">            sage: G.subgroup([]).matrix_group()</span>
+<span class="sd">            Matrix group over Rational Field with 1 generators (</span>
+<span class="sd">            [1 0 0]</span>
+<span class="sd">            [0 1 0]</span>
+<span class="sd">            [0 0 1]</span>
+<span class="sd">            )</span>
+
+<span class="sd">        The matrices of similarities are the 3×3 affine matrices::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: F.subgroup([F(matrix(QQ, 2, [1, 0, 0, -1]))]).matrix_group()</span>
+<span class="sd">            Matrix group over Rational Field with 1 generators (</span>
+<span class="sd">            [ 1  0  0]</span>
+<span class="sd">            [ 0 -1  0]</span>
+<span class="sd">            [ 0  0  1]</span>
+<span class="sd">            )</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.groups.matrix_gps.finitely_generated</span><span class="w"> </span><span class="kn">import</span> <span class="n">MatrixGroup</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.matrix.special</span><span class="w"> </span><span class="kn">import</span> <span class="n">identity_matrix</span>
+
+        <span class="n">gens</span> <span class="o">=</span> <span class="p">[</span><span class="n">g</span><span class="o">.</span><span class="n">matrix</span><span class="p">()</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">]</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">gens</span><span class="p">:</span>
+            <span class="n">gens</span> <span class="o">=</span> <span class="p">[</span><span class="n">identity_matrix</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">(),</span> <span class="mi">3</span><span class="p">)]</span>
+        <span class="k">return</span> <span class="n">MatrixGroup</span><span class="p">(</span><span class="n">gens</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.is_orientable">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.is_orientable">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">is_orientable</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return whether every element of this subgroup preserves the</span>
+<span class="sd">        orientation.</span>
+
+<span class="sd">        The orientation is a character of the ambient group, with values `\pm</span>
+<span class="sd">        1`, so the generators decide: the subgroup preserves the orientation</span>
+<span class="sd">        if and only if each of its generators does, in particular when it has</span>
+<span class="sd">        no generator.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: rot = F(matrix(QQ, 2, [0, -1, 1, 0]))</span>
+<span class="sd">            sage: r = F(matrix(QQ, 2, [1, 0, 0, -1]))</span>
+<span class="sd">            sage: F.subgroup([rot]).is_orientable()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: F.subgroup([rot, r]).is_orientable()</span>
+<span class="sd">            False</span>
+<span class="sd">            sage: F.subgroup([]).is_orientable()</span>
+<span class="sd">            True</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G(diagonal_matrix([1, -1, 1]))]).is_orientable()</span>
+<span class="sd">            False</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">all</span><span class="p">(</span><span class="n">g</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">()</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="FinitelyGeneratedSubgroup.orientation_preserving_subgroup">
+<a class="viewcode-back" href="../../../geometry/subgroup.html#flatsurf.geometry.subgroup.FinitelyGeneratedSubgroup.orientation_preserving_subgroup">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">orientation_preserving_subgroup</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the subgroup of the elements of this subgroup that preserve the</span>
+<span class="sd">        orientation, which has index 1 or 2.</span>
+
+<span class="sd">        OUTPUT:</span>
+
+<span class="sd">        This subgroup itself when it is orientable, and otherwise the subgroup</span>
+<span class="sd">        of the ambient group generated by at most `2n - 1` elements, for `n`</span>
+<span class="sd">        the number of generators of this subgroup, none of them the identity,</span>
+<span class="sd">        nor equal to an earlier one or to its inverse.</span>
+
+<span class="sd">        EXAMPLES:</span>
+
+<span class="sd">        A subgroup of similarities generated by a quarter turn and a</span>
+<span class="sd">        reflection; the elements of the subgroup that preserve the orientation</span>
+<span class="sd">        are the powers of the quarter turn, generated by the quarter turn</span>
+<span class="sd">        alone, since its conjugate by the reflection is its inverse::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.similarity import SimilarityGroup</span>
+<span class="sd">            sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">            sage: rot = F(matrix(QQ, 2, [0, -1, 1, 0]))</span>
+<span class="sd">            sage: r = F(matrix(QQ, 2, [1, 0, 0, -1]))</span>
+<span class="sd">            sage: B = F.subgroup([rot, r])</span>
+<span class="sd">            sage: B.orientation_preserving_subgroup().gens()</span>
+<span class="sd">            ((x, y) |-&gt; (-y, x),)</span>
+
+<span class="sd">        An orientable subgroup is its own subgroup of orientation preserving</span>
+<span class="sd">        elements::</span>
+
+<span class="sd">            sage: A = F.subgroup([rot])</span>
+<span class="sd">            sage: A.orientation_preserving_subgroup() is A</span>
+<span class="sd">            True</span>
+
+<span class="sd">        The group generated by two reflections of the hyperbolic plane, whose</span>
+<span class="sd">        product is a rotation about the fixed point of the second one::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup, _form_reflection</span>
+<span class="sd">            sage: G3 = HyperbolicIsometryGroup(QQ, form=[1, 2, -3])</span>
+<span class="sd">            sage: Q = G3.quadratic_form()</span>
+<span class="sd">            sage: n = Q.inverse() * vector(QQ, (1/2, 0, 1)).cross_product(vector(QQ, (0, 1/2, 1)))</span>
+<span class="sd">            sage: m1 = G3(_form_reflection(vector(QQ, (0, 1, 0)), Q))</span>
+<span class="sd">            sage: m2 = G3(_form_reflection(n, Q))</span>
+<span class="sd">            sage: P = G3.subgroup([m1, m2]).orientation_preserving_subgroup()</span>
+<span class="sd">            sage: P.ngens()</span>
+<span class="sd">            1</span>
+<span class="sd">            sage: [g.trace() for g in P.gens()]</span>
+<span class="sd">            [7/17]</span>
+<span class="sd">            sage: all(g.is_orientable() for g in P.gens())</span>
+<span class="sd">            True</span>
+
+<span class="sd">        ALGORITHM:</span>
+
+<span class="sd">        Let `s` be the first generator that reverses the orientation. The</span>
+<span class="sd">        kernel of the orientation character has index 2 and the transversal</span>
+<span class="sd">        `\{1, s\}`, so by the Reidemeister-Schreier method it is generated by</span>
+<span class="sd">        the elements `u \cdot g \cdot \overline{ug}^{-1}` for `u` in the</span>
+<span class="sd">        transversal and `g` a generator, where `\overline{x}` is the element</span>
+<span class="sd">        of the transversal in the coset of `x`. This gives, in the order of the</span>
+<span class="sd">        generators: for a generator `g` that preserves the orientation, `g`</span>
+<span class="sd">        and `s g s^{-1}`; for a generator `t` that reverses it, `t s^{-1}` and</span>
+<span class="sd">        `s t`. The elements equal to the identity are dropped, and so is every</span>
+<span class="sd">        element equal to an earlier kept one or to its inverse, as it</span>
+<span class="sd">        generates the same group.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">():</span>
+            <span class="k">return</span> <span class="bp">self</span>
+
+        <span class="n">s</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">g</span> <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">g</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">())</span>
+        <span class="n">s_inverse</span> <span class="o">=</span> <span class="o">~</span><span class="n">s</span>
+        <span class="n">gens</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">is_orientable</span><span class="p">():</span>
+                <span class="n">gens</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+                <span class="n">gens</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">s</span> <span class="o">*</span> <span class="n">g</span> <span class="o">*</span> <span class="n">s_inverse</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">gens</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">g</span> <span class="o">*</span> <span class="n">s_inverse</span><span class="p">)</span>
+                <span class="n">gens</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">s</span> <span class="o">*</span> <span class="n">g</span><span class="p">)</span>
+        <span class="n">kept</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">g</span> <span class="ow">in</span> <span class="n">gens</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">g</span><span class="o">.</span><span class="n">is_one</span><span class="p">():</span>
+                <span class="k">continue</span>
+            <span class="n">g_inverse</span> <span class="o">=</span> <span class="o">~</span><span class="n">g</span>
+            <span class="k">if</span> <span class="nb">any</span><span class="p">((</span><span class="n">h</span> <span class="o">*</span> <span class="n">g_inverse</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="ow">or</span> <span class="p">(</span><span class="n">h</span> <span class="o">*</span> <span class="n">g</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="n">kept</span><span class="p">):</span>
+                <span class="k">continue</span>
+            <span class="n">kept</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span><span class="o">.</span><span class="n">subgroup</span><span class="p">(</span><span class="n">kept</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__contains__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return whether ``x`` is an element of this subgroup, which is not</span>
+<span class="sd">        decided.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.one() in G.subgroup([])</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            NotImplementedError: membership in a finitely generated subgroup is not decided</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span>
+            <span class="s2">&quot;membership in a finitely generated subgroup is not decided&quot;</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_element_constructor_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return ``x`` as an element of this subgroup, which needs membership.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup([G.an_element()])(G.an_element())</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            NotImplementedError: membership in a finitely generated subgroup is not decided</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span>
+            <span class="s2">&quot;membership in a finitely generated subgroup is not decided&quot;</span>
+        <span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_repr_</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return a printable representation of this subgroup.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.hyperbolic_isometry import HyperbolicIsometryGroup</span>
+<span class="sd">            sage: G = HyperbolicIsometryGroup(QQ)</span>
+<span class="sd">            sage: G.subgroup(G.some_elements()[1:3])</span>
+<span class="sd">            Subgroup with 2 generators of Group of isometries of the hyperbolic plane over Rational Field</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_gens</span><span class="p">)</span>
+        <span class="n">generators</span> <span class="o">=</span> <span class="s2">&quot;generator&quot;</span> <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">else</span> <span class="s2">&quot;generators&quot;</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;Subgroup with </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">generators</span><span class="si">}</span><span class="s2"> of </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_ambient</span><span class="si">}</span><span class="s2">&quot;</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_triangle_group</span><span class="p">(</span><span class="n">ambient</span><span class="p">,</span> <span class="n">reflections</span><span class="p">,</span> <span class="n">orientation_preserving</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Return the group generated by the reflections in the sides of a triangle,</span>
+<span class="sd">    or its subgroup of orientation preserving elements.</span>
+
+<span class="sd">    For a triangle with angles `\pi/m_1, \pi/m_3, \pi/m_2` at its vertices 0,</span>
+<span class="sd">    1, 2, the reflections `r_0, r_1, r_2` in its sides (the side `i` goes from</span>
+<span class="sd">    the vertex `i` to the vertex `i + 1`) generate the Coxeter group `W`. The</span>
+<span class="sd">    words `r_2 r_0`, `r_1 r_2` and `r_2 r_1 r_0 r_2` are rotations of orders</span>
+<span class="sd">    `m_1, m_2, m_3` about the vertex 0, the vertex 2 and the image by `r_2` of</span>
+<span class="sd">    the vertex 1, with product the identity: they generate the triangle group</span>
+<span class="sd">    `W^+` in the presentation `g_1^{m_1} = g_2^{m_2} = g_3^{m_3} = g_1 g_2 g_3</span>
+<span class="sd">    = 1` (Katok, Fuchsian groups (1992), Section 4.3).</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``ambient`` -- a group of similarities of the plane or of isometries of</span>
+<span class="sd">      the hyperbolic plane</span>
+
+<span class="sd">    - ``reflections`` -- the three reflections `r_0, r_1, r_2`, elements of</span>
+<span class="sd">      ``ambient``</span>
+
+<span class="sd">    - ``orientation_preserving`` -- a boolean (default: ``True``); whether to</span>
+<span class="sd">      return `W^+` instead of `W`</span>
+
+<span class="sd">    OUTPUT:</span>
+
+<span class="sd">    The subgroup of ``ambient`` generated by the three rotations, or by the</span>
+<span class="sd">    three reflections.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.subgroup import _triangle_group</span>
+<span class="sd">        sage: from flatsurf.geometry.similarity import SimilarityGroup, reflection</span>
+<span class="sd">        sage: F = SimilarityGroup(QQ)</span>
+<span class="sd">        sage: V = [vector(QQ, v) for v in [(0, 0), (1, 0), (0, 1)]]</span>
+<span class="sd">        sage: r = [F(reflection(V[i], V[(i + 1) % 3])) for i in range(3)]</span>
+<span class="sd">        sage: G = _triangle_group(F, r)</span>
+<span class="sd">        sage: G.gens()</span>
+<span class="sd">        ((x, y) |-&gt; (-x, -y), (x, y) |-&gt; (-y + 1, x + 1), (x, y) |-&gt; (-y - 1, x + 1))</span>
+<span class="sd">        sage: g1, g2, g3 = G.gens()</span>
+<span class="sd">        sage: (g1 * g2 * g3).is_one()</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: W = _triangle_group(F, r, orientation_preserving=False)</span>
+<span class="sd">        sage: W.is_orientable()</span>
+<span class="sd">        False</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">r0</span><span class="p">,</span> <span class="n">r1</span><span class="p">,</span> <span class="n">r2</span> <span class="o">=</span> <span class="n">reflections</span>
+    <span class="k">if</span> <span class="n">orientation_preserving</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">ambient</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([</span><span class="n">r2</span> <span class="o">*</span> <span class="n">r0</span><span class="p">,</span> <span class="n">r1</span> <span class="o">*</span> <span class="n">r2</span><span class="p">,</span> <span class="n">r2</span> <span class="o">*</span> <span class="n">r1</span> <span class="o">*</span> <span class="n">r0</span> <span class="o">*</span> <span class="n">r2</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">ambient</span><span class="o">.</span><span class="n">subgroup</span><span class="p">([</span><span class="n">r0</span><span class="p">,</span> <span class="n">r1</span><span class="p">,</span> <span class="n">r2</span><span class="p">])</span>
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By the sage-flatsurf authors
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2016-2025, the sage-flatsurf authors.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

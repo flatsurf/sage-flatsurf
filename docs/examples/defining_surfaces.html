@@ -52,7 +52,7 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'examples/defining_surfaces';</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Graphics Configuration" href="graphics_configuration.html" />
+    <link rel="next" title="Hyperbolic Surfaces" href="hyperbolic_surfaces.html" />
     <link rel="prev" title="A Tour of the flatsurf Suite" href="tour.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
@@ -208,6 +208,8 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rel_deformations.html">Relative Period Deformations</a></li>
@@ -223,12 +225,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -245,8 +249,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -258,10 +268,12 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -271,12 +283,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -464,12 +478,13 @@ document.write(`
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#built-in-surfaces">Built in surfaces</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#billiard-tables">Billiard tables</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#billiard-tables-and-pillowcases">Billiard tables and pillowcases</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#minimal-translation-surface-covers">Minimal translation surface covers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ramified-covers">Ramified covers</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#building-surfaces-from-polygons">Building surfaces from polygons</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-geometric-invariants">Basic geometric invariants</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#getting-a-surface-from-flipper">Getting a surface from Flipper</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-polyhedra">From polyhedra</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#defining-an-infinite-surface-from-scratch">Defining an infinite surface from scratch</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flat-surface-of-a-polyhedron">Flat surface of a polyhedron</a></li>
 </ul>
             </nav>
         </div>
@@ -483,8 +498,21 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="defining-surfaces">
 <h1>Defining Surfaces<a class="headerlink" href="#defining-surfaces" title="Link to this heading">#</a></h1>
+<p>sage-flatsurf handles flat and hyperbolic surfaces. Both are built the same
+way, either from collections of pre-built surfaces or by gluing polygons, and
+they share many methods. A surface with infinitely many polygons is written as
+a class that computes its polygons and their gluings. This is explained, for a
+flat and for a hyperbolic example, in
+<a class="reference internal" href="surfaces_as_classes.html"><span class="doc std std-doc">Building finite and infinite surfaces as classes</span></a>.</p>
 <section id="built-in-surfaces">
 <h2>Built in surfaces<a class="headerlink" href="#built-in-surfaces" title="Link to this heading">#</a></h2>
+<p>There are four built-in collections of flat surface</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></p></li>
+</ul>
 <p>Veech’s double n-gon surfaces:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -499,7 +527,7 @@ document.write(`
 <img alt="../_images/cac7b694f6cfa24444f865033d0c6192e91e23165df0934c302c9fc080b22108.png" src="../_images/cac7b694f6cfa24444f865033d0c6192e91e23165df0934c302c9fc080b22108.png" />
 </div>
 </div>
-<p>The Arnoux-Yoccoz surface of arbitrary genus is built in:</p>
+<p>The Arnoux-Yoccoz surface of arbitrary genus:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">arnoux_yoccoz</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
@@ -509,6 +537,20 @@ document.write(`
 </div>
 <div class="cell_output docutils container">
 <img alt="../_images/f0c832b4c3ff0168c50dd11b3b22423664e9f5591d3df712679a280a098e010d.png" src="../_images/f0c832b4c3ff0168c50dd11b3b22423664e9f5591d3df712679a280a098e010d.png" />
+</div>
+</div>
+<p>A dilation square:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">dilation_surfaces</span>
+
+<span class="n">ds</span> <span class="o">=</span> <span class="n">dilation_surfaces</span><span class="o">.</span><span class="n">genus_two_square</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">5</span><span class="p">)</span>
+<span class="n">ds</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">polygon_labels</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">edge_labels</span><span class="o">=</span><span class="s2">&quot;letter&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../_images/34d24461759f24bdaa29e54a675bd9b656ad031d8041b69c98f00a40337ac5d0.png" src="../_images/34d24461759f24bdaa29e54a675bd9b656ad031d8041b69c98f00a40337ac5d0.png" />
 </div>
 </div>
 <p>Chamanara’s infinite translation surface:</p>
@@ -529,6 +571,7 @@ document.write(`
 <img alt="../_images/6727c29e058c0a012fe1519282174fea0b5af9c3fef691d6b5756b13ac7f5c5d.png" src="../_images/6727c29e058c0a012fe1519282174fea0b5af9c3fef691d6b5756b13ac7f5c5d.png" />
 </div>
 </div>
+<p>The infinite stairacase (which is an infinite ramified cover of the torus):</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="n">translation_surfaces</span><span class="o">.</span><span class="n">infinite_staircase</span><span class="p">()</span>
@@ -546,35 +589,107 @@ document.write(`
 <img alt="../_images/3f715b9cfa3dbef1c4a3abcd6c58092b940e48b4e79f0c821afe2bacc9a15edb.png" src="../_images/3f715b9cfa3dbef1c4a3abcd6c58092b940e48b4e79f0c821afe2bacc9a15edb.png" />
 </div>
 </div>
-</section>
-<section id="billiard-tables">
-<h2>Billiard tables<a class="headerlink" href="#billiard-tables" title="Link to this heading">#</a></h2>
+<p>Hyperbolic surfaces have their own collection, <code class="docutils literal notranslate"><span class="pre">hyperbolic_surfaces</span></code>. The
+regular octagon with angles <span class="math notranslate nohighlight">\(\pi/4\)</span>, its opposite sides glued, is a closed
+surface of genus 2:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">similarity_surfaces</span><span class="p">,</span> <span class="n">Polygon</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">hyperbolic_surfaces</span>
 
-<span class="n">s</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">billiard</span><span class="p">(</span><span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)]))</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
+<span class="n">S</span> <span class="o">=</span> <span class="n">hyperbolic_surfaces</span><span class="o">.</span><span class="n">regular_octagon</span><span class="p">()</span>
+<span class="n">S</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/3715b09c5992f09dfc3f083064a097c3659d46266627446585cd6beb46ce9fa6.png" src="../_images/3715b09c5992f09dfc3f083064a097c3659d46266627446585cd6beb46ce9fa6.png" />
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Genus 2 Hyperbolic Surface built from a regular octagon
+</pre></div>
+</div>
+</div>
+</div>
+<p>A pair of pants has three geodesic boundary components. Each is given by the
+trace <span class="math notranslate nohighlight">\(t = 1 + 2 \cosh \ell\)</span> of its holonomy in <span class="math notranslate nohighlight">\(\mathrm{SO}(2, 1)\)</span>, where
+<span class="math notranslate nohighlight">\(\ell\)</span> is its length:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">S</span> <span class="o">=</span> <span class="n">hyperbolic_surfaces</span><span class="o">.</span><span class="n">pants</span><span class="p">(</span><span class="n">boundary_traces</span><span class="o">=</span><span class="p">(</span><span class="mi">15</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">15</span><span class="p">))</span>
+<span class="n">S</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Hyperbolic Surface with boundary built from 2 regular right-angled hexagons
+</pre></div>
+</div>
+</div>
+</div>
+<p>What is specific to the hyperbolic setting is described in
+<a class="reference internal" href="hyperbolic_surfaces.html"><span class="doc std std-doc">Hyperbolic Surfaces</span></a>.</p>
+</section>
+<section id="billiard-tables-and-pillowcases">
+<h2>Billiard tables and pillowcases<a class="headerlink" href="#billiard-tables-and-pillowcases" title="Link to this heading">#</a></h2>
+<p>The pillowcase of a polygon is the polygon glued to its mirror image along its
+edges. The same call builds it in both geometries. A flat triangle with angles
+proportional to <span class="math notranslate nohighlight">\(1, 2, 3\)</span>, that is <span class="math notranslate nohighlight">\(\pi/6, \pi/3, \pi/2\)</span>, gives a flat sphere;
+<code class="docutils literal notranslate"><span class="pre">euclidean_polygons.triangle(1,</span> <span class="pre">2,</span> <span class="pre">3)</span></code> takes the angles proportional to
+<code class="docutils literal notranslate"><span class="pre">1,</span> <span class="pre">2,</span> <span class="pre">3</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">similarity_surfaces</span><span class="p">,</span> <span class="n">euclidean_polygons</span>
+
+<span class="n">F</span> <span class="o">=</span> <span class="n">similarity_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="n">F</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Genus 0 Rational Cone Surface built from 2 right triangles
+</pre></div>
+</div>
+</div>
+</div>
+<p>A hyperbolic triangle with angles <span class="math notranslate nohighlight">\(\pi/3, \pi/4, \pi/4\)</span> gives a hyperbolic
+sphere. The hyperbolic triangle is built the same way, from its angles, which
+are multiples of <span class="math notranslate nohighlight">\(2\pi\)</span>; it lies in the hyperbolic plane of its invariant
+quadratic form, here <span class="math notranslate nohighlight">\(x^2 + 3 y^2 - 6 z^2\)</span> over <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">hyperbolic_polygons</span><span class="p">,</span> <span class="n">hyperbolic_surfaces</span>
+
+<span class="n">T</span> <span class="o">=</span> <span class="n">hyperbolic_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">6</span><span class="p">,</span> <span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">8</span><span class="p">,</span> <span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">8</span><span class="p">)</span>
+<span class="n">X</span> <span class="o">=</span> <span class="n">hyperbolic_surfaces</span><span class="o">.</span><span class="n">pillowcase</span><span class="p">(</span><span class="n">T</span><span class="p">)</span>
+<span class="n">X</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Genus 0 Hyperbolic Surface built from 2 isosceles triangles
+</pre></div>
+</div>
 </div>
 </div>
 </section>
 <section id="minimal-translation-surface-covers">
 <h2>Minimal translation surface covers<a class="headerlink" href="#minimal-translation-surface-covers" title="Link to this heading">#</a></h2>
-<p>Continuing the billiard example above, we get an infinite translation surface below:</p>
+<p>The minimal translation cover of the flat pillowcase <code class="docutils literal notranslate"><span class="pre">F</span></code> built above is a
+translation surface:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ss</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">minimal_cover</span><span class="p">(</span><span class="n">cover_type</span><span class="o">=</span><span class="s2">&quot;translation&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ss</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">minimal_cover</span><span class="p">(</span><span class="n">cover_type</span><span class="o">=</span><span class="s2">&quot;translation&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">ss</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Minimal Translation Cover of Genus 0 Rational Cone Surface built from 2 right triangles
 </pre></div>
 </div>
 </div>
@@ -600,13 +715,109 @@ document.write(`
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/79a77dd91aa6169d03f8bb0f851db6084179e69ef24d9bfff712d2f6fddd55f4.png" src="../_images/79a77dd91aa6169d03f8bb0f851db6084179e69ef24d9bfff712d2f6fddd55f4.png" />
+<img alt="../_images/8da5116346cc6f2f9249ed891f1c9f3240102d4d6b24b09dd61ad57379b12177.png" src="../_images/8da5116346cc6f2f9249ed891f1c9f3240102d4d6b24b09dd61ad57379b12177.png" />
 </div>
 </div>
 </section>
+<section id="ramified-covers">
+<h2>Ramified covers<a class="headerlink" href="#ramified-covers" title="Link to this heading">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">ramified_cover(d,</span> <span class="pre">data)</span></code> builds a cover of degree <code class="docutils literal notranslate"><span class="pre">d</span></code> of a surface, in both
+geometries. It has <code class="docutils literal notranslate"><span class="pre">d</span></code> copies of each polygon, the sheets <code class="docutils literal notranslate"><span class="pre">1,</span> <span class="pre">...,</span> <span class="pre">d</span></code>. The
+dictionary <code class="docutils literal notranslate"><span class="pre">data</span></code> maps an edge <code class="docutils literal notranslate"><span class="pre">(label,</span> <span class="pre">edge)</span></code> to a permutation of the sheets,
+given as a string in cycle notation: crossing this edge, one goes from the
+sheet <code class="docutils literal notranslate"><span class="pre">i</span></code> to the sheet <code class="docutils literal notranslate"><span class="pre">data[(label,</span> <span class="pre">edge)](i)</span></code>; crossing it backwards applies
+the inverse permutation. An edge without an entry does not permute the sheets.</p>
+<p>The signature of the flat pillowcase <code class="docutils literal notranslate"><span class="pre">F</span></code> and its area, in units of the area
+<code class="docutils literal notranslate"><span class="pre">c</span></code> of the triangle <code class="docutils literal notranslate"><span class="pre">(1,</span> <span class="pre">2,</span> <span class="pre">3)</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">F</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(SurfaceSignature(g=0, cone_orders=(-5/6, -2/3, -1/2)), 1/4*c)
+</pre></div>
+</div>
+</div>
+</div>
+<p>The cover of degree 2 whose sheets are exchanged across the edge 0 of the
+polygon 0, and the cover of degree 3 whose sheets are cycled across it:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F2</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">ramified_cover</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span> <span class="s2">&quot;(1,2)&quot;</span><span class="p">})</span>
+<span class="n">F2</span><span class="p">,</span> <span class="n">F2</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">F2</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(Genus 0 Rational Cone Surface built from 4 right triangles,
+ SurfaceSignature(g=0, cone_orders=(-2/3, -1/2, -1/2, -1/3)),
+ 1/2*c)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F3</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">ramified_cover</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="p">{(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span> <span class="s2">&quot;(1,2,3)&quot;</span><span class="p">})</span>
+<span class="n">F3</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">F3</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(SurfaceSignature(g=0, cone_orders=(-1/2, -1/2, -1/2, -1/2)), 3/4*c)
+</pre></div>
+</div>
+</div>
+</div>
+<p>The same calls on the hyperbolic pillowcase <code class="docutils literal notranslate"><span class="pre">X</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">X</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(SurfaceSignature(g=0, cone_orders=(-3/4, -3/4, -2/3)), 1/6)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X2</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">ramified_cover</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="p">{(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span> <span class="s2">&quot;(1,2)&quot;</span><span class="p">})</span>
+<span class="n">X2</span><span class="p">,</span> <span class="n">X2</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">X2</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(Genus 0 Hyperbolic Surface built from 4 isosceles triangles,
+ SurfaceSignature(g=0, cone_orders=(-3/4, -3/4, -1/2, -1/3)),
+ 1/3)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X3</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">ramified_cover</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="p">{(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">):</span> <span class="s2">&quot;(1,2,3)&quot;</span><span class="p">})</span>
+<span class="n">X3</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">X3</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(SurfaceSignature(g=0, cone_orders=(-3/4, -3/4, -3/4, -1/4)), 1/2)
+</pre></div>
+</div>
+</div>
+</div>
+<p>In both geometries, the area is multiplied by the degree.</p>
+</section>
 <section id="building-surfaces-from-polygons">
 <h2>Building surfaces from polygons<a class="headerlink" href="#building-surfaces-from-polygons" title="Link to this heading">#</a></h2>
-<p>This defines a regular 12-gon with algebraic real coordinates (AA) with first vector given by (1,0):</p>
+<p>This defines a regular 12-gon with algebraic real coordinates (AA) with first
+vector given by (1,0):</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span>
@@ -627,8 +838,10 @@ document.write(`
 <img alt="../_images/32ee306b766c19a1bc5bfa0828c45bcc55e381a397c41646c7d4ae3721981475.png" src="../_images/32ee306b766c19a1bc5bfa0828c45bcc55e381a397c41646c7d4ae3721981475.png" />
 </div>
 </div>
-<p>The vertices of n-gons are numbered by <span class="math notranslate nohighlight">\(\{0,...,n-1\}\)</span>, with the <span class="math notranslate nohighlight">\(0\)</span>-th vertex at the origin. Edge <span class="math notranslate nohighlight">\(i\)</span> joins vertex <span class="math notranslate nohighlight">\(i\)</span> to vertex <span class="math notranslate nohighlight">\(i+1 \pmod{n}\)</span>.</p>
-<p>We can act on polygon with <span class="math notranslate nohighlight">\(2 \times 2\)</span> matrices. We define the rotation by <span class="math notranslate nohighlight">\(\frac{\pi}{6}\)</span> below:</p>
+<p>The vertices of n-gons are numbered by <span class="math notranslate nohighlight">\(\{0,...,n-1\}\)</span>, with the <span class="math notranslate nohighlight">\(0\)</span>-th vertex
+at the origin. Edge <span class="math notranslate nohighlight">\(i\)</span> joins vertex <span class="math notranslate nohighlight">\(i\)</span> to vertex <span class="math notranslate nohighlight">\(i+1 \pmod{n}\)</span>.</p>
+<p>We can act on polygon with <span class="math notranslate nohighlight">\(2 \times 2\)</span> matrices. We define the rotation by
+<span class="math notranslate nohighlight">\(\frac{\pi}{6}\)</span> below:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">R</span> <span class="o">=</span> <span class="n">matrix</span><span class="p">(</span><span class="n">AA</span><span class="p">,</span> <span class="p">[[</span><span class="n">cos</span><span class="p">(</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">6</span><span class="p">),</span> <span class="o">-</span><span class="n">sin</span><span class="p">(</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">6</span><span class="p">)],</span> <span class="p">[</span><span class="n">sin</span><span class="p">(</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">6</span><span class="p">),</span> <span class="n">cos</span><span class="p">(</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">6</span><span class="p">)]])</span>
@@ -724,7 +937,11 @@ document.write(`
 </div>
 </div>
 </div>
-<p>Once we are done building the surface, it is recommended to make the surface immutable. This lets sage-flatsurf figure out of which nature this surface is, e.g., that it is a translation surface. This speeds up many operations on the surface and makes it possible to compute things that are only defined or implemented for some types of surfaces:</p>
+<p>Once we are done building the surface, it is recommended to make the surface
+immutable. This lets sage-flatsurf figure out of which nature this surface is,
+e.g., that it is a translation surface. This speeds up many operations on the
+surface and makes it possible to compute things that are only defined or
+implemented for some types of surfaces:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">surface</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
@@ -738,8 +955,11 @@ document.write(`
 </div>
 </div>
 </div>
-<p>If you want to compute things, such as the stratum without making a surface immutable, please refer to the details in the documentation of the <code class="docutils literal notranslate"><span class="pre">flatsurf.geometry.categories</span></code> module in the module reference.</p>
-<p>We can plot the surface. Edges are labeled according to the polygon they are glued to.</p>
+<p>If you want to compute things, such as the stratum without making a surface
+immutable, please refer to the details in the documentation of the
+<code class="docutils literal notranslate"><span class="pre">flatsurf.geometry.categories</span></code> module in the module reference.</p>
+<p>We can plot the surface. Edges are labeled according to the polygon they are
+glued to.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">surface</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
@@ -763,13 +983,14 @@ document.write(`
 </div>
 </div>
 </div>
-<p>Computations in the Algebraic Real Field (AA) are slow. It is better to use a NumberField. The following finds a smaller number field::</p>
+<p>Computations in the Algebraic Real Field (AA) are slow. It is better to use a
+NumberField. The following finds a smaller number field::</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">vertices</span> <span class="o">=</span> <span class="p">[</span><span class="n">surface</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="ow">in</span> <span class="n">surface</span><span class="o">.</span><span class="n">edges</span><span class="p">()]</span>
-<span class="n">vertices</span> <span class="o">=</span> <span class="p">[</span><span class="n">vertex</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">vertex</span> <span class="ow">in</span> <span class="n">vertices</span><span class="p">]</span> <span class="o">+</span> <span class="p">[</span><span class="n">vertex</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">vertex</span> <span class="ow">in</span> <span class="n">vertices</span><span class="p">]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">points</span> <span class="o">=</span> <span class="p">[</span><span class="n">surface</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="ow">in</span> <span class="n">surface</span><span class="o">.</span><span class="n">edges</span><span class="p">()]</span>
+<span class="n">coordinates</span> <span class="o">=</span> <span class="p">[</span><span class="n">point</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">point</span> <span class="ow">in</span> <span class="n">points</span><span class="p">]</span> <span class="o">+</span> <span class="p">[</span><span class="n">point</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">point</span> <span class="ow">in</span> <span class="n">points</span><span class="p">]</span>
 <span class="n">base_ring</span> <span class="o">=</span> <span class="n">Sequence</span><span class="p">(</span>
-    <span class="p">[</span><span class="n">coordinate</span><span class="o">.</span><span class="n">as_number_field_element</span><span class="p">()[</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">coordinate</span> <span class="ow">in</span> <span class="n">vertices</span><span class="p">]</span>
+    <span class="p">[</span><span class="n">coordinate</span><span class="o">.</span><span class="n">as_number_field_element</span><span class="p">()[</span><span class="mi">1</span><span class="p">]</span> <span class="k">for</span> <span class="n">coordinate</span> <span class="ow">in</span> <span class="n">coordinates</span><span class="p">]</span>
 <span class="p">)</span><span class="o">.</span><span class="n">universe</span><span class="p">()</span>
 <span class="n">ss</span> <span class="o">=</span> <span class="n">surface</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">base_ring</span><span class="p">)</span>
 </pre></div>
@@ -788,15 +1009,226 @@ document.write(`
 </div>
 </div>
 </div>
+<p>Hyperbolic surfaces are glued from polygons of the hyperbolic plane, whose
+points are given here by their coordinates in the Klein model, the unit disk
+in which hyperbolic geodesics are straight segments. The quadrilateral whose
+vertices are those of a Euclidean square in the Klein model has two pairs of
+sides of equal lengths, as the hyperbolic cosines squared of its sides show:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPlane</span>
+
+<span class="n">H</span> <span class="o">=</span> <span class="n">HyperbolicPlane</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">Q</span> <span class="o">=</span> <span class="n">H</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span>
+    <span class="n">vertices</span><span class="o">=</span><span class="p">[</span>
+        <span class="n">H</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">),</span>
+        <span class="n">H</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">),</span>
+        <span class="n">H</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">),</span>
+        <span class="n">H</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">QQ</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">),</span>
+    <span class="p">]</span>
+<span class="p">)</span>
+<span class="p">[</span><span class="n">Q</span><span class="o">.</span><span class="n">edge_cosh_squared</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">)]</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[4/3, 3/2, 3/2, 4/3]
+</pre></div>
+</div>
+</div>
+</div>
+<p>The surface is built with the same <code class="docutils literal notranslate"><span class="pre">add_polygon</span></code> and <code class="docutils literal notranslate"><span class="pre">glue</span></code> as the flat
+surfaces above; every gluing is checked to be an isometry defined over the
+base ring of the surface:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">MutableOrientedHyperbolicSurface</span>
+
+<span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">(</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">Q</span><span class="p">)</span>
+<span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Edges of different lengths cannot be glued: executing
+<code class="docutils literal notranslate"><span class="pre">S.glue((0,</span> <span class="pre">0),</span> <span class="pre">(0,</span> <span class="pre">1))</span></code> would result in an error.</p>
+<p>Gluing the two remaining edges and making the surface immutable with
+<code class="docutils literal notranslate"><span class="pre">set_immutable</span></code>, as for the flat surfaces, gives a sphere with three cone
+points:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+<span class="n">S</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Genus 0 Hyperbolic Surface built from a quadrilateral
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="n">S</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">i</span><span class="p">)</span><span class="o">.</span><span class="n">angle</span><span class="p">(</span><span class="n">numerical</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">)]</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0.25, 0.5, 0.19591327601530364]
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="basic-geometric-invariants">
+<h2>Basic geometric invariants<a class="headerlink" href="#basic-geometric-invariants" title="Link to this heading">#</a></h2>
+<p>Flat and hyperbolic surfaces share many methods. Here they are compared on the
+flat pillowcase <code class="docutils literal notranslate"><span class="pre">F</span></code> and the hyperbolic pillowcase <code class="docutils literal notranslate"><span class="pre">X</span></code> built above. Angles are
+multiples of <span class="math notranslate nohighlight">\(2\pi\)</span> in both geometries, so that a right angle is <code class="docutils literal notranslate"><span class="pre">1/4</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">angles</span><span class="p">(),</span> <span class="n">X</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>([1/6, 1/2, 1/3], [1/3, 1/4, 1/4])
+</pre></div>
+</div>
+</div>
+</div>
+<p>The flat area is the plain Euclidean area, while the hyperbolic area is in
+units of <span class="math notranslate nohighlight">\(2\pi\)</span>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">area</span><span class="p">(),</span> <span class="n">X</span><span class="o">.</span><span class="n">area</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(1/4*c, 1/6)
+</pre></div>
+</div>
+</div>
+</div>
+<p>The signature records the genus and the orders <span class="math notranslate nohighlight">\(k = a - 1\)</span> of the cone points
+of angles <span class="math notranslate nohighlight">\(2\pi a\)</span>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">signature</span><span class="p">(),</span> <span class="n">X</span><span class="o">.</span><span class="n">signature</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(SurfaceSignature(g=0, cone_orders=(-5/6, -2/3, -1/2)),
+ SurfaceSignature(g=0, cone_orders=(-3/4, -3/4, -2/3)))
+</pre></div>
+</div>
+</div>
+</div>
+<p>Each cone point of these two spheres has an angle <span class="math notranslate nohighlight">\(2\pi/m\)</span>, so that both
+surfaces are orbifolds, with orbifold points of orders <span class="math notranslate nohighlight">\(m\)</span>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">is_orbifold</span><span class="p">(),</span> <span class="n">X</span><span class="o">.</span><span class="n">is_orbifold</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(True, True)
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">F</span><span class="o">.</span><span class="n">orbifold_points</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[(Vertex 0 of polygon 0, 6),
+ (Vertex 0 of polygon 1, 3),
+ (Vertex 2 of polygon 0, 2)]
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">X</span><span class="o">.</span><span class="n">orbifold_points</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[(Vertex 0 of polygon 0, 3),
+ (Vertex 0 of polygon 1, 4),
+ (Vertex 2 of polygon 0, 4)]
+</pre></div>
+</div>
+</div>
+</div>
+<p>The holonomy representation sends a closed path to the isometry obtained by
+developing the polygons along it, in the group of similarities of the plane
+for a flat surface. The image for <code class="docutils literal notranslate"><span class="pre">F</span></code> is generated by a rotation of order 6
+and a half-turn: it is the wallpaper group <span class="math notranslate nohighlight">\((0; 2, 3, 6)\)</span>, which uniformises
+the orbifold <code class="docutils literal notranslate"><span class="pre">F</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">G</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">holonomy_representation</span><span class="p">()</span><span class="o">.</span><span class="n">image</span><span class="p">()</span>
+<span class="n">g</span><span class="p">,</span> <span class="n">h</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">[(</span><span class="n">g</span><span class="o">**</span><span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">7</span><span class="p">)],</span> <span class="p">[(</span><span class="n">h</span><span class="o">**</span><span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">)]</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>([False, False, False, False, False, True], [False, True])
+</pre></div>
+</div>
+</div>
+</div>
+<p>For a hyperbolic surface, the holonomy lands in the orientation preserving
+isometries of its hyperbolic plane, the matrices of <span class="math notranslate nohighlight">\(\mathrm{SO}(2, 1)^+\)</span> for
+the quadratic form of that plane. The image for <code class="docutils literal notranslate"><span class="pre">X</span></code> is generated by rotations
+of orders 3 and 4: it is the triangle group <span class="math notranslate nohighlight">\((3, 4, 4)\)</span>, which uniformises the
+orbifold <code class="docutils literal notranslate"><span class="pre">X</span></code>:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">G</span> <span class="o">=</span> <span class="n">X</span><span class="o">.</span><span class="n">holonomy_representation</span><span class="p">()</span><span class="o">.</span><span class="n">image</span><span class="p">()</span>
+<span class="n">g</span><span class="p">,</span> <span class="n">h</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">gens</span><span class="p">()</span>
+<span class="p">[(</span><span class="n">g</span><span class="o">**</span><span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">)],</span> <span class="p">[(</span><span class="n">h</span><span class="o">**</span><span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">is_one</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">)]</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>([False, False, True], [False, False, False, True])
+</pre></div>
+</div>
+</div>
+</div>
+<p>Signatures, and the construction of a hyperbolic surface from its signature
+with <code class="docutils literal notranslate"><span class="pre">hyperbolic_surfaces.from_signature</span></code>, are described in
+<a class="reference internal" href="hyperbolic_surfaces.html"><span class="doc std std-doc">Hyperbolic Surfaces</span></a>.</p>
 </section>
 <section id="getting-a-surface-from-flipper">
 <h2>Getting a surface from Flipper<a class="headerlink" href="#getting-a-surface-from-flipper" title="Link to this heading">#</a></h2>
-<p><a href="http://flipper.readthedocs.io/en/latest/">Flipper</a> is a program written by Mark Bell which understands mapping classes and can compute the flat structure associated to a pseudo-Anosov mapping class. FlatSurf can import this structure.</p>
-<p>This code below requires flipper to be installed. You can do this by running the shell within sage:
+<p>The constructions that follow are for flat surfaces only for now.</p>
+<p><a href="http://flipper.readthedocs.io/en/latest/">Flipper</a> is a program
+written by Mark Bell which understands mapping classes and can compute the
+flat structure associated to a pseudo-Anosov mapping class. FlatSurf can
+import this structure.</p>
+<p>This code below requires flipper to be installed. You can do this by running
+the shell within sage:
 <code>sage –sh</code>
 Then within the shell execute:
 <code>python -m pip install flipper –user –upgrade</code>
-More information including pitfalls are described in <a href="http://flipper.readthedocs.io/en/latest/start.html#installation">Flipper’s installation instructions</a>.</p>
+More information including pitfalls are described in
+<a href="http://flipper.readthedocs.io/en/latest/start.html#installation">Flipper’s installation instructions</a>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">flipper</span>
@@ -861,8 +1293,8 @@ More information including pitfalls are described in <a href="http://flipper.rea
 </div>
 </div>
 </section>
-<section id="from-polyhedra">
-<h2>From polyhedra<a class="headerlink" href="#from-polyhedra" title="Link to this heading">#</a></h2>
+<section id="flat-surface-of-a-polyhedron">
+<h2>Flat surface of a polyhedron<a class="headerlink" href="#flat-surface-of-a-polyhedron" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.polyhedra</span><span class="w"> </span><span class="kn">import</span> <span class="n">platonic_dodecahedron</span>
@@ -895,7 +1327,8 @@ More information including pitfalls are described in <a href="http://flipper.rea
 <img alt="../_images/46c362845deb3ba18072297a5b1f5aa24b69652015d92b31ff1be1cdefee19c5.png" src="../_images/46c362845deb3ba18072297a5b1f5aa24b69652015d92b31ff1be1cdefee19c5.png" />
 </div>
 </div>
-<p>Sage has a built in polyhedron class. You can build a polyhedron as a convex hull of a list of vertices.</p>
+<p>Sage has a built in polyhedron class. You can build a polyhedron as a convex
+hull of a list of vertices.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">polyhedron</span> <span class="o">=</span> <span class="n">Polyhedron</span><span class="p">([(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
@@ -1522,7 +1955,8 @@ More information including pitfalls are described in <a href="http://flipper.rea
 </iframe>
 </div></div>
 </div>
-<p>The following computes the boundary surface as a Euclidean cone surface. It also provides a map from the surface to the polyhedron.</p>
+<p>The following computes the boundary surface as a Euclidean cone surface. It
+also provides a map from the surface to the polyhedron.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.polyhedra</span><span class="w"> </span><span class="kn">import</span> <span class="n">polyhedron_to_cone_surface</span>
@@ -1549,348 +1983,6 @@ More information including pitfalls are described in <a href="http://flipper.rea
 </div>
 </div>
 </section>
-<section id="defining-an-infinite-surface-from-scratch">
-<h2>Defining an infinite surface from scratch<a class="headerlink" href="#defining-an-infinite-surface-from-scratch" title="Link to this heading">#</a></h2>
-<p>Finite surfaces can be built by gluing polygons into a <code class="docutils literal notranslate"><span class="pre">MutableOrientedSimilaritySurface</span></code>. For an infinite surface, we need to subclass <code class="docutils literal notranslate"><span class="pre">OrientedSimilaritySurface</span></code> and implement a few methods ourselves:</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.surface</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrientedSimilaritySurface</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories</span><span class="w"> </span><span class="kn">import</span> <span class="n">TranslationSurfaces</span>
-
-
-<span class="k">class</span><span class="w"> </span><span class="nc">ParabolaSurface</span><span class="p">(</span><span class="n">OrientedSimilaritySurface</span><span class="p">):</span>
-    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="c1"># For finite surfaces, the category can be determined automotatically</span>
-        <span class="c1"># but for infinite surfaces, we need to make an explicit choice here.</span>
-        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span>
-            <span class="n">QQ</span><span class="p">,</span>
-            <span class="n">category</span><span class="o">=</span><span class="n">TranslationSurfaces</span><span class="p">()</span><span class="o">.</span><span class="n">InfiniteType</span><span class="p">()</span><span class="o">.</span><span class="n">WithoutBoundary</span><span class="p">()</span><span class="o">.</span><span class="n">Connected</span><span class="p">(),</span>
-        <span class="p">)</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return a printable representation of this surface.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="s2">&quot;ParabolaSurface()&quot;</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">roots</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return a label for each connected component of the surface.</span>
-
-<span class="sd">        Iterating the polygons of the connected component starts at these labels.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="p">(</span><span class="mi">1</span><span class="p">,)</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">is_mutable</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return whether this surface can be modified by the user.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="kc">False</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">is_compact</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return whether this surface is a compact space.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="kc">False</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return whether this surface is indistinguishable from ``other``.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">ParabolaSurface</span><span class="p">)</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return a hash value for this surface that is compatible with ``__eq``.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="nb">hash</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="bp">self</span><span class="p">))</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">graphical_surface</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">kwds</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return a plottable representation of this surface.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="n">graphical_surface</span> <span class="o">=</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">graphical_surface</span><span class="p">(</span><span class="o">**</span><span class="n">kwds</span><span class="p">)</span>
-        <span class="c1"># Make the first six polygons of the surface visible by default when plotting.</span>
-        <span class="n">graphical_surface</span><span class="o">.</span><span class="n">make_all_visible</span><span class="p">(</span><span class="n">limit</span><span class="o">=</span><span class="mi">6</span><span class="p">)</span>
-        <span class="k">return</span> <span class="n">graphical_surface</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">polygon</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">):</span>
-<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Return the polygon making up this surface labeled ``label``.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="n">label</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ZZ</span> <span class="ow">or</span> <span class="n">label</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;invalid label </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-
-        <span class="k">if</span> <span class="n">label</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">return</span> <span class="n">matrix</span><span class="p">(</span><span class="n">QQ</span><span class="p">,</span> <span class="p">[[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">]])</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="o">-</span><span class="n">label</span><span class="p">)</span>
-
-        <span class="k">if</span> <span class="n">label</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-            <span class="k">return</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)],</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">QQ</span><span class="p">)</span>
-
-        <span class="k">return</span> <span class="n">Polygon</span><span class="p">(</span>
-            <span class="n">vertices</span><span class="o">=</span><span class="p">[</span>
-                <span class="p">(</span><span class="n">label</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="p">(</span><span class="n">label</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">),</span>
-                <span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">label</span><span class="o">**</span><span class="mi">2</span><span class="p">),</span>
-                <span class="p">(</span><span class="o">-</span><span class="n">label</span><span class="p">,</span> <span class="n">label</span><span class="o">**</span><span class="mi">2</span><span class="p">),</span>
-                <span class="p">(</span><span class="o">-</span><span class="n">label</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="p">(</span><span class="n">label</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">),</span>
-            <span class="p">],</span>
-            <span class="n">base_ring</span><span class="o">=</span><span class="n">QQ</span><span class="p">,</span>
-        <span class="p">)</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">opposite_edge</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">e</span><span class="p">):</span>
-        <span class="k">if</span> <span class="n">label</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ZZ</span> <span class="ow">or</span> <span class="n">label</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;invalid label </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-        <span class="k">if</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="n">e</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;no such edge&quot;</span><span class="p">)</span>
-        <span class="k">if</span> <span class="n">e</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;no such edge&quot;</span><span class="p">)</span>
-
-        <span class="k">if</span> <span class="n">label</span> <span class="ow">in</span> <span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span> <span class="ow">and</span> <span class="n">e</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-            <span class="k">return</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">label</span><span class="p">,</span> <span class="mi">3</span>
-
-        <span class="k">if</span> <span class="n">e</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">]:</span>
-            <span class="k">return</span> <span class="o">-</span><span class="n">label</span><span class="p">,</span> <span class="n">e</span>
-
-        <span class="k">if</span> <span class="n">e</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
-            <span class="k">return</span> <span class="n">label</span> <span class="o">+</span> <span class="n">label</span><span class="o">.</span><span class="n">sign</span><span class="p">(),</span> <span class="mi">3</span>
-
-        <span class="k">return</span> <span class="n">label</span> <span class="o">-</span> <span class="n">label</span><span class="o">.</span><span class="n">sign</span><span class="p">(),</span> <span class="mi">1</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="n">ParabolaSurface</span><span class="p">()</span>
-<span class="n">s</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>ParabolaSurface()
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span><span class="o">.</span><span class="n">plot</span><span class="p">()</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<img alt="../_images/d4d67a4c5a6f77af150cec6c7f8b26c380686bfc57950f6d461a98509c2f6be4.png" src="../_images/d4d67a4c5a6f77af150cec6c7f8b26c380686bfc57950f6d461a98509c2f6be4.png" />
-</div>
-</div>
-<p>We can run a test suite to ensure that we have implemented everything that is needed to make this a fully functional surface.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">TestSuite</span><span class="p">(</span><span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">verbose</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_an_element() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_cardinality() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_category() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_components() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_construction() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_dilation_surface() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_elements() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  Running the test suite of self.an_element()
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_category() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_edges() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_edges_ccw() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_eq() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_new() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_not_implemented_methods() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  running ._test_pickling() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_elements_eq_reflexive() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_elements_eq_symmetric() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_elements_eq_transitive() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_elements_neq() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_eq() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_gluings() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_gluings_without_boundary() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_half_translation_surface() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_labels_polygons() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_new() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_not_implemented_methods() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_pickling() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_polygons() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_positive_dilation_surface() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_rational_surface() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_refined_category() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_some_elements() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>running ._test_translation_surface() . . .
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> pass
-</pre></div>
-</div>
-</div>
-</div>
-</section>
 </section>
 
 
@@ -1914,11 +2006,11 @@ More information including pitfalls are described in <a href="http://flipper.rea
       </div>
     </a>
     <a class="right-next"
-       href="graphics_configuration.html"
+       href="hyperbolic_surfaces.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Graphics Configuration</p>
+        <p class="prev-next-title">Hyperbolic Surfaces</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -1939,12 +2031,13 @@ More information including pitfalls are described in <a href="http://flipper.rea
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#built-in-surfaces">Built in surfaces</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#billiard-tables">Billiard tables</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#billiard-tables-and-pillowcases">Billiard tables and pillowcases</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#minimal-translation-surface-covers">Minimal translation surface covers</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ramified-covers">Ramified covers</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#building-surfaces-from-polygons">Building surfaces from polygons</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#basic-geometric-invariants">Basic geometric invariants</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#getting-a-surface-from-flipper">Getting a surface from Flipper</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#from-polyhedra">From polyhedra</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#defining-an-infinite-surface-from-scratch">Defining an infinite surface from scratch</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flat-surface-of-a-polyhedron">Flat surface of a polyhedron</a></li>
 </ul>
   </nav></div>
 

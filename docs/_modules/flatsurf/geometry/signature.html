@@ -1,0 +1,1117 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flatsurf.geometry.signature &#8212; sage-flatsurf 0.8.0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/jupyter_execute.css?v=1d0c7212" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../_static/documentation_options.js?v=d6acfc83"></script>
+    <script src="../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../_static/thebelab-helper.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/flatsurf/geometry/signature';</script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.svg" class="logo__image only-light" alt="sage-flatsurf 0.8.0 documentation - Home"/>
+    <script>document.write(`<img src="../../../_static/logo.svg" class="logo__image only-dark" alt="sage-flatsurf 0.8.0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://flatsurf.github.io" title="flatsurf" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="https://flatsurf.github.io/assets/logo.svg" class="icon-link-image" alt="flatsurf"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/flatsurf/sage-flatsurf" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://sagemath.zulipchat.com/#narrow/channel/271193-flatsurf" title="Zulip" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-regular fa-comments fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Zulip</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../install.html">Installing sage-flatsurf</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../developer.html">The Developer’s Guide for sage-flatsurf</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/tour.html">A Tour of the flatsurf Suite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/graphics_configuration.html">Graphics Configuration</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/rel_deformations.html">Relative Period Deformations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/saddle_connections.html">Working with Saddle Connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/apisa_wright.html">Exploring Orbit Closures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/siegel_veech.html">Siegel-Veech Constants</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/straight_line_flow.html">Straight-Line Flow</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/warwick-2017.html">Notes from the Warwick EPSRC Symposium on “Computation in geometric topology”</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../examples/boshernitzan_conjecture.html">Boshernitzan’s Conjectures</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../cache.html">The flatsurf.cache Module</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../features.html">The flatsurf.features Module</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/chamanara.html"><code class="docutils literal notranslate"><span class="pre">chamanara</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/circle.html"><code class="docutils literal notranslate"><span class="pre">circle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/cohomology.html"><code class="docutils literal notranslate"><span class="pre">cohomology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/euclidean.html"><code class="docutils literal notranslate"><span class="pre">euclidean</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mappings.html"><code class="docutils literal notranslate"><span class="pre">mappings</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/mega_wollmilchsau.html"><code class="docutils literal notranslate"><span class="pre">mega_wollmilchsau</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/minimal_cover.html"><code class="docutils literal notranslate"><span class="pre">minimal_cover</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/origami.html"><code class="docutils literal notranslate"><span class="pre">origami</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/tangent_bundle.html"><code class="docutils literal notranslate"><span class="pre">tangent_bundle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/thurston_veech.html"><code class="docutils literal notranslate"><span class="pre">thurston_veech</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/veech_group.html"><code class="docutils literal notranslate"><span class="pre">veech_group</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../geometry/pyflatsurf.html">The flatsurf.geometry.pyflatsurf Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/conversion.html"><code class="docutils literal notranslate"><span class="pre">conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../geometry/pyflatsurf/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../graphical.html">The flatsurf.graphical Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface_point.html"><code class="docutils literal notranslate"><span class="pre">surface_point</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../graphical/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for flatsurf.geometry.signature</h1><div class="highlight"><pre>
+<span></span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">The signature of a cone surface.</span>
+
+<span class="sd">The signature of a compact cone surface, of any curvature (flat, hyperbolic</span>
+<span class="sd">or spherical), is topological. It has three groups:</span>
+
+<span class="sd">- the genus `g` and the cone points, given by their order `k_i`: the cone</span>
+<span class="sd">  angle is `2\pi (1 + k_i)` with `k_i &gt; -1`, `k_i \neq 0`, a rational number;</span>
+<span class="sd">- the number `c` of cusps;</span>
+<span class="sd">- the boundary components, `b` of them. On a hyperbolic surface with</span>
+<span class="sd">  geodesic boundary, each is given by the trace of its holonomy in</span>
+<span class="sd">  `\mathrm{SO}(2, 1)`; on a surface of another geometry the trace is</span>
+<span class="sd">  ``None``.</span>
+
+<span class="sd">The topological Euler characteristic is `\chi(S) = 2 - 2g - c - b`. The</span>
+<span class="sd">divisor Euler characteristic of Troyanov (*Prescribing curvature on compact</span>
+<span class="sd">surfaces with conical singularities*, 1991), for the divisor `\beta = \sum k_i</span>
+<span class="sd">p_i`, is `\chi(S, \beta) = 2 - 2g - c - b + \sum k_i`. By the Gauss-Bonnet</span>
+<span class="sd">theorem, for any cone angles and with geodesic boundary, a flat surface has</span>
+<span class="sd">`\chi(S, \beta) = 0`, a hyperbolic surface has `\chi(S, \beta) &lt; 0` and area</span>
+<span class="sd">`-2 \pi \chi(S, \beta)`, and a spherical surface has `\chi(S, \beta) &gt; 0`.</span>
+
+<span class="sd">The cone orders of a flat surface are the data of its stratum: `k_i = m_i`</span>
+<span class="sd">for a translation surface in `H(m_1, \dots, m_n)`, `k_i = d_i / 2` for a</span>
+<span class="sd">half-translation surface in `Q(d_1, \dots, d_n)`.</span>
+
+<span class="sd">For an orbifold, where every cone angle is `2\pi/m_i`, Katok&#39;s signature</span>
+<span class="sd">`(g; m_1, \dots, m_r; s)` (*Fuchsian groups*, 1992) is a second form, the</span>
+<span class="sd">orbifold orders, with `k_i = 1/m_i - 1` and `s = c`.</span>
+
+<span class="sd">EXAMPLES:</span>
+
+<span class="sd">The signature of the hyperbolic orbifold of a triangle of angles `\pi/2`,</span>
+<span class="sd">`\pi/8`, `\pi/8`::</span>
+
+<span class="sd">    sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">    sage: s = SurfaceSignature.from_orbifold_orders(0, (2, 8, 8))</span>
+<span class="sd">    sage: s</span>
+<span class="sd">    SurfaceSignature(g=0, cone_orders=(-7/8, -7/8, -1/2))</span>
+<span class="sd">    sage: s.divisor_euler_characteristic()</span>
+<span class="sd">    -1/4</span>
+<span class="sd">    sage: s.geometry()</span>
+<span class="sd">    &#39;hyperbolic&#39;</span>
+
+<span class="sd">The signature of a translation surface in `H(2)`, whose topological and</span>
+<span class="sd">divisor Euler characteristics differ::</span>
+
+<span class="sd">    sage: from flatsurf import translation_surfaces</span>
+<span class="sd">    sage: S = translation_surfaces.regular_octagon()</span>
+<span class="sd">    sage: S.signature()</span>
+<span class="sd">    SurfaceSignature(g=2, cone_orders=(2,))</span>
+<span class="sd">    sage: S.signature().euler_characteristic()</span>
+<span class="sd">    -2</span>
+<span class="sd">    sage: S.signature().divisor_euler_characteristic()</span>
+<span class="sd">    0</span>
+
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="c1"># ****************************************************************************</span>
+<span class="c1">#  This file is part of sage-flatsurf.</span>
+<span class="c1">#</span>
+<span class="c1">#        Copyright (C) 2026 Vincent Delecroix</span>
+<span class="c1">#                      2022-2023 Julian Rüth</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is free software: you can redistribute it and/or modify</span>
+<span class="c1">#  it under the terms of the GNU General Public License as published by</span>
+<span class="c1">#  the Free Software Foundation, either version 2 of the License, or</span>
+<span class="c1">#  (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is distributed in the hope that it will be useful,</span>
+<span class="c1">#  but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1">#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1">#  GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1">#  You should have received a copy of the GNU General Public License</span>
+<span class="c1">#  along with sage-flatsurf. If not, see &lt;https://www.gnu.org/licenses/&gt;.</span>
+<span class="c1"># ****************************************************************************</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">sage.structure.sage_object</span><span class="w"> </span><span class="kn">import</span> <span class="n">SageObject</span>
+
+
+<div class="viewcode-block" id="SurfaceSignature">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">SurfaceSignature</span><span class="p">(</span><span class="n">SageObject</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    The signature of a compact cone surface: its genus, the orders of its</span>
+<span class="sd">    cone points, its number of cusps and the traces of its boundary</span>
+<span class="sd">    components.</span>
+
+<span class="sd">    The signature is topological and holds for every curvature, see the</span>
+<span class="sd">    module documentation.</span>
+
+<span class="sd">    INPUT:</span>
+
+<span class="sd">    - ``g`` -- a non-negative integer, the genus</span>
+
+<span class="sd">    - ``cone_orders`` -- a sequence of rationals (default: ``()``); the</span>
+<span class="sd">      orders `k &gt; -1`, `k \neq 0`, of the cone points, of angle</span>
+<span class="sd">      `2\pi (1 + k)`</span>
+
+<span class="sd">    - ``cusps`` -- a non-negative integer (default: ``0``); the number of</span>
+<span class="sd">      cusps</span>
+
+<span class="sd">    - ``boundary_traces`` -- a sequence (default: ``()``); for each boundary</span>
+<span class="sd">      component, the trace of its holonomy in `\mathrm{SO}(2, 1)`, see</span>
+<span class="sd">      :meth:`boundary_traces`, or ``None`` when the surface is not</span>
+<span class="sd">      hyperbolic</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">        sage: s = SurfaceSignature(0, (-1/2, -7/8, -7/8))</span>
+<span class="sd">        sage: s</span>
+<span class="sd">        SurfaceSignature(g=0, cone_orders=(-7/8, -7/8, -1/2))</span>
+<span class="sd">        sage: s == SurfaceSignature.from_orbifold_orders(0, (8, 2, 8))</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: TestSuite(s).run()</span>
+
+<span class="sd">    The repr is valid input and shows only the non-empty groups::</span>
+
+<span class="sd">        sage: s = SurfaceSignature(1, cusps=2, boundary_traces=(15, 3))</span>
+<span class="sd">        sage: s</span>
+<span class="sd">        SurfaceSignature(g=1, cusps=2, boundary_traces=(3, 15))</span>
+<span class="sd">        sage: SurfaceSignature(g=1, cusps=2, boundary_traces=(3, 15)) == s</span>
+<span class="sd">        True</span>
+<span class="sd">        sage: SurfaceSignature(g=2)</span>
+<span class="sd">        SurfaceSignature(g=2)</span>
+
+<span class="sd">    TESTS::</span>
+
+<span class="sd">        sage: SurfaceSignature(-1)</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        ValueError: the genus must be non-negative</span>
+<span class="sd">        sage: SurfaceSignature(0, cusps=-1)</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        ValueError: the number of cusps must be non-negative</span>
+<span class="sd">        sage: SurfaceSignature(0, (-1,))</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        ValueError: the cone order -1 is not larger than -1</span>
+<span class="sd">        sage: SurfaceSignature(0, (0,))</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        ValueError: a cone order must be nonzero</span>
+<span class="sd">        sage: SurfaceSignature(1/2)</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        TypeError: no conversion of this rational to integer</span>
+
+<span class="sd">    The boundary traces are all given or all ``None``::</span>
+
+<span class="sd">        sage: SurfaceSignature(0, boundary_traces=(None, 15))</span>
+<span class="sd">        Traceback (most recent call last):</span>
+<span class="sd">        ...</span>
+<span class="sd">        ValueError: the boundary traces must be all None or none of them None</span>
+<span class="sd">        sage: SurfaceSignature(0, boundary_traces=(None, None))</span>
+<span class="sd">        SurfaceSignature(g=0, boundary_traces=(None, None))</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">cone_orders</span><span class="o">=</span><span class="p">(),</span> <span class="n">cusps</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">boundary_traces</span><span class="o">=</span><span class="p">()):</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span><span class="p">,</span> <span class="n">ZZ</span>
+
+        <span class="n">g</span> <span class="o">=</span> <span class="n">ZZ</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">g</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;the genus must be non-negative&quot;</span><span class="p">)</span>
+
+        <span class="n">cusps</span> <span class="o">=</span> <span class="n">ZZ</span><span class="p">(</span><span class="n">cusps</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">cusps</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;the number of cusps must be non-negative&quot;</span><span class="p">)</span>
+
+        <span class="n">orders</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">cone_orders</span><span class="p">:</span>
+            <span class="n">k</span> <span class="o">=</span> <span class="n">QQ</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;=</span> <span class="o">-</span><span class="mi">1</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;the cone order </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2"> is not larger than -1&quot;</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;a cone order must be nonzero&quot;</span><span class="p">)</span>
+            <span class="n">orders</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+
+        <span class="n">traces</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">boundary_traces</span><span class="p">)</span>
+        <span class="n">unknown</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">t</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">traces</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">unknown</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="n">traces</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">traces</span><span class="p">))</span>
+        <span class="k">elif</span> <span class="n">unknown</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">traces</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="s2">&quot;the boundary traces must be all None or none of them None&quot;</span>
+            <span class="p">)</span>
+
+        <span class="bp">self</span><span class="o">.</span><span class="n">_genus</span> <span class="o">=</span> <span class="n">g</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">orders</span><span class="p">))</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span> <span class="o">=</span> <span class="n">cusps</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span> <span class="o">=</span> <span class="n">traces</span>
+
+<div class="viewcode-block" id="SurfaceSignature.from_orbifold_orders">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.from_orbifold_orders">[docs]</a>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_orbifold_orders</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">periods</span><span class="p">,</span> <span class="n">cusps</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the signature of an orbifold given by its orbifold orders, i.e.,</span>
+<span class="sd">        Katok&#39;s form `(g; m_1, \dots, m_r; s)`.</span>
+
+<span class="sd">        INPUT:</span>
+
+<span class="sd">        - ``g`` -- a non-negative integer, the genus</span>
+
+<span class="sd">        - ``periods`` -- a sequence of integers `m_i \ge 2`; the cone points</span>
+<span class="sd">          of angle `2\pi/m_i`</span>
+
+<span class="sd">        - ``cusps`` -- a non-negative integer (default: ``0``); the number</span>
+<span class="sd">          `s` of cusps</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3, 7))</span>
+<span class="sd">            SurfaceSignature(g=0, cone_orders=(-6/7, -2/3, -1/2))</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3), cusps=1)</span>
+<span class="sd">            SurfaceSignature(g=0, cone_orders=(-2/3, -1/2), cusps=1)</span>
+
+<span class="sd">        The arguments can be Python integers::</span>
+
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(int(0), (int(2), int(3)))</span>
+<span class="sd">            SurfaceSignature(g=0, cone_orders=(-2/3, -1/2))</span>
+
+<span class="sd">        TESTS::</span>
+
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (1, 2))</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: the period 1 is not an integer at least 2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span><span class="p">,</span> <span class="n">ZZ</span>
+
+        <span class="n">orders</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">periods</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">m</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">ZZ</span> <span class="ow">or</span> <span class="n">m</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;the period </span><span class="si">{</span><span class="n">m</span><span class="si">}</span><span class="s2"> is not an integer at least 2&quot;</span><span class="p">)</span>
+            <span class="n">orders</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">QQ</span><span class="p">(</span><span class="n">m</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="n">orders</span><span class="p">,</span> <span class="n">cusps</span><span class="o">=</span><span class="n">cusps</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.genus">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.genus">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">genus</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the genus of this signature.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(2).genus()</span>
+<span class="sd">            2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_genus</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.cone_orders">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cone_orders">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">cone_orders</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the orders `k_i` of the cone points, sorted: the cone angles</span>
+<span class="sd">        are `2\pi (1 + k_i)`.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 8, 8)).cone_orders()</span>
+<span class="sd">            (-7/8, -7/8, -1/2)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.cone_angles">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cone_angles">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">cone_angles</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the angles of the cone points, as multiples of `2\pi`, in the</span>
+<span class="sd">        order of :meth:`cone_orders`.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 8, 8)).cone_angles()</span>
+<span class="sd">            (1/8, 1/8, 1/2)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">k</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.cusps">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.cusps">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">cusps</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the number of cusps of this signature.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (), cusps=3).cusps()</span>
+<span class="sd">            3</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.boundary_components">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.boundary_components">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">boundary_components</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the number of boundary components of this signature.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(0, boundary_traces=(15, 15, 15)).boundary_components()</span>
+<span class="sd">            3</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.boundary_traces">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.boundary_traces">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">boundary_traces</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the traces of the holonomy of the boundary components in</span>
+<span class="sd">        `\mathrm{SO}(2, 1)`, sorted, or ``None`` for each of them when the</span>
+<span class="sd">        surface is not hyperbolic (on a flat surface the holonomy has no such</span>
+<span class="sd">        invariant).</span>
+
+<span class="sd">        A hyperbolic isometry of translation length `\ell` has the trace</span>
+<span class="sd">        `t = 1 + 2 \cosh \ell` in `\mathrm{SO}(2, 1)`, an element of the base</span>
+<span class="sd">        ring of the surface. The trace of its lift to `\mathrm{SL}(2,</span>
+<span class="sd">        \mathbb{R})` is `\tau = \sqrt{t + 1}` and the length is `\ell =</span>
+<span class="sd">        \operatorname{arccosh}((t - 1)/2)`, which need a square root or a</span>
+<span class="sd">        transcendental function. A cusp, a parabolic isometry, would have</span>
+<span class="sd">        `t = 3`.</span>
+
+<span class="sd">        EXAMPLES:</span>
+
+<span class="sd">        The pair of pants glued from two right-angled regular hexagons has</span>
+<span class="sd">        three boundary components of length `\operatorname{arccosh} 7`::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: s = SurfaceSignature(0, boundary_traces=(15, 15, 15))</span>
+<span class="sd">            sage: s.boundary_traces()</span>
+<span class="sd">            (15, 15, 15)</span>
+<span class="sd">            sage: t = s.boundary_traces()[0]</span>
+<span class="sd">            sage: arccosh((t - 1) / 2)</span>
+<span class="sd">            arccosh(7)</span>
+
+<span class="sd">        The trace `t = 4` gives the `\mathrm{SL}(2, \mathbb{R})` trace</span>
+<span class="sd">        `\sqrt{5}`::</span>
+
+<span class="sd">            sage: t = 4</span>
+<span class="sd">            sage: sqrt(t + 1)</span>
+<span class="sd">            sqrt(5)</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.euler_characteristic">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.euler_characteristic">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">euler_characteristic</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the topological Euler characteristic `\chi(S) = 2 - 2g - c -</span>
+<span class="sd">        b` of this signature, where `c` is the number of cusps and `b` the</span>
+<span class="sd">        number of boundary components.</span>
+
+<span class="sd">        It does not depend on the cone orders: it is the</span>
+<span class="sd">        ``euler_characteristic()`` of a surface of this signature. See</span>
+<span class="sd">        :meth:`divisor_euler_characteristic` for the one of Troyanov.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3, 7)).euler_characteristic()</span>
+<span class="sd">            2</span>
+<span class="sd">            sage: SurfaceSignature(0, boundary_traces=(15, 15, 15)).euler_characteristic()</span>
+<span class="sd">            -1</span>
+<span class="sd">            sage: SurfaceSignature(1, cusps=2, boundary_traces=(15, 3)).euler_characteristic()</span>
+<span class="sd">            -4</span>
+
+<span class="sd">        The topological Euler characteristic of a translation surface, where</span>
+<span class="sd">        it differs from the divisor one::</span>
+
+<span class="sd">            sage: from flatsurf import translation_surfaces, hyperbolic_surfaces</span>
+<span class="sd">            sage: S = translation_surfaces.regular_octagon()</span>
+<span class="sd">            sage: S.signature().euler_characteristic()</span>
+<span class="sd">            -2</span>
+<span class="sd">            sage: S.signature().euler_characteristic() == S.euler_characteristic()</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: S = hyperbolic_surfaces.regular_octagon()</span>
+<span class="sd">            sage: S.signature().euler_characteristic()</span>
+<span class="sd">            -2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="mi">2</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">_genus</span> <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.divisor_euler_characteristic">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.divisor_euler_characteristic">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">divisor_euler_characteristic</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the divisor Euler characteristic `\chi(S, \beta) = 2 - 2g - c -</span>
+<span class="sd">        b + \sum k_i` of Troyanov of this signature, for the divisor `\beta =</span>
+<span class="sd">        \sum k_i p_i` of the cone points.</span>
+
+<span class="sd">        On an orbifold, where every cone angle is `2\pi/m_i`, it is the</span>
+<span class="sd">        orbifold Euler characteristic `2 - 2g - \sum (1 - 1/m_i) - c` of</span>
+<span class="sd">        Thurston. By the Gauss-Bonnet theorem, a hyperbolic surface has area</span>
+<span class="sd">        `-2 \pi \chi(S, \beta)` and a flat one has `\chi(S, \beta) = 0`, for</span>
+<span class="sd">        every cone angle and with geodesic boundary.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3, 7)).divisor_euler_characteristic()</span>
+<span class="sd">            -1/42</span>
+<span class="sd">            sage: SurfaceSignature(0, [-1/4] * 8).divisor_euler_characteristic()</span>
+<span class="sd">            0</span>
+<span class="sd">            sage: SurfaceSignature(0, boundary_traces=(15, 15, 15)).divisor_euler_characteristic()</span>
+<span class="sd">            -1</span>
+<span class="sd">            sage: SurfaceSignature(1, cusps=2, boundary_traces=(15, 3)).divisor_euler_characteristic()</span>
+<span class="sd">            -4</span>
+
+<span class="sd">        The octagons, flat and hyperbolic::</span>
+
+<span class="sd">            sage: from flatsurf import translation_surfaces, hyperbolic_surfaces</span>
+<span class="sd">            sage: translation_surfaces.regular_octagon().signature().divisor_euler_characteristic()</span>
+<span class="sd">            0</span>
+<span class="sd">            sage: hyperbolic_surfaces.regular_octagon().signature().divisor_euler_characteristic()</span>
+<span class="sd">            -2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">sage.all</span><span class="w"> </span><span class="kn">import</span> <span class="n">QQ</span>
+
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">euler_characteristic</span><span class="p">()</span> <span class="o">+</span> <span class="nb">sum</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="p">,</span> <span class="n">QQ</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.area">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.area">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">area</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the area of a hyperbolic surface of this signature, in units of</span>
+<span class="sd">        `2\pi`, i.e., `-\chi(S, \beta)`.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(2).area()</span>
+<span class="sd">            2</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="o">-</span><span class="bp">self</span><span class="o">.</span><span class="n">divisor_euler_characteristic</span><span class="p">()</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.geometry">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.geometry">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">geometry</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the geometry of the surfaces of this signature, from the sign</span>
+<span class="sd">        of :meth:`divisor_euler_characteristic`.</span>
+
+<span class="sd">        OUTPUT:</span>
+
+<span class="sd">        ``&quot;hyperbolic&quot;``, ``&quot;euclidean&quot;`` or ``&quot;spherical&quot;``, for a negative,</span>
+<span class="sd">        zero or positive divisor Euler characteristic.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(2).geometry()</span>
+<span class="sd">            &#39;hyperbolic&#39;</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3, 6)).geometry()</span>
+<span class="sd">            &#39;euclidean&#39;</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3, 5)).geometry()</span>
+<span class="sd">            &#39;spherical&#39;</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">chi</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">divisor_euler_characteristic</span><span class="p">()</span>
+        <span class="k">if</span> <span class="n">chi</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="s2">&quot;hyperbolic&quot;</span>
+        <span class="k">if</span> <span class="n">chi</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="s2">&quot;euclidean&quot;</span>
+        <span class="k">return</span> <span class="s2">&quot;spherical&quot;</span></div>
+
+
+<div class="viewcode-block" id="SurfaceSignature.orbifold_orders">
+<a class="viewcode-back" href="../../../geometry/signature.html#flatsurf.geometry.signature.SurfaceSignature.orbifold_orders">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">orbifold_orders</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return this signature as orbifold orders, Katok&#39;s form `(g; m_1,</span>
+<span class="sd">        \dots, m_r; s)`.</span>
+
+<span class="sd">        OUTPUT:</span>
+
+<span class="sd">        A triple ``(g, periods, s)``: the genus, the sorted tuple of the</span>
+<span class="sd">        orbifold orders `m_i`, with `k_i = 1/m_i - 1`, and the number of</span>
+<span class="sd">        cusps. A ``ValueError`` is raised if a cone angle is not `2\pi/m` for</span>
+<span class="sd">        an integer `m \ge 2`, or if there is a boundary.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(0, (-7/8, -1/2, -7/8)).orbifold_orders()</span>
+<span class="sd">            (0, (2, 8, 8), 0)</span>
+<span class="sd">            sage: SurfaceSignature.from_orbifold_orders(0, (2, 3), cusps=1).orbifold_orders()</span>
+<span class="sd">            (0, (2, 3), 1)</span>
+
+<span class="sd">        A cone angle that is not `2\pi/m`, or a boundary, has no orbifold</span>
+<span class="sd">        orders::</span>
+
+<span class="sd">            sage: SurfaceSignature(2, (2,)).orbifold_orders()</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: the cone order 2 is not 1/m - 1 for an integer m</span>
+<span class="sd">            sage: SurfaceSignature(0, boundary_traces=(15, 15, 15)).orbifold_orders()</span>
+<span class="sd">            Traceback (most recent call last):</span>
+<span class="sd">            ...</span>
+<span class="sd">            ValueError: a signature with boundary has no orbifold orders</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;a signature with boundary has no orbifold orders&quot;</span><span class="p">)</span>
+
+        <span class="n">periods</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="p">:</span>
+            <span class="n">angle</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">+</span> <span class="n">k</span>
+            <span class="k">if</span> <span class="n">angle</span><span class="o">.</span><span class="n">numerator</span><span class="p">()</span> <span class="o">!=</span> <span class="mi">1</span> <span class="ow">or</span> <span class="n">angle</span><span class="o">.</span><span class="n">denominator</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;the cone order </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2"> is not 1/m - 1 for an integer m&quot;</span><span class="p">)</span>
+            <span class="n">periods</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">angle</span><span class="o">.</span><span class="n">denominator</span><span class="p">())</span>
+
+        <span class="k">return</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_genus</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">periods</span><span class="p">)),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span><span class="p">)</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_repr_</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return a printable representation of this signature, which is valid</span>
+<span class="sd">        input and shows only the non-empty groups.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(2)</span>
+<span class="sd">            SurfaceSignature(g=2)</span>
+<span class="sd">            sage: SurfaceSignature(0, (2,), boundary_traces=(None, None))</span>
+<span class="sd">            SurfaceSignature(g=0, cone_orders=(2,), boundary_traces=(None, None))</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;SurfaceSignature(g=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_genus</span><span class="si">!r}</span><span class="s2">&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="p">:</span>
+            <span class="n">text</span> <span class="o">+=</span> <span class="sa">f</span><span class="s2">&quot;, cone_orders=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="si">!r}</span><span class="s2">&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span><span class="p">:</span>
+            <span class="n">text</span> <span class="o">+=</span> <span class="sa">f</span><span class="s2">&quot;, cusps=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span><span class="si">!r}</span><span class="s2">&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="p">:</span>
+            <span class="n">text</span> <span class="o">+=</span> <span class="sa">f</span><span class="s2">&quot;, boundary_traces=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="si">!r}</span><span class="s2">&quot;</span>
+        <span class="k">return</span> <span class="n">text</span> <span class="o">+</span> <span class="s2">&quot;)&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_key</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the data that determines this signature.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(1, (1,), boundary_traces=(3,))._key()</span>
+<span class="sd">            (1, (1,), 0, (3,))</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_genus</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cone_orders</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_cusps</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_boundary_traces</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return whether this signature is equal to ``other``.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(0, (-1/2,) * 4) == SurfaceSignature.from_orbifold_orders(0, (2, 2, 2, 2))</span>
+<span class="sd">            True</span>
+<span class="sd">            sage: SurfaceSignature(0, (-1/2,) * 4) == SurfaceSignature(0, (-1/2,) * 3)</span>
+<span class="sd">            False</span>
+<span class="sd">            sage: SurfaceSignature(0) == 0</span>
+<span class="sd">            False</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">SurfaceSignature</span><span class="p">):</span>
+            <span class="k">return</span> <span class="kc">False</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_key</span><span class="p">()</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">_key</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__ne__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return whether this signature is not equal to ``other``.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: SurfaceSignature(1) != SurfaceSignature(2)</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">return</span> <span class="ow">not</span> <span class="bp">self</span> <span class="o">==</span> <span class="n">other</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return a hash value for this signature.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.signature import SurfaceSignature</span>
+<span class="sd">            sage: hash(SurfaceSignature(0, (-1/2,) * 4)) == hash(SurfaceSignature.from_orbifold_orders(0, (2, 2, 2, 2)))</span>
+<span class="sd">            True</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="c1"># TODO: The hash of a boundary trace depends on its parent, while</span>
+        <span class="c1"># equality does not: SurfaceSignature(0, boundary_traces=(15, 15, 15))</span>
+        <span class="c1"># compares equal to the same signature with traces AA(15), but</span>
+        <span class="c1"># hash(AA(15)) differs from hash(15). Missing: a hash of the traces</span>
+        <span class="c1"># that does not depend on their parent, for instance through their</span>
+        <span class="c1"># minimal polynomials, or one that hashes only the topological part of</span>
+        <span class="c1"># the key.</span>
+        <span class="k">return</span> <span class="nb">hash</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_key</span><span class="p">())</span></div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By the sage-flatsurf authors
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2016-2025, the sage-flatsurf authors.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -1,0 +1,1484 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flatsurf.geometry.categories.hyperbolic_cone_surfaces &#8212; sage-flatsurf 0.8.0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyter-sphinx.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/thebelab.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../_static/jupyter_execute.css?v=1d0c7212" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../../../../_static/documentation_options.js?v=d6acfc83"></script>
+    <script src="../../../../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../../../_static/thebelab-helper.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/flatsurf/geometry/categories/hyperbolic_cone_surfaces';</script>
+    <link rel="index" title="Index" href="../../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../../_static/logo.svg" class="logo__image only-light" alt="sage-flatsurf 0.8.0 documentation - Home"/>
+    <script>document.write(`<img src="../../../../_static/logo.svg" class="logo__image only-dark" alt="sage-flatsurf 0.8.0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://flatsurf.github.io" title="flatsurf" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="https://flatsurf.github.io/assets/logo.svg" class="icon-link-image" alt="flatsurf"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/flatsurf/sage-flatsurf" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://sagemath.zulipchat.com/#narrow/channel/271193-flatsurf" title="Zulip" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-regular fa-comments fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Zulip</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../../install.html">Installing sage-flatsurf</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../developer.html">The Developer’s Guide for sage-flatsurf</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/tour.html">A Tour of the flatsurf Suite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/graphics_configuration.html">Graphics Configuration</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/rel_deformations.html">Relative Period Deformations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/saddle_connections.html">Working with Saddle Connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/apisa_wright.html">Exploring Orbit Closures</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/siegel_veech.html">Siegel-Veech Constants</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/straight_line_flow.html">Straight-Line Flow</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/warwick-2017.html">Notes from the Warwick EPSRC Symposium on “Computation in geometric topology”</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../examples/boshernitzan_conjecture.html">Boshernitzan’s Conjectures</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="../../../../cache.html">The flatsurf.cache Module</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../features.html">The flatsurf.features Module</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/chamanara.html"><code class="docutils literal notranslate"><span class="pre">chamanara</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/circle.html"><code class="docutils literal notranslate"><span class="pre">circle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/cohomology.html"><code class="docutils literal notranslate"><span class="pre">cohomology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/euclidean.html"><code class="docutils literal notranslate"><span class="pre">euclidean</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/mappings.html"><code class="docutils literal notranslate"><span class="pre">mappings</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/mega_wollmilchsau.html"><code class="docutils literal notranslate"><span class="pre">mega_wollmilchsau</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/minimal_cover.html"><code class="docutils literal notranslate"><span class="pre">minimal_cover</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/origami.html"><code class="docutils literal notranslate"><span class="pre">origami</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/tangent_bundle.html"><code class="docutils literal notranslate"><span class="pre">tangent_bundle</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/thurston_veech.html"><code class="docutils literal notranslate"><span class="pre">thurston_veech</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/veech_group.html"><code class="docutils literal notranslate"><span class="pre">veech_group</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/similarity_surfaces.html"><code class="docutils literal notranslate"><span class="pre">similarity_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/surface_category.html"><code class="docutils literal notranslate"><span class="pre">surface_category</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/topological_surfaces.html"><code class="docutils literal notranslate"><span class="pre">topological_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/categories/translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">translation_surfaces</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../geometry/pyflatsurf.html">The flatsurf.geometry.pyflatsurf Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/pyflatsurf/conversion.html"><code class="docutils literal notranslate"><span class="pre">conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/pyflatsurf/morphism.html"><code class="docutils literal notranslate"><span class="pre">morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../geometry/pyflatsurf/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../../../graphical.html">The flatsurf.graphical Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../graphical/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../graphical/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../graphical/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../graphical/surface_point.html"><code class="docutils literal notranslate"><span class="pre">surface_point</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../graphical/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for flatsurf.geometry.categories.hyperbolic_cone_surfaces</h1><div class="highlight"><pre>
+<span></span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">The category of hyperbolic cone surfaces.</span>
+
+<span class="sd">A hyperbolic cone surface is a surface that can be built by gluing compact</span>
+<span class="sd">polygons of the hyperbolic plane along their edges with isometries. The</span>
+<span class="sd">metric is hyperbolic away from the vertices, which can be cone points of any</span>
+<span class="sd">total angle.</span>
+
+<span class="sd">Two geodesic segments of the hyperbolic plane are related by an isometry only</span>
+<span class="sd">when they have the same length, so there is no hyperbolic counterpart of the</span>
+<span class="sd">gluings of edges of different lengths by similarities: the edges glued to each</span>
+<span class="sd">other have the same length. On an oriented surface, the gluing is the unique</span>
+<span class="sd">orientation preserving isometry that sends one edge onto the other one with</span>
+<span class="sd">reverse orientation.</span>
+
+<span class="sd">See :mod:`flatsurf.geometry.categories` for a general description of the</span>
+<span class="sd">category framework in sage-flatsurf.</span>
+
+<span class="sd">EXAMPLES:</span>
+
+<span class="sd">A sphere with three cone points, glued from a Lambert quadrilateral::</span>
+
+<span class="sd">    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">    sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">    sage: P = H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)])</span>
+<span class="sd">    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">    sage: S.add_polygon(P)</span>
+<span class="sd">    0</span>
+<span class="sd">    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">    sage: S.set_immutable()</span>
+
+<span class="sd">    sage: from flatsurf.geometry.categories import HyperbolicConeSurfaces</span>
+<span class="sd">    sage: S in HyperbolicConeSurfaces()</span>
+<span class="sd">    True</span>
+
+<span class="sd">&quot;&quot;&quot;</span>
+
+<span class="c1"># ####################################################################</span>
+<span class="c1">#  This file is part of sage-flatsurf.</span>
+<span class="c1">#</span>
+<span class="c1">#        Copyright (C) 2026 Vincent Delecroix</span>
+<span class="c1">#                      2023-2023 Julian Rüth</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is free software: you can redistribute it and/or modify</span>
+<span class="c1">#  it under the terms of the GNU General Public License as published by</span>
+<span class="c1">#  the Free Software Foundation, either version 2 of the License, or</span>
+<span class="c1">#  (at your option) any later version.</span>
+<span class="c1">#</span>
+<span class="c1">#  sage-flatsurf is distributed in the hope that it will be useful,</span>
+<span class="c1">#  but WITHOUT ANY WARRANTY; without even the implied warranty of</span>
+<span class="c1">#  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the</span>
+<span class="c1">#  GNU General Public License for more details.</span>
+<span class="c1">#</span>
+<span class="c1">#  You should have received a copy of the GNU General Public License</span>
+<span class="c1">#  along with sage-flatsurf. If not, see &lt;https://www.gnu.org/licenses/&gt;.</span>
+<span class="c1"># ####################################################################</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.cache</span><span class="w"> </span><span class="kn">import</span> <span class="n">cached_surface_method</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories.surface_category</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+    <span class="n">SurfaceCategory</span><span class="p">,</span>
+    <span class="n">SurfaceCategoryWithAxiom</span><span class="p">,</span>
+<span class="p">)</span>
+
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">HyperbolicConeSurfaces</span><span class="p">(</span><span class="n">SurfaceCategory</span><span class="p">):</span>
+<span class="w">    </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    The category of surfaces built by gluing compact polygons of the</span>
+<span class="sd">    hyperbolic plane with isometries on the edges.</span>
+
+<span class="sd">    EXAMPLES::</span>
+
+<span class="sd">        sage: from flatsurf.geometry.categories import HyperbolicConeSurfaces</span>
+<span class="sd">        sage: HyperbolicConeSurfaces()</span>
+<span class="sd">        Category of hyperbolic cone surfaces</span>
+<span class="sd">        sage: HyperbolicConeSurfaces().Oriented().FiniteType()</span>
+<span class="sd">        Category of finite type oriented hyperbolic cone surfaces</span>
+
+<span class="sd">    &quot;&quot;&quot;</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.super_categories">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.super_categories">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">super_categories</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Return the categories that a hyperbolic cone surface is also always a</span>
+<span class="sd">        member of.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.categories import HyperbolicConeSurfaces</span>
+<span class="sd">            sage: HyperbolicConeSurfaces().super_categories()</span>
+<span class="sd">            [Category of cone surfaces]</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.categories.common_cone_surfaces</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConeSurfaces</span>
+
+        <span class="k">return</span> <span class="p">[</span><span class="n">ConeSurfaces</span><span class="p">()]</span></div>
+
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.ParentMethods">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods">[docs]</a>
+    <span class="k">class</span><span class="w"> </span><span class="nc">ParentMethods</span><span class="p">:</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Provides methods available to all hyperbolic cone surfaces.</span>
+
+<span class="sd">        If you want to add functionality for such surfaces you most likely</span>
+<span class="sd">        want to put it here.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.ParentMethods.hyperbolic_plane">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods.hyperbolic_plane">[docs]</a>
+        <span class="k">def</span><span class="w"> </span><span class="nf">hyperbolic_plane</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return the hyperbolic plane that the polygons of this surface live</span>
+<span class="sd">            in.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.hyperbolic_plane()</span>
+<span class="sd">                Hyperbolic Plane over Rational Field</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPlane</span>
+
+            <span class="k">return</span> <span class="n">HyperbolicPlane</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">())</span></div>
+
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_polygon_coordinates</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">point</span><span class="p">,</span> <span class="n">ring</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return ``point`` in the coordinates of the polygon ``label``,</span>
+<span class="sd">            i.e., its coordinates in the Klein model.</span>
+
+<span class="sd">            This is a helper method for</span>
+<span class="sd">            :class:`~flatsurf.geometry.surface_objects.SurfacePoint` which</span>
+<span class="sd">            turns the coordinates provided by the user into the immutable</span>
+<span class="sd">            vectors that the polygons of this surface work with.</span>
+
+<span class="sd">            INPUT:</span>
+
+<span class="sd">            - ``label`` -- a polygon label</span>
+
+<span class="sd">            - ``point`` -- a point of the hyperbolic plane, or its coordinates</span>
+<span class="sd">              in the Klein model as a pair or a vector</span>
+
+<span class="sd">            - ``ring`` -- a ring or ``None`` (default: ``None``); the ring</span>
+<span class="sd">              of the coordinates, the base ring of this surface if ``None``</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: p = S._polygon_coordinates(0, (1/4, 0))</span>
+<span class="sd">                sage: p</span>
+<span class="sd">                (1/4, 0)</span>
+<span class="sd">                sage: p.is_immutable()</span>
+<span class="sd">                True</span>
+<span class="sd">                sage: S._polygon_coordinates(0, H(2*I))</span>
+<span class="sd">                (0, 3/5)</span>
+<span class="sd">                sage: S._polygon_coordinates(0, (1/4, 0), ring=AA).parent()</span>
+<span class="sd">                Vector space of dimension 2 over Algebraic Real Field</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic</span><span class="w"> </span><span class="kn">import</span> <span class="n">HyperbolicPoint</span>
+
+            <span class="k">if</span> <span class="n">ring</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">ring</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+
+            <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">point</span><span class="p">,</span> <span class="n">HyperbolicPoint</span><span class="p">):</span>
+                <span class="n">point</span> <span class="o">=</span> <span class="n">point</span><span class="o">.</span><span class="n">coordinates</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">)</span>
+
+            <span class="n">point</span> <span class="o">=</span> <span class="p">(</span><span class="n">ring</span><span class="o">**</span><span class="mi">2</span><span class="p">)(</span><span class="n">point</span><span class="p">)</span>
+            <span class="n">point</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+            <span class="k">return</span> <span class="n">point</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_polygon_point</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">coordinates</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return the point of the hyperbolic plane with the Klein</span>
+<span class="sd">            ``coordinates`` in the polygon ``label``.</span>
+
+<span class="sd">            This is the inverse of :meth:`_polygon_coordinates`.</span>
+
+<span class="sd">            INPUT:</span>
+
+<span class="sd">            - ``label`` -- a polygon label</span>
+
+<span class="sd">            - ``coordinates`` -- an immutable vector as returned by</span>
+<span class="sd">              :meth:`_polygon_coordinates`</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S._polygon_point(0, vector((0, 3/5)))</span>
+<span class="sd">                2*I</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="n">x</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">coordinates</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">()</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">,</span> <span class="n">check</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_edge_midpoint</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return the Klein coordinates of the hyperbolic midpoint of the</span>
+<span class="sd">            ``edge`` of the polygon ``label``.</span>
+
+<span class="sd">            This is a helper method for</span>
+<span class="sd">            :meth:`~flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.ParentMethods.orbifold_points`.</span>
+
+<span class="sd">            INPUT:</span>
+
+<span class="sd">            - ``label`` -- a polygon label</span>
+
+<span class="sd">            - ``edge`` -- an edge index of that polygon</span>
+
+<span class="sd">            OUTPUT:</span>
+
+<span class="sd">            A vector over the base ring. A :class:`ValueError` is raised if the</span>
+<span class="sd">            midpoint is not defined over the base ring, which does not happen</span>
+<span class="sd">            for an edge glued to itself.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(11/13, 0), (3/5, 2/5), (1/7, 0)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S._edge_midpoint(0, 2)</span>
+<span class="sd">                (3/5, 0)</span>
+
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S._edge_midpoint(0, 0)</span>
+<span class="sd">                Traceback (most recent call last):</span>
+<span class="sd">                ...</span>
+<span class="sd">                ValueError: isometry is not defined over Rational Field; adjoin a square root of 4/3</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="n">segment_midpoint</span>
+
+            <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+            <span class="k">return</span> <span class="n">segment_midpoint</span><span class="p">(</span>
+                <span class="n">polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">edge</span><span class="p">),</span> <span class="n">polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">edge</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span> <span class="n">ring</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+            <span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.ParentMethods.some_elements">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods.some_elements">[docs]</a>
+        <span class="k">def</span><span class="w"> </span><span class="nf">some_elements</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return some typical points of this surface (for testing): a point</span>
+<span class="sd">            in the interior of each of the first polygons, a point in the</span>
+<span class="sd">            interior of each self-glued or unglued edge of these polygons,</span>
+<span class="sd">            then the vertices.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                sage: S.set_immutable()</span>
+<span class="sd">                sage: points = list(S.some_elements())</span>
+<span class="sd">                sage: points[0]</span>
+<span class="sd">                Point (1/4, 1/4) of polygon 0</span>
+<span class="sd">                sage: len(points)</span>
+<span class="sd">                4</span>
+
+<span class="sd">            The unglued edges contribute a point each::</span>
+
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                sage: S.set_immutable()</span>
+<span class="sd">                sage: list(S.some_elements())</span>
+<span class="sd">                [Point (1/4, 1/4) of polygon 0,</span>
+<span class="sd">                 Point (1/2, 1/4) of polygon 0,</span>
+<span class="sd">                 Point (1/4, 1/2) of polygon 0,</span>
+<span class="sd">                 Vertex 0 of polygon 0,</span>
+<span class="sd">                 Vertex 1 of polygon 0,</span>
+<span class="sd">                 Vertex 2 of polygon 0]</span>
+
+<span class="sd">            For a non-convex polygon, the point is taken near a convex</span>
+<span class="sd">            corner::</span>
+
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, -1/2), (1/2, 1/2), (0, 0), (-1/2, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.an_element()</span>
+<span class="sd">                Point (-1/6, 0) of polygon 0</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">itertools</span><span class="w"> </span><span class="kn">import</span> <span class="n">islice</span>
+
+            <span class="kn">from</span><span class="w"> </span><span class="nn">sage.modules.free_module_element</span><span class="w"> </span><span class="kn">import</span> <span class="n">vector</span>
+
+            <span class="n">labels</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">islice</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">labels</span><span class="p">(),</span> <span class="mi">32</span><span class="p">))</span>
+
+            <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">:</span>
+                <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+                <span class="n">vertices</span> <span class="o">=</span> <span class="p">[</span>
+                    <span class="n">vector</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">coordinates</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">))</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">polygon</span><span class="o">.</span><span class="n">vertices</span><span class="p">()</span>
+                <span class="p">]</span>
+                <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">vertices</span><span class="p">)</span>
+
+                <span class="k">if</span> <span class="n">polygon</span><span class="o">.</span><span class="n">is_convex</span><span class="p">():</span>
+                    <span class="c1"># Convexity in the Klein model is Euclidean convexity, so</span>
+                    <span class="c1"># the average of the vertices is inside.</span>
+                    <span class="n">point</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">vertices</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="c1"># The lowest of the leftmost vertices is a strictly convex</span>
+                    <span class="c1"># corner, so the polygon contains a neighbourhood of that</span>
+                    <span class="c1"># corner in the cone spanned by its two sides.</span>
+                    <span class="n">corner</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">vertices</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="nb">tuple</span><span class="p">)</span>
+                    <span class="n">i</span> <span class="o">=</span> <span class="n">vertices</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">corner</span><span class="p">)</span>
+                    <span class="n">direction</span> <span class="o">=</span> <span class="p">(</span><span class="n">vertices</span><span class="p">[</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">corner</span><span class="p">)</span> <span class="o">+</span> <span class="p">(</span>
+                        <span class="n">vertices</span><span class="p">[(</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">n</span><span class="p">]</span> <span class="o">-</span> <span class="n">corner</span>
+                    <span class="p">)</span>
+                    <span class="n">t</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="mi">3</span>
+                    <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+                        <span class="n">point</span> <span class="o">=</span> <span class="n">corner</span> <span class="o">+</span> <span class="n">t</span> <span class="o">*</span> <span class="n">direction</span>
+                        <span class="k">if</span> <span class="n">polygon</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">(</span><span class="n">point</span><span class="p">)</span><span class="o">.</span><span class="n">is_in_interior</span><span class="p">():</span>
+                            <span class="k">break</span>
+                        <span class="n">t</span> <span class="o">/=</span> <span class="mi">2</span>
+
+                <span class="k">yield</span> <span class="bp">self</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">point</span><span class="p">)</span>  <span class="c1"># pylint: disable=not-callable</span>
+
+            <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">:</span>
+                <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+                <span class="n">vertices</span> <span class="o">=</span> <span class="p">[</span>
+                    <span class="n">vector</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">coordinates</span><span class="p">(</span><span class="n">model</span><span class="o">=</span><span class="s2">&quot;klein&quot;</span><span class="p">))</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">polygon</span><span class="o">.</span><span class="n">vertices</span><span class="p">()</span>
+                <span class="p">]</span>
+                <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">vertices</span><span class="p">)</span>
+
+                <span class="k">for</span> <span class="n">e</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+                    <span class="n">opposite</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">opposite</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">opposite</span> <span class="o">==</span> <span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">e</span><span class="p">):</span>
+                        <span class="c1"># Geodesics are Euclidean segments in the Klein model.</span>
+                        <span class="k">yield</span> <span class="bp">self</span><span class="p">(</span>  <span class="c1"># pylint: disable=not-callable</span>
+                            <span class="n">label</span><span class="p">,</span> <span class="p">(</span><span class="n">vertices</span><span class="p">[</span><span class="n">e</span><span class="p">]</span> <span class="o">+</span> <span class="n">vertices</span><span class="p">[(</span><span class="n">e</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">%</span> <span class="n">n</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+                        <span class="p">)</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_finite_type</span><span class="p">():</span>
+                <span class="k">yield from</span> <span class="bp">self</span><span class="o">.</span><span class="n">vertices</span><span class="p">()</span></div>
+
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_describe_surface</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return a string describing this kind of surface.</span>
+
+<span class="sd">            This is a helper method for ``_repr_``.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S._describe_surface()</span>
+<span class="sd">                &#39;Hyperbolic Surface with boundary&#39;</span>
+<span class="sd">                sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                sage: S.set_immutable()</span>
+<span class="sd">                sage: S._describe_surface()</span>
+<span class="sd">                &#39;Genus 0 Hyperbolic Surface&#39;</span>
+
+<span class="sd">            ::</span>
+
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                1</span>
+<span class="sd">                sage: S._describe_surface()</span>
+<span class="sd">                &#39;Disconnected Surface&#39;</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_finite_type</span><span class="p">():</span>
+                <span class="k">return</span> <span class="s2">&quot;Surface built from infinitely many polygons&quot;</span>
+
+            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_connected</span><span class="p">():</span>
+                <span class="k">return</span> <span class="s2">&quot;Disconnected Surface&quot;</span>
+
+            <span class="n">description</span> <span class="o">=</span> <span class="s2">&quot;Hyperbolic Surface&quot;</span>
+
+            <span class="c1"># The genus is only provided by the categories of connected</span>
+            <span class="c1"># surfaces without boundary, i.e., not for mutable surfaces.</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">genus</span> <span class="ow">is</span> <span class="ow">not</span> <span class="bp">NotImplemented</span><span class="p">:</span>
+                <span class="n">description</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;Genus </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">genus</span><span class="p">()</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">description</span><span class="si">}</span><span class="s2">&quot;</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_with_boundary</span><span class="p">():</span>
+                <span class="n">description</span> <span class="o">+=</span> <span class="s2">&quot; with boundary&quot;</span>
+
+            <span class="k">return</span> <span class="n">description</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_mismatched_gluing</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Return the first pair of glued edges of this surface that do not</span>
+<span class="sd">            have the same length, or ``None`` if there is none.</span>
+
+<span class="sd">            For a surface of infinite type, only the edges of the first 32</span>
+<span class="sd">            polygons are considered.</span>
+
+<span class="sd">            OUTPUT:</span>
+
+<span class="sd">            A pair of pairs (polygon label, edge index) or ``None``.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                sage: S._mismatched_gluing() is None</span>
+<span class="sd">                True</span>
+
+<span class="sd">                sage: from flatsurf.geometry.surface import MutablePolygonalSurface</span>
+<span class="sd">                sage: MutablePolygonalSurface.glue(S, (0, 1), (0, 0))</span>
+<span class="sd">                sage: S._mismatched_gluing()</span>
+<span class="sd">                ((0, 0), (0, 1))</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">itertools</span><span class="w"> </span><span class="kn">import</span> <span class="n">islice</span>
+
+            <span class="n">labels</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">labels</span><span class="p">()</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_finite_type</span><span class="p">():</span>
+                <span class="n">labels</span> <span class="o">=</span> <span class="n">islice</span><span class="p">(</span><span class="n">labels</span><span class="p">,</span> <span class="mi">32</span><span class="p">)</span>
+
+            <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">:</span>
+                <span class="n">sides</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">_cosh2_sides</span><span class="p">()</span>
+                <span class="k">for</span> <span class="n">edge</span><span class="p">,</span> <span class="n">cosh2</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">sides</span><span class="p">):</span>
+                    <span class="n">cross</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">cross</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                        <span class="k">continue</span>
+
+                    <span class="n">cross_label</span><span class="p">,</span> <span class="n">cross_edge</span> <span class="o">=</span> <span class="n">cross</span>
+                    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">cross_label</span><span class="p">)</span><span class="o">.</span><span class="n">_cosh2_sides</span><span class="p">()[</span><span class="n">cross_edge</span><span class="p">]</span> <span class="o">!=</span> <span class="n">cosh2</span><span class="p">:</span>
+                        <span class="k">return</span> <span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">),</span> <span class="n">cross</span>
+
+            <span class="k">return</span> <span class="kc">None</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">_test_edge_lengths</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">):</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Verify that the edges glued to each other have the same length.</span>
+
+<span class="sd">            The test is skipped for mutable surfaces, which may go through</span>
+<span class="sd">            states with mismatched gluings while they are built. A mutable</span>
+<span class="sd">            :class:`~flatsurf.geometry.hyperbolic_surface.MutableOrientedHyperbolicSurface`</span>
+<span class="sd">            is tested anyway: its ``glue()`` refuses such gluings, so the</span>
+<span class="sd">            property holds in every state.</span>
+
+<span class="sd">            EXAMPLES::</span>
+
+<span class="sd">                sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                0</span>
+<span class="sd">                sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                sage: S._test_edge_lengths()</span>
+
+<span class="sd">            The test fails on a surface glued with the shared method, which</span>
+<span class="sd">            does not check the lengths::</span>
+
+<span class="sd">                sage: from flatsurf.geometry.surface import MutablePolygonalSurface</span>
+<span class="sd">                sage: MutablePolygonalSurface.glue(S, (0, 1), (0, 0))</span>
+<span class="sd">                sage: S._test_edge_lengths()</span>
+<span class="sd">                Traceback (most recent call last):</span>
+<span class="sd">                ...</span>
+<span class="sd">                AssertionError: ((0, 0), (0, 1)) is not None</span>
+
+<span class="sd">            &quot;&quot;&quot;</span>
+            <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_surface</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+                <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">,</span>
+            <span class="p">)</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_mutable</span><span class="p">()</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span>
+                <span class="bp">self</span><span class="p">,</span> <span class="n">MutableOrientedHyperbolicSurface</span>
+            <span class="p">):</span>
+                <span class="k">return</span>
+
+            <span class="n">tester</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tester</span><span class="p">(</span><span class="o">**</span><span class="n">options</span><span class="p">)</span>
+
+            <span class="n">tester</span><span class="o">.</span><span class="n">assertIsNone</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_mismatched_gluing</span><span class="p">())</span></div>
+
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.Oriented">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented">[docs]</a>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Oriented</span><span class="p">(</span><span class="n">SurfaceCategoryWithAxiom</span><span class="p">):</span>
+<span class="w">        </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        The category of hyperbolic cone surfaces whose orientation is</span>
+<span class="sd">        compatible with the orientation of the hyperbolic plane that their</span>
+<span class="sd">        polygons live in.</span>
+
+<span class="sd">        EXAMPLES::</span>
+
+<span class="sd">            sage: from flatsurf.geometry.categories import HyperbolicConeSurfaces</span>
+<span class="sd">            sage: HyperbolicConeSurfaces().Oriented()</span>
+<span class="sd">            Category of oriented hyperbolic cone surfaces</span>
+
+<span class="sd">        &quot;&quot;&quot;</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.Oriented.ParentMethods">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods">[docs]</a>
+        <span class="k">class</span><span class="w"> </span><span class="nc">ParentMethods</span><span class="p">:</span>
+<span class="w">            </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">            Provides methods available to all oriented hyperbolic cone</span>
+<span class="sd">            surfaces.</span>
+
+<span class="sd">            If you want to add functionality for such surfaces you most likely</span>
+<span class="sd">            want to put it here.</span>
+<span class="sd">            &quot;&quot;&quot;</span>
+
+            <span class="k">def</span><span class="w"> </span><span class="nf">_empty_mutable_surface</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return an empty mutable surface in the hyperbolic plane of this</span>
+<span class="sd">                surface, in which surfaces of the same geometry are built.</span>
+
+<span class="sd">                The plane is kept with its quadratic form, so that the</span>
+<span class="sd">                polygons of this surface can be added to the new surface.</span>
+
+<span class="sd">                EXAMPLES::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(H3)</span>
+<span class="sd">                    sage: S.add_polygon(H3.polygon(vertices=[(0, 0), (1/2, -1/2), (3/4, 0), (1/2, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+<span class="sd">                    sage: T = S._empty_mutable_surface()</span>
+<span class="sd">                    sage: T</span>
+<span class="sd">                    Empty Surface</span>
+<span class="sd">                    sage: T.is_mutable()</span>
+<span class="sd">                    True</span>
+<span class="sd">                    sage: T.hyperbolic_plane() is H3</span>
+<span class="sd">                    True</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_surface</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+                    <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">,</span>
+                <span class="p">)</span>
+
+                <span class="k">return</span> <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">())</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.Oriented.ParentMethods.change_ring">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.change_ring">[docs]</a>
+            <span class="k">def</span><span class="w"> </span><span class="nf">change_ring</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ring</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return an immutable copy of this surface over ``ring``.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``ring`` -- a ring; the Klein coordinates of the vertices</span>
+<span class="sd">                  of the polygons and the side pairings must lie in it</span>
+
+<span class="sd">                EXAMPLES:</span>
+
+<span class="sd">                A surface over a number field copied to ``AA`` and back::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: K.&lt;r&gt; = NumberField(x^4 + 32*x^2 - 32, embedding=AA(12*AA(2).sqrt() - 16).sqrt())</span>
+<span class="sd">                    sage: s2 = r^2/12 + 4/3</span>
+<span class="sd">                    sage: cos = [1, s2/2, 0, -s2/2, -1, -s2/2, 0, s2/2]</span>
+<span class="sd">                    sage: sin = [0, s2/2, 1, s2/2, 0, -s2/2, -1, -s2/2]</span>
+<span class="sd">                    sage: P = HyperbolicPlane(K).polygon(vertices=[(r * c, r * s) for c, s in zip(cos, sin)])</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(K)</span>
+<span class="sd">                    sage: S.add_polygon(P)</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: for i in range(4):</span>
+<span class="sd">                    ....:     S.glue((0, i), (0, i + 4))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+
+<span class="sd">                    sage: T = S.change_ring(AA)</span>
+<span class="sd">                    sage: T.base_ring()</span>
+<span class="sd">                    Algebraic Real Field</span>
+<span class="sd">                    sage: T.polygon(0).base_ring()</span>
+<span class="sd">                    Algebraic Real Field</span>
+<span class="sd">                    sage: T.edge_transformation(0, 0).trace()</span>
+<span class="sd">                    22.31370849898476?</span>
+<span class="sd">                    sage: U = T.change_ring(K)</span>
+<span class="sd">                    sage: U.polygon(0) == P</span>
+<span class="sd">                    True</span>
+<span class="sd">                    sage: U.edge_transformation(0, 0).trace()</span>
+<span class="sd">                    2/3*r^2 + 65/3</span>
+
+<span class="sd">                The copy is made even when the ring is the base ring::</span>
+
+<span class="sd">                    sage: S.change_ring(S.base_ring()) is S</span>
+<span class="sd">                    False</span>
+
+<span class="sd">                The coordinates must lie in the ring::</span>
+
+<span class="sd">                    sage: T.change_ring(QQ)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: the coordinates of polygon 0 do not lie in Rational Field</span>
+<span class="sd">                    sage: S.change_ring(QQ)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: the coordinates of polygon 0 do not lie in Rational Field</span>
+
+<span class="sd">                So must the side pairings::</span>
+
+<span class="sd">                    sage: Q = HyperbolicPlane(QQ).polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)])</span>
+<span class="sd">                    sage: L = MutableOrientedHyperbolicSurface(AA)</span>
+<span class="sd">                    sage: L.add_polygon(Q)</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: L.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: L.change_ring(QQ).polygon(0)</span>
+<span class="sd">                    Hyperbolic polygon with vertices [I, (1/2, 0), (1/2, 1/2), (0, 1/2)]</span>
+<span class="sd">                    sage: L.&lt;s&gt; = NumberField(x^2 - 3, embedding=AA(3).sqrt())</span>
+<span class="sd">                    sage: M = MutableOrientedHyperbolicSurface(L)</span>
+<span class="sd">                    sage: M.add_polygon(Q.change_ring(L))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: M.glue((0, 0), (0, 0))</span>
+<span class="sd">                    sage: M.edge_transformation(0, 0)</span>
+<span class="sd">                    [-2/3*s      0  1/3*s]</span>
+<span class="sd">                    [     0     -1      0]</span>
+<span class="sd">                    [-1/3*s      0  2/3*s]</span>
+<span class="sd">                    sage: M.change_ring(QQ)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: cannot glue edge 0 of polygon 0 to edge 0 of polygon 0: isometry is not defined over Rational Field; adjoin a square root of 4/3</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_finite_type</span><span class="p">():</span>
+                    <span class="k">raise</span> <span class="ne">NotImplementedError</span><span class="p">(</span>
+                        <span class="s2">&quot;change_ring is only implemented for surfaces of finite type&quot;</span>
+                    <span class="p">)</span>
+
+                <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_surface</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+                    <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">,</span>
+                <span class="p">)</span>
+
+                <span class="c1"># A surface of the form x^2 + y^2 - z^2 stores no plane and is</span>
+                <span class="c1"># copied from the ring alone: hyperbolic_plane() would build a</span>
+                <span class="c1"># plane over the base ring, which some rings, such as CC, have</span>
+                <span class="c1"># not.</span>
+                <span class="n">plane</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">&quot;_hyperbolic_plane&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+                <span class="n">S</span> <span class="o">=</span> <span class="n">MutableOrientedHyperbolicSurface</span><span class="p">(</span>
+                    <span class="n">ring</span> <span class="k">if</span> <span class="n">plane</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">plane</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">ring</span><span class="p">)</span>
+                <span class="p">)</span>
+
+                <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">labels</span><span class="p">():</span>
+                    <span class="k">try</span><span class="p">:</span>
+                        <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">ring</span><span class="p">)</span>
+                    <span class="k">except</span> <span class="p">(</span><span class="ne">TypeError</span><span class="p">,</span> <span class="ne">ValueError</span><span class="p">)</span> <span class="k">as</span> <span class="n">error</span><span class="p">:</span>
+                        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                            <span class="sa">f</span><span class="s2">&quot;the coordinates of polygon </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2"> do not lie in </span><span class="si">{</span><span class="n">ring</span><span class="si">}</span><span class="s2">&quot;</span>
+                        <span class="p">)</span> <span class="kn">from</span><span class="w"> </span><span class="nn">error</span>
+                    <span class="n">S</span><span class="o">.</span><span class="n">add_polygon</span><span class="p">(</span><span class="n">polygon</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">label</span><span class="p">)</span>
+
+                <span class="c1"># Each gluing is seen from both of its edges; glue it once.</span>
+                <span class="n">done</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+                <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">labels</span><span class="p">():</span>
+                    <span class="k">for</span> <span class="n">edge</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">vertices</span><span class="p">())):</span>
+                        <span class="n">cross</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span>
+                        <span class="k">if</span> <span class="n">cross</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span> <span class="ow">in</span> <span class="n">done</span><span class="p">:</span>
+                            <span class="k">continue</span>
+                        <span class="n">done</span><span class="o">.</span><span class="n">add</span><span class="p">((</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">))</span>
+                        <span class="n">done</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">cross</span><span class="p">)</span>
+                        <span class="n">S</span><span class="o">.</span><span class="n">glue</span><span class="p">((</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">),</span> <span class="n">cross</span><span class="p">)</span>
+
+                <span class="n">S</span><span class="o">.</span><span class="n">set_immutable</span><span class="p">()</span>
+                <span class="k">return</span> <span class="n">S</span></div>
+
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.Oriented.ParentMethods.edge_transformation">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.edge_transformation">[docs]</a>
+            <span class="k">def</span><span class="w"> </span><span class="nf">edge_transformation</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return the orientation preserving isometry that sends the</span>
+<span class="sd">                ``edge`` of the polygon ``label`` to the edge it is glued to.</span>
+
+<span class="sd">                The start of the edge is sent to the end of the opposite edge</span>
+<span class="sd">                and its end to the start of the opposite edge.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``label`` -- a polygon label</span>
+
+<span class="sd">                - ``edge`` -- an edge index of that polygon</span>
+
+<span class="sd">                OUTPUT:</span>
+
+<span class="sd">                A :class:`~flatsurf.geometry.hyperbolic_isometry.HyperbolicIsometry`</span>
+<span class="sd">                over the base ring of this surface, of the group of the</span>
+<span class="sd">                quadratic form of</span>
+<span class="sd">                :meth:`~flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.ParentMethods.hyperbolic_plane`.</span>
+
+<span class="sd">                EXAMPLES::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+
+<span class="sd">                    sage: g = S.edge_transformation(0, 1)</span>
+<span class="sd">                    sage: g</span>
+<span class="sd">                    [   0    1    0]</span>
+<span class="sd">                    [-5/3    0  4/3]</span>
+<span class="sd">                    [-4/3    0  5/3]</span>
+<span class="sd">                    sage: g * vector((1/2, 0)), g * vector((1/2, 1/2))</span>
+<span class="sd">                    ((0, 1/2), (1/2, 1/2))</span>
+
+<span class="sd">                A kite of the plane with the form `x^2 + 2y^2 - 3z^2`::</span>
+
+<span class="sd">                    sage: H3 = HyperbolicPlane(QQ, form=[1, 2, -3])</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(H3)</span>
+<span class="sd">                    sage: S.add_polygon(H3.polygon(vertices=[(0, 0), (1/2, -1/2), (3/4, 0), (1/2, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+<span class="sd">                    sage: g = S.edge_transformation(0, 0)</span>
+<span class="sd">                    sage: g</span>
+<span class="sd">                    [-1/3 -4/3    0]</span>
+<span class="sd">                    [ 2/3 -1/3    0]</span>
+<span class="sd">                    [   0    0    1]</span>
+<span class="sd">                    sage: g.parent()</span>
+<span class="sd">                    Group of isometries of the hyperbolic plane over Rational Field with form x^2 + 2*y^2 - 3*z^2</span>
+<span class="sd">                    sage: S.edge_transformation(0, 1).trace()</span>
+<span class="sd">                    -7/15</span>
+<span class="sd">                    sage: TestSuite(S).run()</span>
+
+<span class="sd">                TESTS::</span>
+
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.edge_transformation(0, 1)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: edge 1 of polygon 0 is not glued</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span>
+                    <span class="n">HyperbolicIsometryGroup</span><span class="p">,</span>
+                <span class="p">)</span>
+
+                <span class="n">cross</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">opposite_edge</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">cross</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;edge </span><span class="si">{</span><span class="n">edge</span><span class="si">}</span><span class="s2"> of polygon </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2"> is not glued&quot;</span><span class="p">)</span>
+
+                <span class="n">matrix</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_side_pairing_matrix</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">,</span> <span class="o">*</span><span class="n">cross</span><span class="p">)</span>
+
+                <span class="k">return</span> <span class="n">HyperbolicIsometryGroup</span><span class="p">(</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">(),</span> <span class="n">form</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">hyperbolic_plane</span><span class="p">()</span><span class="o">.</span><span class="n">_form</span>
+                <span class="p">)(</span><span class="n">matrix</span><span class="p">)</span></div>
+
+
+            <span class="k">def</span><span class="w"> </span><span class="nf">_side_pairing_matrix</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">,</span> <span class="n">cross_label</span><span class="p">,</span> <span class="n">cross_edge</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return the matrix of the orientation preserving isometry that</span>
+<span class="sd">                sends the ``edge`` of the polygon ``label`` onto the edge</span>
+<span class="sd">                ``cross_edge`` of ``cross_label`` with reverse orientation,</span>
+<span class="sd">                whether or not these edges are glued.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``label``, ``edge`` -- a polygon label and an edge index</span>
+
+<span class="sd">                - ``cross_label``, ``cross_edge`` -- a polygon label and an</span>
+<span class="sd">                  edge index</span>
+
+<span class="sd">                OUTPUT:</span>
+
+<span class="sd">                A matrix over the base ring of this surface. A ``ValueError``</span>
+<span class="sd">                is raised if the edges do not have the same length or if the</span>
+<span class="sd">                isometry is not defined over the base ring.</span>
+
+<span class="sd">                EXAMPLES::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S._side_pairing_matrix(0, 0, 0, 3)</span>
+<span class="sd">                    [ 0 -1  0]</span>
+<span class="sd">                    [ 1  0  0]</span>
+<span class="sd">                    [ 0  0  1]</span>
+<span class="sd">                    sage: S._side_pairing_matrix(0, 0, 0, 1)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: segments do not have the same length</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.hyperbolic_isometry</span><span class="w"> </span><span class="kn">import</span> <span class="n">segment_isometry</span>
+
+                <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+                <span class="n">cross_polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">cross_label</span><span class="p">)</span>
+
+                <span class="k">return</span> <span class="n">segment_isometry</span><span class="p">(</span>
+                    <span class="p">(</span><span class="n">polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">edge</span><span class="p">),</span> <span class="n">polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">edge</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)),</span>
+                    <span class="p">(</span>
+                        <span class="n">cross_polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">cross_edge</span> <span class="o">+</span> <span class="mi">1</span><span class="p">),</span>
+                        <span class="n">cross_polygon</span><span class="o">.</span><span class="n">vertex</span><span class="p">(</span><span class="n">cross_edge</span><span class="p">),</span>
+                    <span class="p">),</span>
+                    <span class="n">ring</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">base_ring</span><span class="p">(),</span>
+                <span class="p">)</span>
+
+<div class="viewcode-block" id="HyperbolicConeSurfaces.Oriented.ParentMethods.edge_matrix">
+<a class="viewcode-back" href="../../../../geometry/categories/hyperbolic_cone_surfaces.html#flatsurf.geometry.categories.hyperbolic_cone_surfaces.HyperbolicConeSurfaces.Oriented.ParentMethods.edge_matrix">[docs]</a>
+            <span class="k">def</span><span class="w"> </span><span class="nf">edge_matrix</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return the matrix of</span>
+<span class="sd">                `\mathrm{SO}(Q)^+`, for the quadratic form `Q` of the</span>
+<span class="sd">                hyperbolic plane, of the isometry that sends the ``edge`` of</span>
+<span class="sd">                the polygon ``label`` to the edge it is glued to.</span>
+
+<span class="sd">                See :meth:`edge_transformation` for the isometry itself.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``label`` -- a polygon label</span>
+
+<span class="sd">                - ``edge`` -- an edge index of that polygon</span>
+
+<span class="sd">                OUTPUT:</span>
+
+<span class="sd">                A `3 \times 3` matrix over the base ring of this surface.</span>
+
+<span class="sd">                EXAMPLES::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+
+<span class="sd">                    sage: S.edge_matrix(0, 0)</span>
+<span class="sd">                    [ 0 -1  0]</span>
+<span class="sd">                    [ 1  0  0]</span>
+<span class="sd">                    [ 0  0  1]</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">edge_transformation</span><span class="p">(</span><span class="n">label</span><span class="p">,</span> <span class="n">edge</span><span class="p">)</span><span class="o">.</span><span class="n">matrix</span><span class="p">()</span></div>
+
+
+            <span class="k">def</span><span class="w"> </span><span class="nf">_boundary_trace</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">loop</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return the trace in `\mathrm{SO}(2, 1)` of the holonomy of the</span>
+<span class="sd">                boundary ``loop``.</span>
+
+<span class="sd">                This is a helper method for</span>
+<span class="sd">                :meth:`~flatsurf.geometry.categories.common_cone_surfaces.ConeSurfaces.FiniteType.Oriented.Connected.ParentMethods.signature`.</span>
+<span class="sd">                The trace is a conjugacy invariant in the base ring, `1 + 2</span>
+<span class="sd">                \cosh \ell` for a geodesic boundary of length `\ell`.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``loop`` -- an element of the fundamental group of this</span>
+<span class="sd">                  surface punctured at all of its vertices and based at its</span>
+<span class="sd">                  root</span>
+
+<span class="sd">                EXAMPLES:</span>
+
+<span class="sd">                A pair of pants glued from two right-angled regular hexagons::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: rho = AA(6).sqrt() / 3</span>
+<span class="sd">                    sage: h = AA(2).sqrt() / 2</span>
+<span class="sd">                    sage: P = HyperbolicPlane(AA).polygon(vertices=[(rho, 0), (rho/2, h), (-rho/2, h), (-rho, 0), (-rho/2, -h), (rho/2, -h)])</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(AA)</span>
+<span class="sd">                    sage: S.add_polygon(P)</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.add_polygon(P)</span>
+<span class="sd">                    1</span>
+<span class="sd">                    sage: S.glue((0, 0), (1, 0))</span>
+<span class="sd">                    sage: S.glue((0, 2), (1, 4))</span>
+<span class="sd">                    sage: S.glue((0, 4), (1, 2))</span>
+<span class="sd">                    sage: S.set_immutable(minimal_field=True)</span>
+<span class="sd">                    sage: [S._boundary_trace(loop) for loop in S.fundamental_group(punctured_vertices=True).boundary_loops()]</span>
+<span class="sd">                    [15, 15, 15]</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="c1"># The side pairings lie in SO(Q), so does their product,</span>
+                <span class="c1"># whose trace is then invariant under conjugation.</span>
+                <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">holonomy_representation</span><span class="p">()(</span><span class="n">loop</span><span class="p">)</span><span class="o">.</span><span class="n">matrix</span><span class="p">()</span><span class="o">.</span><span class="n">trace</span><span class="p">()</span>
+
+            <span class="nd">@cached_surface_method</span>
+            <span class="k">def</span><span class="w"> </span><span class="nf">_angle_vertex</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">vertex</span><span class="p">,</span> <span class="n">numerical</span><span class="p">):</span>
+<span class="w">                </span><span class="sa">r</span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">                Return the total angle at ``vertex`` as a multiple of 2π.</span>
+
+<span class="sd">                This is a helper method for</span>
+<span class="sd">                :meth:`~flatsurf.geometry.categories.polygonal_surfaces.PolygonalSurfaces.Oriented.ElementMethods.angle`;</span>
+<span class="sd">                it sums the interior angles of the polygons at the corners of</span>
+<span class="sd">                ``vertex``.</span>
+
+<span class="sd">                INPUT:</span>
+
+<span class="sd">                - ``vertex`` -- a vertex of this surface</span>
+
+<span class="sd">                - ``numerical`` -- a boolean; whether to return a floating</span>
+<span class="sd">                  point approximation, or an exact rational number, which</span>
+<span class="sd">                  requires every corner angle to be a rational multiple of π</span>
+<span class="sd">                  (see</span>
+<span class="sd">                  :meth:`~flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon.angle`)</span>
+
+<span class="sd">                EXAMPLES::</span>
+
+<span class="sd">                    sage: from flatsurf import HyperbolicPlane</span>
+<span class="sd">                    sage: from flatsurf.geometry.hyperbolic_surface import MutableOrientedHyperbolicSurface</span>
+<span class="sd">                    sage: H = HyperbolicPlane(QQ)</span>
+<span class="sd">                    sage: S = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: S.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: S.glue((0, 0), (0, 3))</span>
+<span class="sd">                    sage: S.glue((0, 1), (0, 2))</span>
+<span class="sd">                    sage: S.set_immutable()</span>
+
+<span class="sd">                    sage: S._angle_vertex(S(0, 1), numerical=False)</span>
+<span class="sd">                    1/2</span>
+<span class="sd">                    sage: S._angle_vertex(S(0, 2), numerical=True)  # abs tol 1e-12</span>
+<span class="sd">                    0.195913276015304</span>
+<span class="sd">                    sage: S._angle_vertex(S(0, 2), numerical=False)</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: angle is not a rational multiple of 2π; set numerical=True to get a numerical approximation</span>
+
+<span class="sd">                When the corners have irrational angles, the exact total of</span>
+<span class="sd">                an interior vertex is read from the trace of the holonomy of</span>
+<span class="sd">                its loop::</span>
+
+<span class="sd">                    sage: T = MutableOrientedHyperbolicSurface(QQ)</span>
+<span class="sd">                    sage: T.add_polygon(H.polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)]))</span>
+<span class="sd">                    0</span>
+<span class="sd">                    sage: T.add_polygon(H.polygon(vertices=[(1/2, 0), (1/2, 1/2), (0, 1/2)]))</span>
+<span class="sd">                    1</span>
+<span class="sd">                    sage: T.glue((0, 1), (1, 2)); T.glue((0, 0), (0, 2)); T.glue((1, 0), (1, 1))</span>
+<span class="sd">                    sage: T.set_immutable()</span>
+<span class="sd">                    sage: T(1, 0).angle()</span>
+<span class="sd">                    1/2</span>
+<span class="sd">                    sage: T(1, 1).angle()</span>
+<span class="sd">                    Traceback (most recent call last):</span>
+<span class="sd">                    ...</span>
+<span class="sd">                    ValueError: angle is not a rational multiple of 2π; set numerical=True to get a numerical approximation</span>
+
+<span class="sd">                &quot;&quot;&quot;</span>
+                <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+                <span class="k">for</span> <span class="n">label</span><span class="p">,</span> <span class="n">point</span> <span class="ow">in</span> <span class="n">vertex</span><span class="o">.</span><span class="n">representatives</span><span class="p">():</span>
+                    <span class="n">polygon</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">polygon</span><span class="p">(</span><span class="n">label</span><span class="p">)</span>
+                    <span class="n">corner</span> <span class="o">=</span> <span class="n">polygon</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">(</span><span class="n">point</span><span class="p">)</span><span class="o">.</span><span class="n">get_vertex</span><span class="p">()</span>
+                    <span class="k">try</span><span class="p">:</span>
+                        <span class="n">total</span> <span class="o">+=</span> <span class="n">polygon</span><span class="o">.</span><span class="n">angle</span><span class="p">(</span><span class="n">corner</span><span class="p">,</span> <span class="n">numerical</span><span class="o">=</span><span class="n">numerical</span><span class="p">)</span>
+                    <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+                        <span class="k">if</span> <span class="n">numerical</span><span class="p">:</span>
+                            <span class="k">raise</span>
+                        <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf.geometry.holonomy</span><span class="w"> </span><span class="kn">import</span> <span class="n">_holonomy_angle</span>
+
+                        <span class="k">return</span> <span class="n">_holonomy_angle</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">vertex</span><span class="p">)</span>
+
+                <span class="k">return</span> <span class="n">total</span></div>
+</div>
+</div>
+
+</pre></div>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By the sage-flatsurf authors
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2016-2025, the sage-flatsurf authors.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

@@ -208,6 +208,8 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="rel_deformations.html">Relative Period Deformations</a></li>
@@ -223,12 +225,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -245,8 +249,14 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -258,10 +268,12 @@
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polygon.html"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -271,12 +283,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../geometry/categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="../geometry/categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -735,7 +749,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [b: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [d: (-1/2*c^9 + 5*c^7 - 71/4*c^5 + 105/4*c^3 - 53/4*c ~ 0.034915894)] [e: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [f: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [g: (-1/4*c^7 + 2*c^5 - 19/4*c^3 + 3*c ~ 0.10755438)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [i: (-1/4*c^3 + 1*c ~ 0.040094723)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [b: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [d: (-11/5*c^9 + 22*c^7 - 781/10*c^5 + 231/2*c^3 - 583/10*c ~ 0.15362994)] [e: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [f: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [g: (-11/10*c^7 + 44/5*c^5 - 209/10*c^3 + 66/5*c ~ 0.47323927)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [i: (-11/10*c^3 + 22/5*c ~ 0.17641678)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
 </pre></div>
 </div>
 </div>
@@ -755,7 +769,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[b: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [d: (-1/2*c^9 + 5*c^7 - 71/4*c^5 + 105/4*c^3 - 53/4*c ~ 0.034915894)] [e: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [f: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [i: (-1/4*c^3 + 1*c ~ 0.040094723)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[b: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [d: (-11/5*c^9 + 22*c^7 - 781/10*c^5 + 231/2*c^3 - 583/10*c ~ 0.15362994)] [e: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [f: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [i: (-11/10*c^3 + 22/5*c ~ 0.17641678)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
 </pre></div>
 </div>
 </div>
@@ -769,7 +783,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[b: (-1/4*c^9 + 11/4*c^7 - 21/2*c^5 + 63/4*c^3 - 7*c ~ 0.021899752)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [d: (-1/2*c^9 + 5*c^7 - 71/4*c^5 + 105/4*c^3 - 53/4*c ~ 0.034915894)] [e: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [f: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [i: (-1/4*c^3 + 1*c ~ 0.040094723)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[b: (-11/10*c^9 + 121/10*c^7 - 231/5*c^5 + 693/10*c^3 - 154/5*c ~ 0.096358908)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [d: (-11/5*c^9 + 22*c^7 - 781/10*c^5 + 231/2*c^3 - 583/10*c ~ 0.15362994)] [e: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [f: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [i: (-11/10*c^3 + 22/5*c ~ 0.17641678)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
 </pre></div>
 </div>
 </div>
@@ -785,7 +799,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-1/2*c^9 + 5*c^7 - 71/4*c^5 + 105/4*c^3 - 53/4*c ~ 0.034915894)] [e: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 99/4*c^3 + 45/4*c ~ 0.042025316)] [f: (1/4*c^9 - 9/4*c^7 + 7*c^5 - 9*c^3 + 17/4*c ~ 0.063925068)] [a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [b: (-1/4*c^9 + 11/4*c^7 - 21/2*c^5 + 63/4*c^3 - 7*c ~ 0.021899752)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [i: (-1/4*c^3 + 1*c ~ 0.040094723)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-11/5*c^9 + 22*c^7 - 781/10*c^5 + 231/2*c^3 - 583/10*c ~ 0.15362994)] [e: (11/5*c^9 - 22*c^7 + 77*c^5 - 1089/10*c^3 + 99/2*c ~ 0.18491139)] [f: (11/10*c^9 - 99/10*c^7 + 154/5*c^5 - 198/5*c^3 + 187/10*c ~ 0.28127030)] [a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [b: (-11/10*c^9 + 121/10*c^7 - 231/5*c^5 + 693/10*c^3 - 154/5*c ~ 0.096358908)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [i: (-11/10*c^3 + 22/5*c ~ 0.17641678)] / [g] [b] [d] [i] [e] [a] [c] [h] [f]
 </pre></div>
 </div>
 </div>
@@ -807,7 +821,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[f: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [d: (-5/4*c^9 + 49/4*c^7 - 169/4*c^5 + 119/2*c^3 - 107/4*c ~ 0.0091549570)] [b: (c^9 - 19/2*c^7 + 127/4*c^5 - 175/4*c^3 + 79/4*c ~ 0.012744795)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [e: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [i: (-1/4*c^9 + 11/4*c^7 - 21/2*c^5 + 63/4*c^3 - 7*c ~ 0.021899752)] / [e] [a] [c] [h] [i] [b] [g] [d] [f]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[f: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [d: (-11/2*c^9 + 539/10*c^7 - 1859/10*c^5 + 1309/5*c^3 - 1177/10*c ~ 0.040281811)] [b: (22/5*c^9 - 209/5*c^7 + 1397/10*c^5 - 385/2*c^3 + 869/10*c ~ 0.056077097)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [e: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [i: (-11/10*c^9 + 121/10*c^7 - 231/5*c^5 + 693/10*c^3 - 154/5*c ~ 0.096358908)] / [e] [a] [c] [h] [i] [b] [g] [d] [f]
 </pre></div>
 </div>
 </div>
@@ -821,7 +835,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[a: (-1/2*c^9 + 19/4*c^7 - 31/2*c^5 + 20*c^3 - 33/4*c ~ 0.065529062)] [d: (-5/4*c^9 + 49/4*c^7 - 169/4*c^5 + 119/2*c^3 - 107/4*c ~ 0.0091549570)] [b: (c^9 - 19/2*c^7 + 127/4*c^5 - 175/4*c^3 + 79/4*c ~ 0.012744795)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [e: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [i: (-1/4*c^9 + 11/4*c^7 - 21/2*c^5 + 63/4*c^3 - 7*c ~ 0.021899752)] / [a] [c] [h] [i] [b] [g] [d] [e]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[a: (-11/5*c^9 + 209/10*c^7 - 341/5*c^5 + 88*c^3 - 363/10*c ~ 0.28832787)] [d: (-11/2*c^9 + 539/10*c^7 - 1859/10*c^5 + 1309/5*c^3 - 1177/10*c ~ 0.040281811)] [b: (22/5*c^9 - 209/5*c^7 + 1397/10*c^5 - 385/2*c^3 + 869/10*c ~ 0.056077097)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [e: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [i: (-11/10*c^9 + 121/10*c^7 - 231/5*c^5 + 693/10*c^3 - 154/5*c ~ 0.096358908)] / [a] [c] [h] [i] [b] [g] [d] [e]
 </pre></div>
 </div>
 </div>
@@ -836,7 +850,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-5/4*c^9 + 49/4*c^7 - 169/4*c^5 + 119/2*c^3 - 107/4*c ~ 0.0091549570)] [b: (c^9 - 19/2*c^7 + 127/4*c^5 - 175/4*c^3 + 79/4*c ~ 0.012744795)] [c: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [h: (-1/4*c^9 + 11/4*c^7 - 43/4*c^5 + 35/2*c^3 - 10*c ~ 0.058746239)] [e: (1/4*c^9 - 11/4*c^7 + 21/2*c^5 - 16*c^3 + 8*c ~ 0.018194971)] [i: (-1/4*c^9 + 11/4*c^7 - 21/2*c^5 + 63/4*c^3 - 7*c ~ 0.021899752)] / [c] [h] [i] [b] [g] [d] [e]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-11/2*c^9 + 539/10*c^7 - 1859/10*c^5 + 1309/5*c^3 - 1177/10*c ~ 0.040281811)] [b: (22/5*c^9 - 209/5*c^7 + 1397/10*c^5 - 385/2*c^3 + 869/10*c ~ 0.056077097)] [c: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [h: (-11/10*c^9 + 121/10*c^7 - 473/10*c^5 + 77*c^3 - 44*c ~ 0.25848345)] [e: (11/10*c^9 - 121/10*c^7 + 231/5*c^5 - 352/5*c^3 + 176/5*c ~ 0.080057874)] [i: (-11/10*c^9 + 121/10*c^7 - 231/5*c^5 + 693/10*c^3 - 154/5*c ~ 0.096358908)] / [c] [h] [i] [b] [g] [d] [e]
 </pre></div>
 </div>
 </div>
@@ -850,7 +864,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-c^9 + 21/2*c^7 - 77/2*c^5 + 225/4*c^3 - 101/4*c ~ 0.0017741877)] [h: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [c: (c^9 - 10*c^7 + 141/4*c^5 - 51*c^3 + 49/2*c ~ 0.0071094216)] [g: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] [b: (-1/2*c^9 + 11/2*c^7 - 21*c^5 + 127/4*c^3 - 15*c ~ 0.0037047805)] [i: (-3/4*c^9 + 27/4*c^7 - 85/4*c^5 + 111/4*c^3 - 47/4*c ~ 0.0054501765)] / [h] [d] [c] [b] [g] [i]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-22/5*c^9 + 231/5*c^7 - 847/5*c^5 + 495/2*c^3 - 1111/10*c ~ 0.0078064257)] [h: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [c: (22/5*c^9 - 44*c^7 + 1551/10*c^5 - 1122/5*c^3 + 539/5*c ~ 0.031281455)] [g: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] [b: (-11/5*c^9 + 121/5*c^7 - 462/5*c^5 + 1397/10*c^3 - 66*c ~ 0.016301034)] [i: (-33/10*c^9 + 297/10*c^7 - 187/2*c^5 + 1221/10*c^3 - 517/10*c ~ 0.023980777)] / [h] [d] [c] [b] [g] [i]
 </pre></div>
 </div>
 </div>
@@ -865,7 +879,7 @@ Assume that a rational triangle <span class="math notranslate nohighlight">\(\De
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-c^9 + 21/2*c^7 - 77/2*c^5 + 225/4*c^3 - 101/4*c ~ 0.0017741877)] [h: (1/2*c^9 - 5*c^7 + 35/2*c^5 - 49/2*c^3 + 41/4*c ~ 0.0019305928)] / [h] [d]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[d: (-22/5*c^9 + 231/5*c^7 - 847/5*c^5 + 495/2*c^3 - 1111/10*c ~ 0.0078064257)] [h: (11/5*c^9 - 22*c^7 + 77*c^5 - 539/5*c^3 + 451/10*c ~ 0.0084946083)] / [h] [d]
 </pre></div>
 </div>
 </div>

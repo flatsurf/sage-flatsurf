@@ -206,6 +206,8 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../examples/tour.html">A Tour of the flatsurf Suite</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/defining_surfaces.html">Defining Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/hyperbolic_surfaces.html">Hyperbolic Surfaces</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/surfaces_as_classes.html">Building finite and infinite surfaces as classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/graphics_configuration.html">Graphics Configuration</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/linear_action_and_delaunay.html">The GL(2,R) Action, the Veech Group, Delaunay Decomposition</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../examples/rel_deformations.html">Relative Period Deformations</a></li>
@@ -221,12 +223,14 @@
 <li class="toctree-l1"><a class="reference internal" href="../features.html">The flatsurf.features Module</a></li>
 <li class="toctree-l1 current active has-children"><a class="reference internal" href="../geometry.html">The flatsurf.geometry Package</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l2 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -243,8 +247,14 @@
 <li class="toctree-l2"><a class="reference internal" href="finitely_generated_matrix_group.html"><code class="docutils literal notranslate"><span class="pre">finitely_generated_matrix_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="fundamental_group.html"><code class="docutils literal notranslate"><span class="pre">fundamental_group</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="gl2r_orbit_closure.html"><code class="docutils literal notranslate"><span class="pre">gl2r_orbit_closure</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="holonomy.html"><code class="docutils literal notranslate"><span class="pre">holonomy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="homology.html"><code class="docutils literal notranslate"><span class="pre">homology</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="hyperbolic.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_isometry.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_isometry</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_plane_morphism.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_plane_morphism</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_polygon.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygon</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperbolic_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="interval_exchange_transformation.html"><code class="docutils literal notranslate"><span class="pre">interval_exchange_transformation</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="l_infinity_delaunay_cells.html"><code class="docutils literal notranslate"><span class="pre">l_infinity_delaunay_cells</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="lazy.html"><code class="docutils literal notranslate"><span class="pre">lazy</span></code></a></li>
@@ -256,10 +266,12 @@
 <li class="toctree-l2 current active"><a class="current reference internal" href="#"><code class="docutils literal notranslate"><span class="pre">polygon</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="polyhedra.html"><code class="docutils literal notranslate"><span class="pre">polyhedra</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="pyflatsurf_conversion.html"><code class="docutils literal notranslate"><span class="pre">pyflatsurf_conversion</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="signature.html"><code class="docutils literal notranslate"><span class="pre">signature</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity.html"><code class="docutils literal notranslate"><span class="pre">similarity</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="similarity_surface_generators.html"><code class="docutils literal notranslate"><span class="pre">similarity_surface_generators</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="straight_line_trajectory.html"><code class="docutils literal notranslate"><span class="pre">straight_line_trajectory</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="subfield.html"><code class="docutils literal notranslate"><span class="pre">subfield</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="subgroup.html"><code class="docutils literal notranslate"><span class="pre">subgroup</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface.html"><code class="docutils literal notranslate"><span class="pre">surface</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_legacy.html"><code class="docutils literal notranslate"><span class="pre">surface_legacy</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="surface_objects.html"><code class="docutils literal notranslate"><span class="pre">surface_objects</span></code></a></li>
@@ -269,12 +281,14 @@
 </ul>
 </details></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="categories.html">The flatsurf.geometry.categories Package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="categories/common_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">common_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/dilation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">dilation_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/euclidean_polygons_with_angles.html"><code class="docutils literal notranslate"><span class="pre">euclidean_polygons_with_angles</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/half_translation_surfaces.html"><code class="docutils literal notranslate"><span class="pre">half_translation_surfaces</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_cone_surfaces.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_cone_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/hyperbolic_polygons.html"><code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygonal_surfaces.html"><code class="docutils literal notranslate"><span class="pre">polygonal_surfaces</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="categories/polygons.html"><code class="docutils literal notranslate"><span class="pre">polygons</span></code></a></li>
@@ -478,6 +492,13 @@ document.write(`
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonPoint.position"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonPoint.position()</span></code></a></li>
 </ul>
 </li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.rectangle"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.rectangle()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.regular_ngon"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.regular_ngon()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.square"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.square()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.triangle"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.triangle()</span></code></a></li>
+</ul>
+</li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsWithAngles"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsWithAngles()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.Polygon"><code class="docutils literal notranslate"><span class="pre">Polygon()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.PolygonPosition"><code class="docutils literal notranslate"><span class="pre">PolygonPosition</span></code></a><ul class="nav section-nav flex-column">
@@ -569,16 +590,46 @@ Category of simple euclidean equilateral triangles over Number Field in c with d
 
 <dl class="py class">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygon">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">EuclideanPolygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base_ring</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygon" title="Link to this definition">#</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">EuclideanPolygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">vertices</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygon" title="Link to this definition">#</a></dt>
 <dd><p>A (possibly non-convex) simple polygon in the plane <cite>mathbb{R}^2</cite>.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
+ring of the coordinates of the vertices; when <code class="docutils literal notranslate"><span class="pre">None</span></code>, the smallest
+ring that contains the coordinates of <code class="docutils literal notranslate"><span class="pre">vertices</span></code> and <cite>QQ</cite></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">vertices</span></code> – a sequence of pairs of coordinates, the vertices of the
+polygon in counterclockwise order</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">category</span></code> – a category or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the polygon
+is always in the category of simple Euclidean polygons over
+<code class="docutils literal notranslate"><span class="pre">base_ring</span></code>, refined to the convex ones when the polygon is convex</p></li>
+</ul>
 <p>EXAMPLES:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span><span class="p">,</span> <span class="n">Polygon</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">s</span> <span class="o">=</span> <span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">()</span>
-<span class="n">sage</span><span class="p">:</span> <span class="n">s</span>
-<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
-
-<span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
-<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">EuclideanPolygon</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">EuclideanPolygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Rational</span> <span class="n">Field</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span><span class="o">.</span><span class="n">category</span><span class="p">()</span>
+<span class="n">Category</span> <span class="n">of</span> <span class="n">convex</span> <span class="n">simple</span> <span class="n">euclidean</span> <span class="n">polygons</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span>
+</pre></div>
+</div>
+<p>The base ring can be given explicitly:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: K.&lt;sqrt2&gt; = NumberField(x^2 - 2, embedding=1.414)
+sage: EuclideanPolygon(K, vertices=[(0, 0), (1, 0), (0, 1)]).base_ring()
+Number Field in sqrt2 with defining polynomial x^2 - 2 with sqrt2 = 1.414213562373095?
+sage: EuclideanPolygon(vertices=[(0, 0), (sqrt2, 0), (0, 1)]).base_ring()
+Number Field in sqrt2 with defining polynomial x^2 - 2 with sqrt2 = 1.414213562373095?
+</pre></div>
+</div>
+<p>The polygon is the same as the one returned by
+<a class="reference internal" href="#flatsurf.geometry.polygon.Polygon" title="flatsurf.geometry.polygon.Polygon"><code class="xref py py-func docutils literal notranslate"><span class="pre">Polygon()</span></code></a>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">Q</span> <span class="o">=</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">4</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">==</span> <span class="n">Q</span>
+<span class="kc">True</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span><span class="o">.</span><span class="n">category</span><span class="p">()</span> <span class="o">==</span> <span class="n">Q</span><span class="o">.</span><span class="n">category</span><span class="p">()</span>
+<span class="kc">True</span>
 </pre></div>
 </div>
 <dl class="py attribute">
@@ -600,6 +651,13 @@ base ring <code class="docutils literal notranslate"><span class="pre">ring</spa
 <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
 <span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">K</span><span class="p">)</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
 <span class="n">Number</span> <span class="n">Field</span> <span class="ow">in</span> <span class="n">sqrt2</span> <span class="k">with</span> <span class="n">defining</span> <span class="n">polynomial</span> <span class="n">x</span><span class="o">^</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">2</span> <span class="k">with</span> <span class="n">sqrt2</span> <span class="o">=</span> <span class="mf">1.4142</span><span class="o">...</span>
+</pre></div>
+</div>
+<p>The ring must be exact:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">S</span><span class="o">.</span><span class="n">change_ring</span><span class="p">(</span><span class="n">RDF</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">ring</span> <span class="n">must</span> <span class="n">be</span> <span class="n">exact</span><span class="p">,</span> <span class="ow">not</span> <span class="n">Real</span> <span class="n">Double</span> <span class="n">Field</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -736,6 +794,182 @@ include vertices with a π angle in the output.</p></li>
 
 </dd></dl>
 
+<dl class="py class">
+<dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsConstructor">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">EuclideanPolygonsConstructor</span></span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsConstructor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor" title="Link to this definition">#</a></dt>
+<dd><p>Constructors of Euclidean polygons: <code class="docutils literal notranslate"><span class="pre">square()</span></code>, <code class="docutils literal notranslate"><span class="pre">rectangle()</span></code>,
+<code class="docutils literal notranslate"><span class="pre">triangle()</span></code> and <code class="docutils literal notranslate"><span class="pre">regular_ngon()</span></code>.</p>
+<p>Angles are multiples of <cite>2pi</cite>, so that <cite>1/4</cite> is a right angle;
+<code class="docutils literal notranslate"><span class="pre">triangle()</span></code> also reads them as proportions and rescales them to sum to
+<cite>1/2</cite>. Each polygon has its vertex 0 at the origin and its edge 0 on the
+positive <cite>x</cite>-axis, and is oriented counterclockwise.</p>
+<p>With <code class="docutils literal notranslate"><span class="pre">base_ring=None</span></code>, a polygon is defined over the field that its
+construction computes: the smallest ring containing the rationals and the
+given sizes for <code class="docutils literal notranslate"><span class="pre">square()</span></code> and <code class="docutils literal notranslate"><span class="pre">rectangle()</span></code>, the field of the
+coordinates of the vertices for <code class="docutils literal notranslate"><span class="pre">triangle()</span></code> and <code class="docutils literal notranslate"><span class="pre">regular_ngon()</span></code>. An
+exact <code class="docutils literal notranslate"><span class="pre">base_ring</span></code> receives the coordinates by conversion, and a
+<code class="docutils literal notranslate"><span class="pre">ValueError</span></code> is raised if they do not lie in it. An inexact ring is
+refused.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">euclidean_polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span>
+<span class="n">Euclidean</span> <span class="n">polygons</span>
+</pre></div>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsConstructor.rectangle">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">rectangle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">width</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsConstructor.rectangle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.rectangle" title="Link to this definition">#</a></dt>
+<dd><p>Return a rectangle with the given width and height.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">width</span></code> – a positive number</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">height</span></code> – a positive number</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
+ring of the polygon</p></li>
+</ul>
+<p>OUTPUT: a polygon with vertices <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code>, <code class="docutils literal notranslate"><span class="pre">(width,</span> <span class="pre">0)</span></code>,
+<code class="docutils literal notranslate"><span class="pre">(width,</span> <span class="pre">height)</span></code> and <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">height)</span></code></p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">euclidean_polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">rectangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">rectangle</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+</pre></div>
+</div>
+<p>The default ring contains the sizes:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: K.&lt;sqrt2&gt; = QuadraticField(2)
+sage: P = euclidean_polygons.rectangle(1, sqrt2)
+sage: P.base_ring()
+Number Field in sqrt2 with defining polynomial x^2 - 2 with sqrt2 = 1.414213562373095?
+</pre></div>
+</div>
+<p>The ring of the polygon can be chosen:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">rectangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">sqrt2</span><span class="p">,</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">AA</span><span class="p">)</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsConstructor.regular_ngon">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">regular_ngon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsConstructor.regular_ngon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.regular_ngon" title="Link to this definition">#</a></dt>
+<dd><p>Return the regular polygon with <code class="docutils literal notranslate"><span class="pre">n</span></code> vertices and edges of length 1.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">n</span></code> – an integer, at least 3</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
+ring of the polygon</p></li>
+</ul>
+<p>OUTPUT: a polygon whose edge 0 is <code class="docutils literal notranslate"><span class="pre">(1,</span> <span class="pre">0)</span></code></p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: from flatsurf import euclidean_polygons
+sage: P = euclidean_polygons.regular_ngon(8)
+sage: P.base_ring()
+Number Field in a with defining polynomial y^2 - 2 with a = 1.414213562373095?
+sage: euclidean_polygons.regular_ngon(int(5)).base_ring()
+Number Field in a with defining polynomial y^4 - 5*y^2 + 5 with a = 1.902113032590308?
+sage: euclidean_polygons.regular_ngon(4)
+Polygon(vertices=[(0, 0), (1, 0), (1, 1), (0, 1)])
+</pre></div>
+</div>
+<p>The ring of the polygon can be chosen:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: euclidean_polygons.regular_ngon(3, base_ring=AA)
+Polygon(vertices=[(0, 0), (1, 0), (1/2, 0.866025403784439?)])
+</pre></div>
+</div>
+<p>The field picked by default differs from the one of <code class="docutils literal notranslate"><span class="pre">triangle()</span></code>,
+although the polygons are equal:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">regular_ngon</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsConstructor.square">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">square</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">side</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsConstructor.square"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.square" title="Link to this definition">#</a></dt>
+<dd><p>Return a square with the given side length.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">side</span></code> – a positive number (default: <code class="docutils literal notranslate"><span class="pre">1</span></code>)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
+ring of the polygon</p></li>
+</ul>
+<p>OUTPUT: a polygon with vertices <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code>, <code class="docutils literal notranslate"><span class="pre">(side,</span> <span class="pre">0)</span></code>,
+<code class="docutils literal notranslate"><span class="pre">(side,</span> <span class="pre">side)</span></code> and <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">side)</span></code></p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">euclidean_polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">square</span><span class="p">()</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)])</span>
+</pre></div>
+</div>
+<p>The ring of the polygon can be chosen:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">square</span><span class="p">(</span><span class="n">base_ring</span><span class="o">=</span><span class="n">AA</span><span class="p">)</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsConstructor.triangle">
+<em class="property"><span class="pre">static</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">triangle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsConstructor.triangle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.triangle" title="Link to this definition">#</a></dt>
+<dd><p>Return the triangle with angles proportional to <code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">c</span></code>.</p>
+<p>The first edge has length 1. The angles are positive rationals,
+rescaled to sum to <cite>1/2</cite>; absolute angles (multiples of <cite>2pi</cite>) that
+sum to <cite>1/2</cite> are thus kept as they are, and integers are proportions.</p>
+<p>INPUT:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">a</span></code>, <code class="docutils literal notranslate"><span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">c</span></code> – positive rationals, the angles at the
+vertices 0, 1 and 2</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – an exact ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
+ring of the polygon</p></li>
+</ul>
+<p>OUTPUT: a polygon with the given angles</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">euclidean_polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">T</span> <span class="o">=</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">T</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The billiard triangle with angles proportional to 2, 5, 7:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">)</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">14</span><span class="p">,</span> <span class="mi">5</span><span class="o">/</span><span class="mi">28</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Proportions and absolute angles agree:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="n">T</span>
+<span class="kc">True</span>
+</pre></div>
+</div>
+<p>The right triangle with acute angle <code class="docutils literal notranslate"><span class="pre">a</span></code> at the vertex 0 is
+<code class="docutils literal notranslate"><span class="pre">triangle(a,</span> <span class="pre">1/4,</span> <span class="pre">1/4</span> <span class="pre">-</span> <span class="pre">a)</span></code>; its first leg is fixed by
+<code class="docutils literal notranslate"><span class="pre">Polygon(angles=...,</span> <span class="pre">lengths=...)</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">)</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">angles</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">12</span><span class="p">),</span> <span class="n">lengths</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">])</span><span class="o">.</span><span class="n">edge_vector</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
+<span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The ring of the polygon can be chosen:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">QQ</span><span class="p">)</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">euclidean_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">AA</span><span class="p">)</span><span class="o">.</span><span class="n">base_ring</span><span class="p">()</span>
+<span class="n">Algebraic</span> <span class="n">Real</span> <span class="n">Field</span>
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
 <dl class="py function">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.EuclideanPolygonsWithAngles">
 <span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">EuclideanPolygonsWithAngles</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">angles</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#EuclideanPolygonsWithAngles"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.EuclideanPolygonsWithAngles" title="Link to this definition">#</a></dt>
@@ -754,30 +988,60 @@ automatically.</p></li>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.Polygon">
-<span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">Polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">vertices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edges</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lengths</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwds</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#Polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.Polygon" title="Link to this definition">#</a></dt>
-<dd><p>Return a polygon from the given <code class="docutils literal notranslate"><span class="pre">vertices</span></code>, <code class="docutils literal notranslate"><span class="pre">edges</span></code>, or <code class="docutils literal notranslate"><span class="pre">angles</span></code>.</p>
+<span class="sig-prename descclassname"><span class="pre">flatsurf.geometry.polygon.</span></span><span class="sig-name descname"><span class="pre">Polygon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">vertices</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">edges</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lengths</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base_ring</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">geometry</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parent</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwds</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#Polygon"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.Polygon" title="Link to this definition">#</a></dt>
+<dd><p>Return a Euclidean or hyperbolic polygon from the given <code class="docutils literal notranslate"><span class="pre">vertices</span></code>,
+<code class="docutils literal notranslate"><span class="pre">edges</span></code>, or <code class="docutils literal notranslate"><span class="pre">angles</span></code>.</p>
+<p>The polygon is Euclidean unless the input is explicitly hyperbolic:
+<code class="docutils literal notranslate"><span class="pre">geometry=&quot;hyperbolic&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">parent</span></code> a hyperbolic plane, or a vertex that
+is a point of a hyperbolic plane. Numbers alone always give a Euclidean
+polygon.</p>
 <p>INPUT:</p>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">vertices</span></code> – a sequence of vertices or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
-vertices of the polygon as points in the real plane</p></li>
+vertices of the polygon as points in the real plane. For a hyperbolic
+polygon, each vertex is a point of a hyperbolic plane or a pair of
+coordinates in <code class="docutils literal notranslate"><span class="pre">model</span></code>.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">edges</span></code> – a sequence of vectors or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the
-vectors connecting the vertices of the polygon</p></li>
+vectors connecting the vertices of the polygon. A hyperbolic polygon has
+no edge vectors and refuses them.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">angles</span></code> – a sequence of numbers that prescribe the inner angles of
-the polygon or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the angles are rescaled so
-that their sum matches the sum of the angles in an ngon.</p></li>
+the polygon or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>). For a Euclidean polygon,
+angles summing to <cite>(n - 2)/2</cite> are read as multiples of <cite>2pi</cite> and other
+angles are rescaled so that their sum matches the sum of the angles in
+an ngon. A hyperbolic polygon cannot be built from angles.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">lengths</span></code> – a sequence of numbers that prescribe the lengths of the
-edges of the polygon or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>)</p></li>
+edges of the polygon or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); not supported for
+a hyperbolic polygon.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">base_ring</span></code> – a ring or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the ring over
-which the polygon will be defined</p></li>
+which the polygon will be defined. For a hyperbolic polygon, the base
+ring of the hyperbolic plane containing it; it must be the base ring of
+<code class="docutils literal notranslate"><span class="pre">parent</span></code> when both are given.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">category</span></code> – a category or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the category
 the polygon will be in (further refined from the features of the polygon
-that are found during the construction).</p></li>
+that are found during the construction). The category of a hyperbolic
+polygon is fixed and cannot be given.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">check</span></code> – a boolean (default: <code class="docutils literal notranslate"><span class="pre">True</span></code>); whether to check the
 consistency of the parameters or blindly trust them. Setting this to
 <code class="docutils literal notranslate"><span class="pre">False</span></code> allows creation of degenerate polygons in some cases. While
 they might be somewhat functional, no guarantees are made about such
 polygons.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">geometry</span></code> – <code class="docutils literal notranslate"><span class="pre">&quot;euclidean&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;hyperbolic&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default:
+<code class="docutils literal notranslate"><span class="pre">None</span></code>); the geometry of the polygon, deduced from the other
+arguments when <code class="docutils literal notranslate"><span class="pre">None</span></code>. This is a string, unlike the <code class="docutils literal notranslate"><span class="pre">geometry</span></code> of
+<a class="reference internal" href="hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane" title="flatsurf.geometry.hyperbolic.HyperbolicPlane"><code class="xref py py-class docutils literal notranslate"><span class="pre">HyperbolicPlane</span></code></a> which fixes the
+numerics of a plane.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">parent</span></code> – a <a class="reference internal" href="hyperbolic.html#flatsurf.geometry.hyperbolic.HyperbolicPlane" title="flatsurf.geometry.hyperbolic.HyperbolicPlane"><code class="xref py py-class docutils literal notranslate"><span class="pre">HyperbolicPlane</span></code></a>
+or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default: <code class="docutils literal notranslate"><span class="pre">None</span></code>); the hyperbolic plane containing the
+polygon. When <code class="docutils literal notranslate"><span class="pre">None</span></code>, the plane is deduced from the base ring and
+from the vertices.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">model</span></code> – <code class="docutils literal notranslate"><span class="pre">&quot;klein&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;half_plane&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code> (default:
+<code class="docutils literal notranslate"><span class="pre">None</span></code>, meaning <code class="docutils literal notranslate"><span class="pre">&quot;klein&quot;</span></code>); the model of the hyperbolic plane in
+which vertices given as pairs of numbers are read. Only for a
+hyperbolic polygon given by its vertices.</p></li>
 </ul>
+<p>OUTPUT:</p>
+<p>A <a class="reference internal" href="#flatsurf.geometry.polygon.EuclideanPolygon" title="flatsurf.geometry.polygon.EuclideanPolygon"><code class="xref py py-class docutils literal notranslate"><span class="pre">EuclideanPolygon</span></code></a> or a
+<a class="reference internal" href="hyperbolic_polygon.html#flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon" title="flatsurf.geometry.hyperbolic_polygon.HyperbolicPolygon"><code class="xref py py-class docutils literal notranslate"><span class="pre">HyperbolicPolygon</span></code></a>.</p>
 <p>EXAMPLES:</p>
 <p>A right triangle:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">Polygon</span>
@@ -921,6 +1185,61 @@ might be somewhat cryptic at times):</p>
 <span class="ne">NotImplementedError</span><span class="p">:</span> <span class="n">each</span> <span class="n">angle</span> <span class="n">must</span> <span class="n">be</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="n">π</span><span class="p">)</span>
 </pre></div>
 </div>
+<p>The base ring must be exact, whether it is given or computed from the
+coordinates:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)],</span> <span class="n">base_ring</span><span class="o">=</span><span class="n">RDF</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">ring</span> <span class="n">must</span> <span class="n">be</span> <span class="n">exact</span><span class="p">,</span> <span class="ow">not</span> <span class="n">Real</span> <span class="n">Double</span> <span class="n">Field</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)])</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="n">the</span> <span class="n">ring</span> <span class="n">must</span> <span class="n">be</span> <span class="n">exact</span><span class="p">,</span> <span class="ow">not</span> <span class="n">Real</span> <span class="n">Field</span> <span class="k">with</span> <span class="mi">53</span> <span class="n">bits</span> <span class="n">of</span> <span class="n">precision</span>
+</pre></div>
+</div>
+<p>The same vertices give a Euclidean or a hyperbolic polygon, read in the
+Klein model:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)])</span>
+<span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)])</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span> <span class="o">=</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)],</span> <span class="n">geometry</span><span class="o">=</span><span class="s2">&quot;hyperbolic&quot;</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span>
+<span class="n">Hyperbolic</span> <span class="n">polygon</span> <span class="k">with</span> <span class="n">vertices</span> <span class="p">[</span><span class="n">I</span><span class="p">,</span> <span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">)]</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">P</span><span class="o">.</span><span class="n">parent</span><span class="p">()</span>
+<span class="n">Hyperbolic</span> <span class="n">Plane</span> <span class="n">over</span> <span class="n">Rational</span> <span class="n">Field</span>
+</pre></div>
+</div>
+<p>Euclidean angles are rescaled; a hyperbolic polygon is not built from
+angles, use <code class="docutils literal notranslate"><span class="pre">hyperbolic_polygons.triangle</span></code> for a triangle:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">angles</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">8</span><span class="p">))</span><span class="o">.</span><span class="n">angles</span><span class="p">()</span>
+<span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="o">/</span><span class="mi">20</span><span class="p">,</span> <span class="mi">3</span><span class="o">/</span><span class="mi">20</span><span class="p">)</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">angles</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="o">/</span><span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">8</span><span class="p">),</span> <span class="n">geometry</span><span class="o">=</span><span class="s2">&quot;hyperbolic&quot;</span><span class="p">)</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">NotImplementedError</span><span class="p">:</span> <span class="n">a</span> <span class="n">hyperbolic</span> <span class="n">polygon</span> <span class="n">cannot</span> <span class="n">be</span> <span class="n">built</span> <span class="kn">from</span><span class="w"> </span><span class="nn">angles</span><span class="p">;</span> <span class="n">use</span> <span class="n">hyperbolic_polygons</span><span class="o">.</span><span class="n">triangle</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>The hyperbolic plane can be given; otherwise it is deduced from the
+coordinates and from the planes of the vertices that are points:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>sage: from flatsurf import HyperbolicPlane
+sage: K.&lt;s&gt; = QuadraticField(2)
+sage: HK = HyperbolicPlane(K)
+sage: Polygon(vertices=[(0, 0), (1/2, 0), (0, 1/2)], parent=HK).parent()
+Hyperbolic Plane over Number Field in s with defining polynomial x^2 - 2 with s = 1.414213562373095?
+
+sage: H = HyperbolicPlane(QQ)
+sage: p0 = H.point(0, 0, model=&quot;klein&quot;)
+sage: pK = HK.point(s/4, 0, model=&quot;klein&quot;)
+sage: qK = HK.point(0, s/4, model=&quot;klein&quot;)
+sage: Polygon(vertices=[p0, pK, qK]).parent()
+Hyperbolic Plane over Number Field in s with defining polynomial x^2 - 2 with s = 1.414213562373095?
+</pre></div>
+</div>
+<p>Coordinates can be read in the upper half plane model:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">Polygon</span><span class="p">(</span><span class="n">vertices</span><span class="o">=</span><span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)],</span> <span class="n">model</span><span class="o">=</span><span class="s2">&quot;half_plane&quot;</span><span class="p">,</span> <span class="n">geometry</span><span class="o">=</span><span class="s2">&quot;hyperbolic&quot;</span><span class="p">)</span>
+<span class="n">Hyperbolic</span> <span class="n">polygon</span> <span class="k">with</span> <span class="n">vertices</span> <span class="p">[</span><span class="n">I</span><span class="p">,</span> <span class="mi">1</span> <span class="o">+</span> <span class="n">I</span><span class="p">,</span> <span class="mi">2</span><span class="o">*</span><span class="n">I</span><span class="p">]</span>
+</pre></div>
+</div>
 </dd></dl>
 
 <dl class="py class">
@@ -950,7 +1269,35 @@ might be somewhat cryptic at times):</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.PolygonPosition.get_edge">
 <span class="sig-name descname"><span class="pre">get_edge</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#PolygonPosition.get_edge"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.PolygonPosition.get_edge" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Return the edge in whose interior this point is.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">()</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_edge</span><span class="p">()</span>
+<span class="mi">0</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_edge</span><span class="p">()</span>
+<span class="mi">3</span>
+</pre></div>
+</div>
+<p>A vertex is not in the interior of an edge:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_edge</span><span class="p">()</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">the</span> <span class="n">interior</span> <span class="n">of</span> <span class="nb">any</span> <span class="n">edge</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_edge</span><span class="p">()</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">the</span> <span class="n">interior</span> <span class="n">of</span> <span class="nb">any</span> <span class="n">edge</span>
+</pre></div>
+</div>
+</dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.PolygonPosition.get_position_type">
@@ -960,7 +1307,23 @@ might be somewhat cryptic at times):</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.PolygonPosition.get_vertex">
 <span class="sig-name descname"><span class="pre">get_vertex</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/flatsurf/geometry/polygon.html#PolygonPosition.get_vertex"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#flatsurf.geometry.polygon.PolygonPosition.get_vertex" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
+<dd><p>Return the vertex at which this point is.</p>
+<p>EXAMPLES:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">sage</span><span class="p">:</span> <span class="kn">from</span><span class="w"> </span><span class="nn">flatsurf</span><span class="w"> </span><span class="kn">import</span> <span class="n">polygons</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">S</span> <span class="o">=</span> <span class="n">polygons</span><span class="o">.</span><span class="n">square</span><span class="p">()</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_vertex</span><span class="p">()</span>
+<span class="mi">2</span>
+
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span> <span class="o">=</span> <span class="n">S</span><span class="o">.</span><span class="n">get_point_position</span><span class="p">((</span><span class="mi">1</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
+<span class="n">sage</span><span class="p">:</span> <span class="n">pos</span><span class="o">.</span><span class="n">get_vertex</span><span class="p">()</span>
+<span class="n">Traceback</span> <span class="p">(</span><span class="n">most</span> <span class="n">recent</span> <span class="n">call</span> <span class="n">last</span><span class="p">):</span>
+<span class="o">...</span>
+<span class="ne">ValueError</span><span class="p">:</span> <span class="ow">not</span> <span class="n">at</span> <span class="nb">any</span> <span class="n">vertex</span>
+</pre></div>
+</div>
+</dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="flatsurf.geometry.polygon.PolygonPosition.is_in_boundary">
@@ -1177,6 +1540,13 @@ sage: polygons.triangle(1,2,3).angles()
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonPoint"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonPoint</span></code></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonPoint.position"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonPoint.position()</span></code></a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.rectangle"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.rectangle()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.regular_ngon"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.regular_ngon()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.square"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.square()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsConstructor.triangle"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsConstructor.triangle()</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#flatsurf.geometry.polygon.EuclideanPolygonsWithAngles"><code class="docutils literal notranslate"><span class="pre">EuclideanPolygonsWithAngles()</span></code></a></li>
