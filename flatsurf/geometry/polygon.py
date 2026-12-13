@@ -307,37 +307,116 @@ class EuclideanPolygon(Parent):
     r"""
     A (possibly non-convex) simple polygon in the plane `\mathbb{R}^2`.
 
+    INPUT:
+
+    - ``base_ring`` -- an exact ring or ``None`` (default: ``None``); the
+      ring of the coordinates of the vertices; when ``None``, the smallest
+      ring that contains the coordinates of ``vertices`` and `\QQ`
+
+    - ``vertices`` -- a sequence of pairs of coordinates, the vertices of the
+      polygon in counterclockwise order
+
+    - ``category`` -- a category or ``None`` (default: ``None``); the polygon
+      is always in the category of simple Euclidean polygons over
+      ``base_ring``, refined to the convex ones when the polygon is convex
+
     EXAMPLES::
 
-        sage: from flatsurf import polygons, Polygon
-        sage: s = polygons.square()
-        sage: s
-        Polygon(vertices=[(0, 0), (1, 0), (1, 1), (0, 1)])
+        sage: from flatsurf import EuclideanPolygon
+        sage: P = EuclideanPolygon(vertices=[(0, 0), (3, 0), (0, 4)])
+        sage: P
+        Polygon(vertices=[(0, 0), (3, 0), (0, 4)])
+        sage: P.base_ring()
+        Rational Field
+        sage: P.category()
+        Category of convex simple euclidean polygons over Rational Field
 
-        sage: Polygon(vertices=[(0, 0), (1, 0), (1, 1), (0, 1)])
-        Polygon(vertices=[(0, 0), (1, 0), (1, 1), (0, 1)])
+    The base ring can be given explicitly::
+
+        sage: K.<sqrt2> = NumberField(x^2 - 2, embedding=1.414)
+        sage: EuclideanPolygon(K, vertices=[(0, 0), (1, 0), (0, 1)]).base_ring()
+        Number Field in sqrt2 with defining polynomial x^2 - 2 with sqrt2 = 1.414213562373095?
+        sage: EuclideanPolygon(vertices=[(0, 0), (sqrt2, 0), (0, 1)]).base_ring()
+        Number Field in sqrt2 with defining polynomial x^2 - 2 with sqrt2 = 1.414213562373095?
+
+    The polygon is the same as the one returned by
+    :func:`~flatsurf.geometry.polygon.Polygon`::
+
+        sage: from flatsurf import Polygon
+        sage: Q = Polygon(vertices=[(0, 0), (3, 0), (0, 4)])
+        sage: P == Q
+        True
+        sage: P.category() == Q.category()
+        True
 
     TESTS::
 
-        sage: from flatsurf.geometry.polygon import EuclideanPolygon
+        sage: from flatsurf import polygons
+        sage: s = polygons.square()
         sage: isinstance(s, EuclideanPolygon)
         True
 
         sage: TestSuite(s).run()
+        sage: TestSuite(P).run()
+
+    Non-convex polygons are simple too::
+
+        sage: EuclideanPolygon(vertices=[(0, 0), (2, 0), (1, 1), (2, 2), (0, 2)]).category()
+        Category of simple euclidean polygons over Rational Field
+
+    Surfaces built from such polygons have the methods of simple polygons
+    available, such as ``flow_to_exit()`` used by the search of saddle
+    connections::
+
+        sage: from flatsurf import similarity_surfaces
+        sage: S = similarity_surfaces.pillowcase(P)
+        sage: S.saddle_connections(10)
+        [Saddle connection in direction (1, 0) with start data (0, 0) and end data (1, 0),
+         Saddle connection in direction (-1, 0) with start data (1, 0) and end data (0, 0)]
+
+    Inexact rings are rejected, whether given or deduced from the vertices::
+
+        sage: EuclideanPolygon(RR, vertices=[(0, 0), (1, 0), (0, 1)])
+        Traceback (most recent call last):
+        ...
+        ValueError: the ring must be exact, not Real Field with 53 bits of precision
+        sage: EuclideanPolygon(vertices=[(0, 0), (1, 0), (0, 1.5)])
+        Traceback (most recent call last):
+        ...
+        ValueError: the ring must be exact, not Real Field with 53 bits of precision
+
+    The vertices are required::
+
+        sage: EuclideanPolygon(QQ)
+        Traceback (most recent call last):
+        ...
+        TypeError: vertices must be given
 
     """
 
     Element = EuclideanPolygonPoint
 
-    def __init__(self, base_ring, vertices, category=None):
+    def __init__(self, base_ring=None, vertices=None, category=None):
+        if vertices is None:
+            raise TypeError("vertices must be given")
+
+        if base_ring is None:
+            base_ring = _Polygon_base_ring(vertices, None, None, None)
+
+        _check_exact(base_ring)
+
         V = base_ring**2
         self._v = tuple(map(V, vertices))
         for vv in self._v:
             vv.set_immutable()
-        if category is None:
-            category = EuclideanPolygons(base_ring)
 
-        category &= EuclideanPolygons(base_ring)
+        # All polygons are assumed to be without self-intersection; the
+        # methods that rely on it, such as flow_to_exit() and
+        # triangulation(), live in the Simple() subcategory.
+        if category is None:
+            category = EuclideanPolygons(base_ring).Simple()
+
+        category &= EuclideanPolygons(base_ring).Simple()
 
         super().__init__(base_ring, category=category)
 
