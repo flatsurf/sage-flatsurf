@@ -6,7 +6,7 @@ EXAMPLES::
     sage: from flatsurf import HyperbolicPlane
     sage: H = HyperbolicPlane()
 
-    sage: P = H.polygon([
+    sage: P = H.half_space_intersection([
     ....:   H.vertical(1).left_half_space(),
     ....:   H.vertical(-1).right_half_space(),
     ....:   H.half_circle(0, 2).left_half_space(),

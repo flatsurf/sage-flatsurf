@@ -169,7 +169,7 @@ We can also intersect objects that are not half spaces::
     intersecting their :meth:`HyperbolicConvexSet.half_spaces`::
 
         sage: g = H.vertical(0)
-        sage: P = H.polygon(g.half_spaces(), check=False, assume_minimal=True)
+        sage: P = H.half_space_intersection(g.half_spaces(), check=False, assume_minimal=True)
         sage: P
         {x ≤ 0} ∩ {x ≥ 0}
 
@@ -1404,7 +1404,7 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
                 y_axis.left_half_space(),
                 left(x1, -1, 0),
                 # A bounded polygon
-                self.polygon(
+                self.half_space_intersection(
                     [
                         left(x1 / 2, -1, 0),
                         left(x1 / 2, 1, 0),
@@ -1430,9 +1430,9 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
                 diagonal = self.geodesic(0, -y0, x0, model="klein")
                 elements += [
                     # An unbounded polygon
-                    self.polygon([left(x0, -1, 0), left(x0, 1, 0)]),
+                    self.half_space_intersection([left(x0, -1, 0), left(x0, 1, 0)]),
                     # An unbounded polygon which is bounded in the Euclidean plane
-                    self.polygon(
+                    self.half_space_intersection(
                         [
                             left(x0, -1, 0),
                             left(x0, 1, 0),
@@ -2678,36 +2678,24 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         angles=None,
     ):
         r"""
-        Return the convex polygon obtained by intersecting ``half_spaces``,
-        or the compact polygon with the given ``vertices``.
+        Return the compact polygon with the given ``vertices``.
 
         Exactly one of ``half_spaces``, ``vertices`` and ``polygon`` must be
         given.
 
         INPUT:
 
-        - ``half_spaces`` -- a non-empty iterable of
-          :class:`HyperbolicHalfSpace`\ s of this hyperbolic plane.
+        - ``half_spaces`` -- deprecated, use :meth:`half_space_intersection`
+          instead; an iterable of :class:`HyperbolicHalfSpace`\ s of this
+          hyperbolic plane (default: ``None``), whose intersection is
+          returned as a convex set.
 
         - ``check`` -- boolean (default: ``True``), whether the arguments are
           validated.
 
-        - ``assume_sorted`` -- boolean (default: ``False``), whether to assume
-          that the ``half_spaces`` are already sorted with respect to
-          :meth:`HyperbolicHalfSpaces._lt_`. When set, we omit sorting the
-          half spaces explicitly, which is asymptotically the most exponsive
-          part of the process of creating a polygon.
-
-        - ``assume_minimal`` -- boolean (default: ``False``), whether to assume
-          that the ``half_spaces`` provide a minimal representation of the
-          polygon, i.e., removing any of them describes a different polygon.
-          When set, we omit searching for a minimal subset of half spaces to
-          describe the polygon.
-
-        - ``marked_vertices`` -- an iterable of vertices (default: an empty
-          tuple), the vertices are included in the
-          :meth:`HyperbolicConvexPolygon.vertices` even if they are not in the set of
-          minimal vertices describing this polygon.
+        - ``assume_sorted``, ``assume_minimal``, ``marked_vertices`` --
+          deprecated, passed to :meth:`half_space_intersection` together
+          with ``half_spaces``.
 
         - ``vertices`` -- an iterable of finite :class:`HyperbolicPoint`\ s or
           of pairs of coordinates in ``model``, in counterclockwise order
@@ -2736,164 +2724,10 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         ``marked_vertices`` only apply to ``half_spaces``, and ``model`` only
         to ``vertices``.
 
-        ALGORITHM:
-
-        See :meth:`intersection` for algorithmic details.
-
         EXAMPLES::
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
-
-        A finite convex polygon::
-
-            sage: H.polygon([
-            ....:   H.vertical(1).left_half_space(),
-            ....:   H.vertical(-1).right_half_space(),
-            ....:   H.half_circle(0, 2).left_half_space(),
-            ....:   H.half_circle(0, 4).right_half_space(),
-            ....: ])
-            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 2 ≥ 0}
-
-        Redundant half spaces are removed from the final representation::
-
-            sage: H.polygon([
-            ....:   H.vertical(1).left_half_space(),
-            ....:   H.vertical(-1).right_half_space(),
-            ....:   H.half_circle(0, 2).left_half_space(),
-            ....:   H.half_circle(0, 4).right_half_space(),
-            ....:   H.half_circle(0, 6).right_half_space(),
-            ....: ])
-            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 2 ≥ 0}
-
-        The vertices of the polygon can be at ideal points; this polygon has
-        vertices at -1 and 1::
-
-            sage: H.polygon([
-            ....:   H.vertical(1).left_half_space(),
-            ....:   H.vertical(-1).right_half_space(),
-            ....:   H.half_circle(0, 1).left_half_space(),
-            ....:   H.half_circle(0, 4).right_half_space(),
-            ....: ])
-            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 1 ≥ 0}
-
-        Any set of half spaces defines a polygon, even if the edges do not even
-        meet at ideal points::
-
-            sage: H.polygon([
-            ....:   H.half_circle(0, 1).left_half_space(),
-            ....:   H.half_circle(0, 2).right_half_space(),
-            ....: ])
-            {(x^2 + y^2) - 2 ≤ 0} ∩ {(x^2 + y^2) - 1 ≥ 0}
-
-        However, when the resulting set is point, the result is not represented
-        as a polygon anymore::
-
-            sage: H.polygon([
-            ....:   H.vertical(-1).left_half_space(),
-            ....:   H.vertical(1).right_half_space(),
-            ....: ])
-            ∞
-
-        We can force the creation of this set as a polygon which might be
-        beneficial in some algorithmic applications::
-
-            sage: H.polygon([
-            ....:   H.vertical(-1).left_half_space(),
-            ....:   H.vertical(1).right_half_space(),
-            ....: ], check=False, assume_minimal=True)
-            {x + 1 ≤ 0} ∩ {x - 1 ≥ 0}
-
-        Note that forcing this mode does not remove redundant half spaces from
-        the representation; we usually assume that the representation is
-        minimal, so such a polygon might not behave correctly::
-
-            sage: H.polygon([
-            ....:   H.vertical(-1).left_half_space(),
-            ....:   H.vertical(1).right_half_space(),
-            ....:   H.vertical(2).right_half_space(),
-            ....: ], check=False, assume_minimal=True)
-            {x + 1 ≤ 0} ∩ {x - 1 ≥ 0} ∩ {x - 2 ≥ 0}
-
-        We could manually pass to a minimal representation by rewriting the
-        point as half spaces again::
-
-            sage: minimal = H.polygon([
-            ....:   H.vertical(-1).left_half_space(),
-            ....:   H.vertical(1).right_half_space(),
-            ....:   H.vertical(2).right_half_space(),
-            ....: ])
-            sage: H.polygon(minimal.half_spaces(), check=False, assume_minimal=True)
-            {x ≤ 0} ∩ {x - 1 ≥ 0}
-
-        Note that this chose half spaces not in the original set; you might
-        also want to have a look at :meth:`HyperbolicConvexPolygon._normalize`
-        for some ideas how to manually reduce the half spaces that are used in
-        a polygon.
-
-        Note that the same applies if the intersection of half spaces is empty
-        or just a single half space::
-
-            sage: empty = H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....:   H.half_circle(0, 2).left_half_space(),
-            ....: ])
-            sage: type(empty)
-            <class 'flatsurf.geometry.hyperbolic.HyperbolicEmptySet_with_category_with_category'>
-
-        ::
-
-            sage: half_space = H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....: ])
-            sage: type(half_space)
-            <class 'flatsurf.geometry.hyperbolic.HyperbolicHalfSpace_with_category_with_category'>
-
-        If we add a marked point to such a half space, the underlying type is a
-        polygon again::
-
-            sage: half_space = H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....: ], marked_vertices=[I])
-            sage: half_space
-            {(x^2 + y^2) - 1 ≤ 0} ∪ {I}
-            sage: type(half_space)
-            <class 'flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon_with_category_with_category'>
-
-        Marked points that coincide with vertices are ignored::
-
-            sage: half_space = H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....: ], marked_vertices=[-1])
-            sage: half_space
-            {(x^2 + y^2) - 1 ≤ 0}
-            sage: type(half_space)
-            <class 'flatsurf.geometry.hyperbolic.HyperbolicHalfSpace_with_category_with_category'>
-
-        Marked points must be on an edge of the polygon::
-
-            sage: H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....: ], marked_vertices=[-2])
-            Traceback (most recent call last):
-            ...
-            ValueError: marked vertex must be on an edge of the polygon
-
-            sage: H.polygon([
-            ....:   H.half_circle(0, 1).right_half_space(),
-            ....: ], marked_vertices=[2*I])
-            Traceback (most recent call last):
-            ...
-            ValueError: marked vertex must be on an edge of the polygon
-
-        The intersection of the half spaces is computed in time quasi-linear in
-        the number of half spaces. The limiting factor is sorting the half
-        spaces by :meth:`HyperbolicHalfSpaces._lt_`. If we know that the
-        half spaces are already sorted like that, we can make the process run
-        in linear time by setting ``assume_sorted``.
-
-            sage: H.polygon(H.infinity().half_spaces(), assume_sorted=True)
-            ∞
 
         A compact polygon, possibly non-convex, is given by its finite
         vertices, in the Klein model or in the upper half plane::
@@ -3028,12 +2862,18 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
             ...
             ValueError: model can only be used with vertices
 
+        Intersecting half spaces with this method is deprecated::
+
+            sage: H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()])
+            doctest:warning
+            ...
+            UserWarning: calling polygon() with half_spaces has been deprecated and will be removed in a future version of sage-flatsurf; use half_space_intersection() instead
+            {x - 1 ≤ 0} ∩ {x + 1 ≥ 0}
+
         .. SEEALSO::
 
-            :meth:`intersection` to intersect arbitrary convex sets
-            :meth:`convex_hull` to define a polygon by taking the convex hull
-            of a union of convex sets
-
+            :meth:`half_space_intersection` for the convex polygon cut out
+            by half spaces
         """
         if angles is not None:
             if half_spaces is not None or vertices is not None or polygon is not None:
@@ -3093,6 +2933,228 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         if model != "klein":
             raise ValueError("model can only be used with vertices")
 
+        import warnings
+
+        warnings.warn(
+            "calling polygon() with half_spaces has been deprecated and will be removed in a future version of sage-flatsurf; use half_space_intersection() instead",
+            stacklevel=2,
+        )
+
+        return self.half_space_intersection(
+            half_spaces,
+            check=check,
+            assume_sorted=assume_sorted,
+            assume_minimal=assume_minimal,
+            marked_vertices=marked_vertices,
+        )
+
+    def half_space_intersection(
+        self,
+        half_spaces,
+        check=True,
+        assume_sorted=False,
+        assume_minimal=False,
+        marked_vertices=(),
+    ):
+        r"""
+        Return the convex polygon obtained by intersecting ``half_spaces``.
+
+        INPUT:
+
+        - ``half_spaces`` -- a non-empty iterable of
+          :class:`HyperbolicHalfSpace`\ s of this hyperbolic plane.
+
+        - ``check`` -- boolean (default: ``True``), whether the arguments are
+          validated.
+
+        - ``assume_sorted`` -- boolean (default: ``False``), whether to assume
+          that the ``half_spaces`` are already sorted with respect to
+          :meth:`HyperbolicHalfSpaces._lt_`. When set, we omit sorting the
+          half spaces explicitly, which is asymptotically the most exponsive
+          part of the process of creating a polygon.
+
+        - ``assume_minimal`` -- boolean (default: ``False``), whether to assume
+          that the ``half_spaces`` provide a minimal representation of the
+          polygon, i.e., removing any of them describes a different polygon.
+          When set, we omit searching for a minimal subset of half spaces to
+          describe the polygon.
+
+        - ``marked_vertices`` -- an iterable of vertices (default: an empty
+          tuple), the vertices are included in the
+          :meth:`HyperbolicConvexPolygon.vertices` even if they are not in the set of
+          minimal vertices describing this polygon.
+
+        OUTPUT:
+
+        A :class:`HyperbolicConvexPolygon`, or a simpler convex set when the
+        intersection is empty, a point, a segment, a geodesic or a half
+        space.
+
+        EXAMPLES::
+
+            sage: from flatsurf import HyperbolicPlane
+            sage: H = HyperbolicPlane()
+
+        A finite convex polygon::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(1).left_half_space(),
+            ....:   H.vertical(-1).right_half_space(),
+            ....:   H.half_circle(0, 2).left_half_space(),
+            ....:   H.half_circle(0, 4).right_half_space(),
+            ....: ])
+            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 2 ≥ 0}
+
+        Redundant half spaces are removed from the final representation::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(1).left_half_space(),
+            ....:   H.vertical(-1).right_half_space(),
+            ....:   H.half_circle(0, 2).left_half_space(),
+            ....:   H.half_circle(0, 4).right_half_space(),
+            ....:   H.half_circle(0, 6).right_half_space(),
+            ....: ])
+            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 2 ≥ 0}
+
+        The vertices of the polygon can be at ideal points; this polygon has
+        vertices at -1 and 1::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(1).left_half_space(),
+            ....:   H.vertical(-1).right_half_space(),
+            ....:   H.half_circle(0, 1).left_half_space(),
+            ....:   H.half_circle(0, 4).right_half_space(),
+            ....: ])
+            {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 1 ≥ 0}
+
+        Any set of half spaces defines a polygon, even if the edges do not even
+        meet at ideal points::
+
+            sage: H.half_space_intersection([
+            ....:   H.half_circle(0, 1).left_half_space(),
+            ....:   H.half_circle(0, 2).right_half_space(),
+            ....: ])
+            {(x^2 + y^2) - 2 ≤ 0} ∩ {(x^2 + y^2) - 1 ≥ 0}
+
+        However, when the resulting set is point, the result is not represented
+        as a polygon anymore::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(-1).left_half_space(),
+            ....:   H.vertical(1).right_half_space(),
+            ....: ])
+            ∞
+
+        We can force the creation of this set as a polygon which might be
+        beneficial in some algorithmic applications::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(-1).left_half_space(),
+            ....:   H.vertical(1).right_half_space(),
+            ....: ], check=False, assume_minimal=True)
+            {x + 1 ≤ 0} ∩ {x - 1 ≥ 0}
+
+        Note that forcing this mode does not remove redundant half spaces from
+        the representation; we usually assume that the representation is
+        minimal, so such a polygon might not behave correctly::
+
+            sage: H.half_space_intersection([
+            ....:   H.vertical(-1).left_half_space(),
+            ....:   H.vertical(1).right_half_space(),
+            ....:   H.vertical(2).right_half_space(),
+            ....: ], check=False, assume_minimal=True)
+            {x + 1 ≤ 0} ∩ {x - 1 ≥ 0} ∩ {x - 2 ≥ 0}
+
+        We could manually pass to a minimal representation by rewriting the
+        point as half spaces again::
+
+            sage: minimal = H.half_space_intersection([
+            ....:   H.vertical(-1).left_half_space(),
+            ....:   H.vertical(1).right_half_space(),
+            ....:   H.vertical(2).right_half_space(),
+            ....: ])
+            sage: H.half_space_intersection(minimal.half_spaces(), check=False, assume_minimal=True)
+            {x ≤ 0} ∩ {x - 1 ≥ 0}
+
+        Note that this chose half spaces not in the original set; you might
+        also want to have a look at :meth:`HyperbolicConvexPolygon._normalize`
+        for some ideas how to manually reduce the half spaces that are used in
+        a polygon.
+
+        Note that the same applies if the intersection of half spaces is empty
+        or just a single half space::
+
+            sage: empty = H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....:   H.half_circle(0, 2).left_half_space(),
+            ....: ])
+            sage: type(empty)
+            <class 'flatsurf.geometry.hyperbolic.HyperbolicEmptySet_with_category_with_category'>
+
+        ::
+
+            sage: half_space = H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....: ])
+            sage: type(half_space)
+            <class 'flatsurf.geometry.hyperbolic.HyperbolicHalfSpace_with_category_with_category'>
+
+        If we add a marked point to such a half space, the underlying type is a
+        polygon again::
+
+            sage: half_space = H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....: ], marked_vertices=[I])
+            sage: half_space
+            {(x^2 + y^2) - 1 ≤ 0} ∪ {I}
+            sage: type(half_space)
+            <class 'flatsurf.geometry.hyperbolic.HyperbolicConvexPolygon_with_category_with_category'>
+
+        Marked points that coincide with vertices are ignored::
+
+            sage: half_space = H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....: ], marked_vertices=[-1])
+            sage: half_space
+            {(x^2 + y^2) - 1 ≤ 0}
+            sage: type(half_space)
+            <class 'flatsurf.geometry.hyperbolic.HyperbolicHalfSpace_with_category_with_category'>
+
+        Marked points must be on an edge of the polygon::
+
+            sage: H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....: ], marked_vertices=[-2])
+            Traceback (most recent call last):
+            ...
+            ValueError: marked vertex must be on an edge of the polygon
+
+            sage: H.half_space_intersection([
+            ....:   H.half_circle(0, 1).right_half_space(),
+            ....: ], marked_vertices=[2*I])
+            Traceback (most recent call last):
+            ...
+            ValueError: marked vertex must be on an edge of the polygon
+
+        The intersection of the half spaces is computed in time quasi-linear in
+        the number of half spaces. The limiting factor is sorting the half
+        spaces by :meth:`HyperbolicHalfSpaces._lt_`. If we know that the
+        half spaces are already sorted like that, we can make the process run
+        in linear time by setting ``assume_sorted``.
+
+            sage: H.half_space_intersection(H.infinity().half_spaces(), assume_sorted=True)
+            ∞
+
+        .. SEEALSO::
+
+            :meth:`intersection` to intersect arbitrary convex sets
+            :meth:`convex_hull` to define a polygon by taking the convex hull
+            of a union of convex sets
+
+        ALGORITHM:
+
+        See :meth:`intersection` for algorithmic details.
+        """
         if not marked_vertices:
             marked_vertices = []
 
@@ -3202,9 +3264,9 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         The convex point of two polygons which contain infinitely many ideal points::
 
             sage: H.convex_hull(
-            ....:     H.polygon([H.geodesic(-1, -1/4).left_half_space(), H.geodesic(0, -2).left_half_space()]),
-            ....:     H.polygon([H.geodesic(4, 2).left_half_space(), H.geodesic(4, oo).left_half_space()]),
-            ....:     H.polygon([H.geodesic(-1/2, 1/2).left_half_space(), H.geodesic(2, -2).left_half_space()])
+            ....:     H.half_space_intersection([H.geodesic(-1, -1/4).left_half_space(), H.geodesic(0, -2).left_half_space()]),
+            ....:     H.half_space_intersection([H.geodesic(4, 2).left_half_space(), H.geodesic(4, oo).left_half_space()]),
+            ....:     H.half_space_intersection([H.geodesic(-1/2, 1/2).left_half_space(), H.geodesic(2, -2).left_half_space()])
             ....: )
             {2*(x^2 + y^2) - x ≥ 0} ∩ {(x^2 + y^2) - 2*x - 8 ≤ 0} ∩ {8*(x^2 + y^2) + 6*x + 1 ≥ 0}
 
@@ -3225,7 +3287,9 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
 
         vertices = sum([list(subset.vertices()) for subset in subsets], [])
 
-        polygon = self.polygon(HyperbolicHalfSpaces.convex_hull(vertices))
+        polygon = self.half_space_intersection(
+            HyperbolicHalfSpaces.convex_hull(vertices)
+        )
 
         half_spaces = []
         for subset in subsets:
@@ -3262,7 +3326,7 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
                 if any(vertex in half_space.boundary() for half_space in edges)
             ]
 
-        polygon = self.polygon(edges, marked_vertices=marked_vertices)
+        polygon = self.half_space_intersection(edges, marked_vertices=marked_vertices)
 
         assert all(
             subset.is_subset(polygon) for subset in subsets
@@ -3315,7 +3379,7 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
 
         .. SEEALSO::
 
-            :meth:`HyperbolicPlane.polygon` for a specialized version for the intersection of half spaces
+            :meth:`HyperbolicPlane.half_space_intersection` for a specialized version for the intersection of half spaces
             :meth:`HyperbolicPlane.convex_hull` to compute the convex hull of subspaces
 
         """
@@ -3333,7 +3397,7 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
             [subset.half_spaces() for subset in subsets], HyperbolicHalfSpaces([])
         )
 
-        return self.polygon(
+        return self.half_space_intersection(
             half_spaces, assume_sorted=True, assume_minimal=False, check=False
         ).unoriented()
 
@@ -3472,8 +3536,8 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
 
         We can also determine an isometry mapping polygons::
 
-            sage: P = H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space(), H.geodesic(-1, 1).left_half_space()])
-            sage: Q = H.polygon([H.geodesic(-1, 0).left_half_space(), H.geodesic(0, 1).left_half_space(), H.geodesic(1, -1).left_half_space()])
+            sage: P = H.half_space_intersection([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space(), H.geodesic(-1, 1).left_half_space()])
+            sage: Q = H.half_space_intersection([H.geodesic(-1, 0).left_half_space(), H.geodesic(0, 1).left_half_space(), H.geodesic(1, -1).left_half_space()])
             sage: m = H.isometry(P, Q)
             sage: P.apply_isometry(m) == Q
             True
@@ -3481,20 +3545,20 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         When determining an isometry of polygons, marked vertices are mapped to
         marked vertices::
 
-            sage: P = H.polygon(P.half_spaces(), marked_vertices=[1 + I])
-            sage: Q = H.polygon(P.half_spaces(), marked_vertices=[])
+            sage: P = H.half_space_intersection(P.half_spaces(), marked_vertices=[1 + I])
+            sage: Q = H.half_space_intersection(P.half_spaces(), marked_vertices=[])
             sage: H.isometry(P, Q)
             Traceback (most recent call last):
             ...
             ValueError: no isometry can map these objects to each other
 
-            sage: Q = H.polygon(P.half_spaces(), marked_vertices=[1 + 2*I])
+            sage: Q = H.half_space_intersection(P.half_spaces(), marked_vertices=[1 + 2*I])
             sage: H.isometry(P, Q)  # long time (1s)
             Traceback (most recent call last):
             ...
             ValueError: no isometry can map these objects to each other
 
-            sage: Q = H.polygon(P.half_spaces(), marked_vertices=[-1 + I])
+            sage: Q = H.half_space_intersection(P.half_spaces(), marked_vertices=[-1 + I])
             sage: H.isometry(P, Q)  # long time (1s)
             [ 1  0]
             [ 0 -1]
@@ -3703,7 +3767,7 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         Here, there is also an isometry of negative determinant that maps some
         of the half spaces correctly::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:    H.geodesic(1, -5, 5, model="half_plane").left_half_space(),
             ....:    H.geodesic(247, -957, -5156, model="half_plane").right_half_space(),
             ....:    H.geodesic(1, -120, -137, model="half_plane").right_half_space()])
@@ -4230,8 +4294,8 @@ class HyperbolicPlane(Parent, UniqueRepresentation):
         For more complex objects there might be lots of mappings possible (we
         could likely have a shorter list of possibilities here)::
 
-            sage: P = H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space(), H.geodesic(-1, 1).left_half_space()], marked_vertices=[I + 1])
-            sage: Q = H.polygon(P.half_spaces(), marked_vertices=[I - 1])
+            sage: P = H.half_space_intersection([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space(), H.geodesic(-1, 1).left_half_space()], marked_vertices=[I + 1])
+            sage: Q = H.half_space_intersection(P.half_spaces(), marked_vertices=[I - 1])
             sage: conditions = H._isometry_conditions([], [(P, Q)])
             sage: list(conditions)
             [[({-x + 1 = 0}, {x + 1 = 0}), ({x + 1 = 0}, {(x^2 + y^2) - 1 = 0})],
@@ -5427,7 +5491,7 @@ class HyperbolicConvexSet(SageObject):
         single class, namely :class:`HyperbolicPoint`. Of course, one could
         describe a point as a polygon delimited by some edges that all
         intersect in that single point, such objects should be avoided. Namely,
-        the methods that create a subset, say :meth:`HyperbolicPlane.polygon`
+        the methods that create a subset, say :meth:`HyperbolicPlane.half_space_intersection`
         take care of this by calling a sets
         :meth:`HyperbolicConvexSet._normalize` to rewrite a set in its most
         natural representation. To get the denormalized representation, we can
@@ -5739,13 +5803,13 @@ class HyperbolicConvexSet(SageObject):
 
         The vertices a polygon can be finite and ideal::
 
-            sage: P = H.polygon([H.vertical(0).left_half_space(), H.half_circle(0, 1).left_half_space()])
+            sage: P = H.half_space_intersection([H.vertical(0).left_half_space(), H.half_circle(0, 1).left_half_space()])
             sage: P.vertices()
             {-1, I, ∞}
 
         If a polygon has marked vertices they are included::
 
-            sage: P = H.polygon([H.vertical(0).left_half_space(), H.half_circle(0, 1).left_half_space()], marked_vertices=[2*I])
+            sage: P = H.half_space_intersection([H.vertical(0).left_half_space(), H.half_circle(0, 1).left_half_space()], marked_vertices=[2*I])
             sage: P.vertices()
             {-1, I, 2*I, ∞}
 
@@ -5755,7 +5819,7 @@ class HyperbolicConvexSet(SageObject):
         """
         return (
             self.parent()
-            .polygon(
+            .half_space_intersection(
                 self.half_spaces(), check=False, assume_sorted=True, assume_minimal=True
             )
             .vertices()
@@ -5785,7 +5849,7 @@ class HyperbolicConvexSet(SageObject):
             sage: H(0).segment(I).is_finite()
             False
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(-1).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 1).left_half_space(),
@@ -5794,7 +5858,7 @@ class HyperbolicConvexSet(SageObject):
             sage: P.is_finite()
             False
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(-1).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space(),
@@ -6250,7 +6314,7 @@ class HyperbolicConvexSet(SageObject):
 
         Isometries can be applied to polygons::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:   H.vertical(1).left_half_space(),
             ....:   H.vertical(-1).right_half_space(),
             ....:   H.half_circle(0, 1).left_half_space(),
@@ -6893,7 +6957,7 @@ class HyperbolicConvexSet(SageObject):
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane(QQ)
-            sage: p = H.polygon([H.geodesic(0, 1).left_half_space(),
+            sage: p = H.half_space_intersection([H.geodesic(0, 1).left_half_space(),
             ....:                 H.geodesic(1, Infinity).left_half_space(),
             ....:                 H.geodesic(Infinity, 0).left_half_space()])
             sage: p.area()
@@ -6907,7 +6971,7 @@ class HyperbolicConvexSet(SageObject):
             sage: b = H.point(1, 1, model='half_plane')
             sage: c = H.point(1, 2, model='half_plane')
             sage: d = H.point(0, 2, model='half_plane')
-            sage: p = H.polygon([H.geodesic(a, b).left_half_space(),
+            sage: p = H.half_space_intersection([H.geodesic(a, b).left_half_space(),
             ....:                H.geodesic(b, c).left_half_space(),
             ....:                H.geodesic(c, d).left_half_space(),
             ....:                H.geodesic(d, a).left_half_space()])
@@ -7048,7 +7112,7 @@ class HyperbolicConvexSet(SageObject):
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.half_circle(0, 4).left_half_space()],
             ....:     marked_vertices=[4*I])
@@ -7621,7 +7685,7 @@ class HyperbolicHalfSpace(HyperbolicConvexFacade):
         """
         return (
             self.parent()
-            .polygon([self], check=False, assume_minimal=True)
+            .half_space_intersection([self], check=False, assume_minimal=True)
             .plot(model=model, **kwds)
         )
 
@@ -10509,7 +10573,7 @@ class HyperbolicPoint(HyperbolicConvexSet, Element):
         .. SEEALSO::
 
             :meth:`HyperbolicPlane.intersection` and
-            :meth:`HyperbolicPlane.polygon` to intersect half spaces
+            :meth:`HyperbolicPlane.half_space_intersection` to intersect half spaces
 
         """
         x0, y0 = self.coordinates(model="klein")
@@ -11915,14 +11979,14 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         sage: from flatsurf import HyperbolicPlane
         sage: H = HyperbolicPlane()
 
-        sage: P = H.polygon([
+        sage: P = H.half_space_intersection([
         ....:     H.vertical(0).right_half_space(),
         ....:     H.vertical(1).left_half_space(),
         ....:     H.half_circle(0, 2).left_half_space()])
 
     .. SEEALSO::
 
-        Use :meth:`HyperbolicPlane.polygon` and
+        Use :meth:`HyperbolicPlane.half_space_intersection` and
         :meth:`HyperbolicPlane.intersection` to create polygons in the
         hyperbolic plane.
 
@@ -11936,7 +12000,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: from flatsurf.geometry.hyperbolic import HyperbolicConvexPolygon
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space()])
@@ -11978,7 +12042,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: from flatsurf.geometry.hyperbolic import HyperbolicConvexPolygon
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space()],
@@ -11989,7 +12053,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             ...
             ValueError: marked vertex must be on an edge of the polygon
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space()],
@@ -12056,7 +12120,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         An instance that caused problems at some point::
 
@@ -12105,7 +12169,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
                     "cannot add marked vertices to low dimensional objects"
                 )
 
-            self = self.parent().polygon(
+            self = self.parent().half_space_intersection(
                 self.half_spaces(),
                 check=False,
                 assume_sorted=True,
@@ -12134,7 +12198,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         Repeated half spaces are removed::
 
@@ -12177,7 +12241,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
             reduced.append(half_space)
 
-        return self.parent().polygon(
+        return self.parent().half_space_intersection(
             reduced,
             check=False,
             assume_sorted=True,
@@ -12216,7 +12280,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         An intersection which is a single point on the boundary of the unit
         disk::
@@ -12438,7 +12502,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             required_half_spaces, assume_sorted="rotated"
         )
 
-        return self.parent().polygon(
+        return self.parent().half_space_intersection(
             required_half_spaces,
             check=False,
             assume_sorted=True,
@@ -12480,7 +12544,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         An intersection which is a single point on the boundary of the unit
         disk::
@@ -12677,7 +12741,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         if len(required_half_spaces) == 1:
             return required_half_spaces[0]
 
-        return self.parent().polygon(
+        return self.parent().half_space_intersection(
             required_half_spaces,
             check=False,
             assume_sorted=True,
@@ -12734,7 +12798,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         Make the following randomized tests reproducible::
 
@@ -12960,7 +13024,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A helper to create non-normalized polygons for testing::
 
-            sage: polygon = lambda *half_spaces: H.polygon(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
+            sage: polygon = lambda *half_spaces: H.half_space_intersection(half_spaces, check=False, assume_sorted=False, assume_minimal=True)
 
         We extend from a single point to half space::
 
@@ -13014,7 +13078,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space()],
@@ -13032,7 +13096,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             if vertex not in self.vertices(marked_vertices=False)
         ]
 
-        return self.parent().polygon(
+        return self.parent().half_space_intersection(
             self._half_spaces,
             check=False,
             assume_sorted=True,
@@ -13048,14 +13112,14 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         Note that this also returns 2 if the actual dimension of the polygon is
         smaller. This is, however, only possible for polygons created with
-        :meth:`HyperbolicPlane.polygon` setting ``check=False``.
+        :meth:`HyperbolicPlane.half_space_intersection` setting ``check=False``.
 
         EXAMPLES::
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(-1).right_half_space(),
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 1).left_half_space(),
@@ -13232,7 +13296,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A finite polygon with a marked vertex::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:   H.vertical(1).left_half_space(),
             ....:   H.vertical(-1).right_half_space(),
             ....:   H.half_circle(0, 1).left_half_space(),
@@ -13248,7 +13312,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         which do not live over the :meth:`HyperbolicPlane.base_ring`; see
         :class:`HyperbolicVertices`::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:   H.half_circle(0, 1).left_half_space(),
             ....:   H.half_circle(0, 2).right_half_space(),
             ....: ])
@@ -13293,7 +13357,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         Marked vertices are not encoded in the half spaces in any way::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:   H.vertical(1).left_half_space(),
             ....:   H.vertical(-1).right_half_space(),
             ....:   H.half_circle(0, 1).left_half_space(),
@@ -13302,7 +13366,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: P
             {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 1 ≥ 0} ∪ {1 + I}
 
-            sage: H.polygon(P.half_spaces())
+            sage: H.half_space_intersection(P.half_spaces())
             {x - 1 ≤ 0} ∩ {(x^2 + y^2) - 4 ≤ 0} ∩ {x + 1 ≥ 0} ∩ {(x^2 + y^2) - 1 ≥ 0}
 
         """
@@ -13317,7 +13381,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:   H.vertical(1).left_half_space(),
             ....:   H.vertical(-1).right_half_space(),
             ....:   H.half_circle(0, 1).left_half_space(),
@@ -13357,7 +13421,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         A finite triangle::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.geodesic(I, I + 1).left_half_space(),
             ....:     H.geodesic(I + 1, 2*I).left_half_space()
@@ -13404,7 +13468,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         An ideal triangle plots the same way in the Klein model but now has two
         rays in the upper half plane model::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.geodesic(0, 1).left_half_space(),
             ....:     H.vertical(1).left_half_space()
@@ -13427,7 +13491,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         A polygon can contain infinitely many ideal points as is the case in
         this intersection of two half spaces::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.vertical(1).left_half_space()
             ....: ])
@@ -13465,7 +13529,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         If the polygon contains unbounded set of reals, we get a horizontal ray
         in the half plane picture::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.half_circle(2, 1).left_half_space(),
             ....: ])
@@ -13549,7 +13613,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
         We change the ring over which a polygon is defined::
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(1).left_half_space(),
             ....:     H.vertical(-1).right_half_space(),
             ....:     H.half_circle(0, 1).left_half_space()],
@@ -13573,7 +13637,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             self = (
                 self.parent()
                 .change_ring(ring, geometry=geometry)
-                .polygon(
+                .half_space_intersection(
                     [
                         half_space.change(ring=ring, geometry=geometry)
                         for half_space in self._half_spaces
@@ -13604,13 +13668,13 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
-            sage: P = H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()])
+            sage: P = H.half_space_intersection([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()])
             sage: P == P
             True
 
         Marked vertices are taken into account to determine equality::
 
-            sage: Q = H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()], marked_vertices=[I + 1])
+            sage: Q = H.half_space_intersection([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()], marked_vertices=[I + 1])
             sage: Q == Q
             True
             sage: P == Q
@@ -13638,7 +13702,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
         Since polygons are hashable, they can be put in a hash table, such
         as a Python ``set``::
 
-            sage: S = {H.polygon([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()])}
+            sage: S = {H.half_space_intersection([H.vertical(1).left_half_space(), H.vertical(-1).right_half_space()])}
 
         """
         return hash((self._half_spaces, self._marked_vertices))
@@ -13667,7 +13731,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: H = HyperbolicPlane()
 
             sage: isometry = matrix([[1, -1, 1], [1, 1/2, 1/2], [1, -1/2, 3/2]])
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.half_circle(0, 4).left_half_space()],
             ....:     marked_vertices=[4*I])
@@ -13687,7 +13751,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             for p in self._marked_vertices
         ]
 
-        return codomain.polygon(
+        return codomain.half_space_intersection(
             half_spaces=half_spaces,
             check=False,
             assume_minimal=True,
@@ -13706,7 +13770,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
 
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).right_half_space(),
             ....:     H.half_circle(0, 4).left_half_space()],
             ....:     marked_vertices=[4*I])
@@ -13824,7 +13888,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
                 half_spaces.append(half_space)
 
-            polygon = parent.polygon(half_spaces)
+            polygon = parent.half_space_intersection(half_spaces)
 
             if isinstance(polygon, HyperbolicConvexPolygon):
                 return polygon
@@ -13839,7 +13903,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(0).left_half_space(),
             ....:     H.half_circle(0, 1).left_half_space(),
             ....:     H.half_circle(0, 2).right_half_space(),
@@ -13852,7 +13916,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(1).left_half_space(),
             ....:     H.half_circle(0, 2).left_half_space(),
             ....:     H.half_circle(0, 4).right_half_space(),
@@ -13861,14 +13925,14 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             sage: P.is_degenerate()
             True
 
-            sage: H.polygon(P.half_spaces()).is_degenerate()
+            sage: H.half_space_intersection(P.half_spaces()).is_degenerate()
             False
 
         Finally, we consider polygons with ideal points as degenerate::
 
             sage: from flatsurf import HyperbolicPlane
             sage: H = HyperbolicPlane()
-            sage: P = H.polygon([
+            sage: P = H.half_space_intersection([
             ....:     H.vertical(1).left_half_space(),
             ....:     H.vertical(-1).right_half_space()
             ....: ])
@@ -13883,7 +13947,7 @@ class HyperbolicConvexPolygon(HyperbolicConvexFacade):
             polygon as a string.
 
         """
-        if self.parent().polygon(self.half_spaces()) != self:
+        if self.parent().half_space_intersection(self.half_spaces()) != self:
             return True
 
         return not self.is_finite()
